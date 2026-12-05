@@ -29,6 +29,7 @@ namespace TorannMagic.Integrations
             TryInstall(nameof(CombatExtendedMagicWeapons), () => CombatExtendedMagicWeapons.Install(harmony));
             TryInstall(nameof(CombatExtendedGolemArmor), CombatExtendedGolemArmor.Install);
             TryInstall(nameof(CombatExtendedReflection), () => CombatExtendedReflection.Install(harmony));
+            TryInstall(nameof(ColonyAtlasClusters), ColonyAtlasClusters.Install);
         }
 
         private static void TryInstall(string name, Action install)
