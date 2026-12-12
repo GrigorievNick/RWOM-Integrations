@@ -37,6 +37,21 @@ namespace TorannMagic.Integrations
 
             if (IsAnyModActive("kikohi.jewelry"))
                 RegisterJewelry();
+
+            if (IsAnyModActive("Ludeon.RimWorld.Biotech"))
+                RegisterBiotech();
+
+            if (IsAnyModActive("Ludeon.RimWorld.Ideology"))
+                RegisterIdeology();
+
+            if (IsAnyModActive("Ludeon.RimWorld.Anomaly"))
+                RegisterAnomaly();
+
+            if (IsAnyModActive("Orion.Hospitality"))
+                RegisterHospitality();
+
+            if (IsAnyModActive("Dubwise.DubsBadHygiene"))
+                RegisterDubsBadHygiene();
         }
 
         private static bool IsAnyModActive(params string[] packageIds)
@@ -449,6 +464,198 @@ namespace TorannMagic.Integrations
                     new AtlasExternalStatMod("SocialImpact", 0.14f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_SocialImpact", "Social Impact")
                 },
                 accessMode: AtlasClusterAccessMode.Standalone);
+        }
+
+        public static AtlasClusterSpec RegisterBiotech()
+        {
+            var immunity = new AtlasExternalStatMod("ImmunityGainSpeed", 0.03f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_ImmunityGain", "Immunity Gain Speed");
+            var toxRes = new AtlasExternalStatMod("ToxicEnvironmentResistance", 0.04f, AtlasExternalStatMode.OffsetAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_ToxRes", "Toxic Environment Resistance");
+            var learn = new AtlasExternalStatMod("GlobalLearningFactor", 0.03f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_Stat_GlobalLearningFactor", "Child & Lineage Learning");
+            var tend = new AtlasExternalStatMod("MedicalTendQuality", 0.03f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_MedTend", "Xenogenetic Care");
+
+            return BuildDiamondCluster(
+                "biotech", "TM_Atlas_Cluster_Biotech", "Arcane Xenogenetics", "Biotech",
+                AtlasAnchorBranch.Medicine, new Color(0.32f, 0.88f, 0.72f),
+                gateStat: immunity,
+                leftStat: toxRes,
+                rightStat: learn,
+                midStat: tend,
+                notable1Name: "Purified Genome",
+                notable1Stats: new[]
+                {
+                    new AtlasExternalStatMod("ToxicEnvironmentResistance", 0.10f, AtlasExternalStatMode.OffsetAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_ToxRes", "Toxic Environment Resistance"),
+                    new AtlasExternalStatMod("ImmunityGainSpeed", 0.08f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_ImmunityGain", "Immunity Gain Speed")
+                },
+                notable2Name: "Bloodline Awakening",
+                notable2Stats: new[]
+                {
+                    new AtlasExternalStatMod("GlobalLearningFactor", 0.09f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_Stat_GlobalLearningFactor", "Child & Lineage Learning")
+                },
+                notable2Custom: new[]
+                {
+                    new AtlasCustomEffectMod("rwom.classXp", 0.08f, "TM_Atlas_Stat_ClassXpGain", "Class Experience Gain")
+                },
+                keystoneName: "Sovereign Xenogerm Lineage",
+                keystoneStats: new[]
+                {
+                    new AtlasExternalStatMod("ImmunityGainSpeed", 0.14f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_ImmunityGain", "Immunity Gain Speed"),
+                    new AtlasExternalStatMod("ToxicEnvironmentResistance", 0.16f, AtlasExternalStatMode.OffsetAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_ToxRes", "Toxic Environment Resistance"),
+                    new AtlasExternalStatMod("GlobalLearningFactor", 0.12f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_Stat_GlobalLearningFactor", "Child & Lineage Learning")
+                },
+                keystoneCustom: new[]
+                {
+                    new AtlasCustomEffectMod("rwom.classXp", 0.12f, "TM_Atlas_Stat_ClassXpGain", "Class Experience Gain")
+                },
+                accessMode: AtlasClusterAccessMode.Standalone);
+        }
+
+        public static AtlasClusterSpec RegisterIdeology()
+        {
+            var conv = new AtlasExternalStatMod("ConversionPower", 0.04f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_ConversionPower", "Conversion Power");
+            var cert = new AtlasExternalStatMod("CertaintyLossFactor", 0.04f, AtlasExternalStatMode.FactorInverse, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_CertaintyGuard", "Faith Certainty");
+            var social = new AtlasExternalStatMod("SocialImpact", 0.03f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_SocialImpact", "Social Impact");
+            var suppress = new AtlasExternalStatMod("SuppressionPower", 0.04f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_SuppressionPower", "Warden Suppression");
+
+            return BuildDiamondCluster(
+                "ideology", "TM_Atlas_Cluster_Ideology", "Sacred Doctrines", "Ideology",
+                AtlasAnchorBranch.Vitality, new Color(0.95f, 0.62f, 0.28f),
+                gateStat: social,
+                leftStat: conv,
+                rightStat: cert,
+                midStat: suppress,
+                notable1Name: "Evangelists of the Veil",
+                notable1Stats: new[]
+                {
+                    new AtlasExternalStatMod("ConversionPower", 0.10f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_ConversionPower", "Conversion Power"),
+                    new AtlasExternalStatMod("SocialImpact", 0.08f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_SocialImpact", "Social Impact")
+                },
+                notable2Name: "Unbreakable Creed",
+                notable2Stats: new[]
+                {
+                    new AtlasExternalStatMod("CertaintyLossFactor", 0.12f, AtlasExternalStatMode.FactorInverse, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_CertaintyGuard", "Faith Certainty"),
+                    new AtlasExternalStatMod("SuppressionPower", 0.08f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_SuppressionPower", "Warden Suppression")
+                },
+                keystoneName: "High Conclave Covenant",
+                keystoneStats: new[]
+                {
+                    new AtlasExternalStatMod("ConversionPower", 0.16f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_ConversionPower", "Conversion Power"),
+                    new AtlasExternalStatMod("CertaintyLossFactor", 0.18f, AtlasExternalStatMode.FactorInverse, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_CertaintyGuard", "Faith Certainty"),
+                    new AtlasExternalStatMod("SocialImpact", 0.12f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_SocialImpact", "Social Impact")
+                },
+                accessMode: AtlasClusterAccessMode.Standalone);
+        }
+
+        public static AtlasClusterSpec RegisterAnomaly()
+        {
+            var study = new AtlasExternalStatMod("StudyEfficiency", 0.04f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_StudyEff", "Dark Study Efficiency");
+            var research = new AtlasExternalStatMod("ResearchSpeed", 0.03f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_Stat_ResearchSpeed", "Occult Research Speed");
+            var psySens = new AtlasExternalStatMod("PsychicSensitivity", 0.03f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_Stat_PsychicSensitivity", "Void Attunement");
+            var mental = new AtlasExternalStatMod("MentalBreakThreshold", 0.015f, AtlasExternalStatMode.OffsetSubtract, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_SanityWard", "Void Sanity Ward");
+
+            return BuildDiamondCluster(
+                "anomaly", "TM_Atlas_Cluster_Anomaly", "Void Containment", "Anomaly",
+                AtlasAnchorBranch.Arcane, new Color(0.76f, 0.24f, 0.38f),
+                gateStat: study,
+                leftStat: research,
+                rightStat: mental,
+                midStat: psySens,
+                notable1Name: "Bioferrite Metallurgy",
+                notable1Stats: new[]
+                {
+                    new AtlasExternalStatMod("StudyEfficiency", 0.10f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_StudyEff", "Dark Study Efficiency"),
+                    new AtlasExternalStatMod("ResearchSpeed", 0.08f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_Stat_ResearchSpeed", "Occult Research Speed")
+                },
+                notable2Name: "Occult Mindshield",
+                notable2Stats: new[]
+                {
+                    new AtlasExternalStatMod("MentalBreakThreshold", 0.03f, AtlasExternalStatMode.OffsetSubtract, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_SanityWard", "Void Sanity Ward")
+                },
+                notable2Custom: new[]
+                {
+                    new AtlasCustomEffectMod("rwom.manaRegen", 0.06f, "TM_Atlas_Stat_ManaRegen", "Mana Regeneration")
+                },
+                keystoneName: "Archotech Shard Sanctum",
+                keystoneStats: new[]
+                {
+                    new AtlasExternalStatMod("StudyEfficiency", 0.18f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_StudyEff", "Dark Study Efficiency"),
+                    new AtlasExternalStatMod("ResearchSpeed", 0.12f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_Stat_ResearchSpeed", "Occult Research Speed"),
+                    new AtlasExternalStatMod("MentalBreakThreshold", 0.05f, AtlasExternalStatMode.OffsetSubtract, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_SanityWard", "Void Sanity Ward")
+                },
+                keystoneCustom: new[]
+                {
+                    new AtlasCustomEffectMod("rwom.maxMana", 0.10f, "TM_Atlas_Stat_MaxMana", "Maximum Mana")
+                },
+                accessMode: AtlasClusterAccessMode.Standalone);
+        }
+
+        public static AtlasClusterSpec RegisterHospitality()
+        {
+            var nego = new AtlasExternalStatMod("NegotiationAbility", 0.035f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_Negotiation", "Guest Diplomacy");
+            var trade = new AtlasExternalStatMod("TradePriceImprovement", 0.02f, AtlasExternalStatMode.OffsetAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_TradePrice", "Guest Trade Margin");
+            var social = new AtlasExternalStatMod("SocialImpact", 0.03f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_SocialImpact", "Host Charm");
+            var cook = new AtlasExternalStatMod("CookSpeed", 0.04f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_CookSpeed", "Tavern Culinary Speed");
+
+            return BuildDiamondCluster(
+                "hospitality", "TM_Atlas_Cluster_Hospitality", "Arcane Sanctuary Inn", "Hospitality",
+                AtlasAnchorBranch.Nature, new Color(0.96f, 0.78f, 0.44f),
+                gateStat: social,
+                leftStat: nego,
+                rightStat: trade,
+                midStat: cook,
+                notable1Name: "Bardic Hearth",
+                notable1Stats: new[]
+                {
+                    new AtlasExternalStatMod("SocialImpact", 0.09f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_SocialImpact", "Host Charm"),
+                    new AtlasExternalStatMod("NegotiationAbility", 0.08f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_Negotiation", "Guest Diplomacy")
+                },
+                notable2Name: "Merchant Quarter",
+                notable2Stats: new[]
+                {
+                    new AtlasExternalStatMod("TradePriceImprovement", 0.05f, AtlasExternalStatMode.OffsetAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_TradePrice", "Guest Trade Margin"),
+                    new AtlasExternalStatMod("CookSpeed", 0.10f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_CookSpeed", "Tavern Culinary Speed")
+                },
+                keystoneName: "Grand Wayfarer Haven",
+                keystoneStats: new[]
+                {
+                    new AtlasExternalStatMod("SocialImpact", 0.15f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_SocialImpact", "Host Charm"),
+                    new AtlasExternalStatMod("NegotiationAbility", 0.14f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_Negotiation", "Guest Diplomacy"),
+                    new AtlasExternalStatMod("TradePriceImprovement", 0.08f, AtlasExternalStatMode.OffsetAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_TradePrice", "Guest Trade Margin")
+                });
+        }
+
+        public static AtlasClusterSpec RegisterDubsBadHygiene()
+        {
+            var tend = new AtlasExternalStatMod("MedicalTendQuality", 0.03f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_MedTend", "Sanitary Medical Care");
+            var work = new AtlasExternalStatMod("WorkSpeedGlobal", 0.02f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_Stat_WorkSpeedGlobal", "Aqueduct Work Efficiency");
+            var immunity = new AtlasExternalStatMod("ImmunityGainSpeed", 0.03f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_ImmunityGain", "Clean Water Immunity");
+            var construct = new AtlasExternalStatMod("ConstructionSpeed", 0.03f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_Stat_ConstructionSpeed", "Plumbing Construction");
+
+            return BuildDiamondCluster(
+                "dbh", "TM_Atlas_Cluster_DBH", "Elemental Aqueducts", "Dubs Bad Hygiene",
+                AtlasAnchorBranch.Medicine, new Color(0.32f, 0.72f, 0.96f),
+                gateStat: immunity,
+                leftStat: tend,
+                rightStat: construct,
+                midStat: work,
+                notable1Name: "Purified Springs",
+                notable1Stats: new[]
+                {
+                    new AtlasExternalStatMod("ImmunityGainSpeed", 0.08f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_ImmunityGain", "Clean Water Immunity"),
+                    new AtlasExternalStatMod("MedicalTendQuality", 0.08f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_MedTend", "Sanitary Medical Care")
+                },
+                notable2Name: "Thermal Bathhouses",
+                notable2Stats: new[]
+                {
+                    new AtlasExternalStatMod("WorkSpeedGlobal", 0.06f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_Stat_WorkSpeedGlobal", "Aqueduct Work Efficiency"),
+                    new AtlasExternalStatMod("ConstructionSpeed", 0.08f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_Stat_ConstructionSpeed", "Plumbing Construction")
+                },
+                keystoneName: "Hydro-Arcane Sanctum",
+                keystoneStats: new[]
+                {
+                    new AtlasExternalStatMod("ImmunityGainSpeed", 0.14f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_ImmunityGain", "Clean Water Immunity"),
+                    new AtlasExternalStatMod("MedicalTendQuality", 0.12f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_ExtStat_MedTend", "Sanitary Medical Care"),
+                    new AtlasExternalStatMod("WorkSpeedGlobal", 0.08f, AtlasExternalStatMode.FactorAdd, AtlasExternalStatTarget.Colonists, "TM_Atlas_Stat_WorkSpeedGlobal", "Aqueduct Work Efficiency")
+                });
         }
     }
 }

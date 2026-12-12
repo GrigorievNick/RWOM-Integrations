@@ -495,6 +495,8 @@ namespace TorannMagic
             MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.PhylacteryRefuel));
             MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.ExecuteCircleMegaproject));
             MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.RechargeSpellStaff));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.BloodMageConvertHemogen));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.HarmonizeManaPsyfocus));
         }
 
         #endregion
