@@ -484,6 +484,17 @@ namespace TorannMagic
             MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.GolemOrderAllAndQueueUpgrade));
             MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.OrderArcaneImplanterJob));
             MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.PortalDispatchJob));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.ToggleLichMortalGuise));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.BottleBloodReserve));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.FireSoldierPistolVolley));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.ActivateSoldierDoctrine));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.ActivateShadowUmbralEclipse));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.AwakenDualShadow));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.InvokeSoloDemon));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.PhylacteryBind));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.PhylacteryRefuel));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.ExecuteCircleMegaproject));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.RechargeSpellStaff));
         }
 
         #endregion
