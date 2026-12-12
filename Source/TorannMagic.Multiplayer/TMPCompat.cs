@@ -421,6 +421,43 @@ namespace TorannMagic
             MP.RegisterSyncMethod(typeof(ClassProgression.ProgressionCommands), nameof(ClassProgression.ProgressionCommands.RequestRespec));
             MP.RegisterSyncMethod(typeof(ClassProgression.ProgressionCommands), nameof(ClassProgression.ProgressionCommands.CancelRespec));
             MP.RegisterSyncMethod(typeof(ClassProgression.SpiritPsyfocusRecovery), nameof(ClassProgression.SpiritPsyfocusRecovery.TryUse));
+
+            MP.RegisterSyncMethod(typeof(ColonyAtlas.GameComponent_ColonyAtlas), nameof(ColonyAtlas.GameComponent_ColonyAtlas.AdvanceNodeSynced));
+
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.UpgradeMagicSkill));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.LearnMagicPower));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.LevelUpMagicPower));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.BuyMagicStat));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.UpgradeMightSkill));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.LearnMightPower));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.LevelUpMightPower));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.BuyMightStat));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.ChooseNoviceSpell));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.AdvanceCustomClassStage));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.RequestTomeEncounter));
+
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.SetBardCadence));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.BardConcert));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.BardFinale));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.SetPriestWardMode));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.PriestDismissWard));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.PriestDismissAllWards));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.PriestBestowWard));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.PriestPrayerOfRelief));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.EmpathSymbioticSurge));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.EmpathSeverSymbiosis));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.EmpathCalmBreak));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.EmpathShareBurden));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.EmpathKindlePassion));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.SetEnchanterRuneMode));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.EnchanterDispelStone));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.EnchanterDispelPawnRune));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.EnchanterUnbindBench));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.EnchanterBindArtifice));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.CommanderFocusFire));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.ApothecaryBrewInfusion));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.TuneWeatherFront));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.DismissWeatherFront));
         }
 
         #endregion
@@ -431,7 +468,14 @@ namespace TorannMagic
         {
             MP.RegisterSyncMethod(typeof(Golems.Building_TMGolemBase), nameof(Golems.Building_TMGolemBase.ToggleHoldFire));
             MP.RegisterSyncMethod(typeof(Golems.Building_TMGolemBase), nameof(Golems.Building_TMGolemBase.ToggleGlow));
+            MP.RegisterSyncMethod(typeof(Golems.Building_TMGolemBase), nameof(Golems.Building_TMGolemBase.ToggleActivation));
+            MP.RegisterSyncMethod(typeof(Golems.Building_TMGolemBase), nameof(Golems.Building_TMGolemBase.SetForceAttackTarget));
+            MP.RegisterSyncMethod(typeof(Golems.Building_TMGolemBase), nameof(Golems.Building_TMGolemBase.AdjustTargetTemperature));
+            MP.RegisterSyncMethod(typeof(Golems.Building_TMGolemBase), nameof(Golems.Building_TMGolemBase.ResetTargetTemperature));
             MP.RegisterSyncMethod(typeof(Golems.TMPawnGolem), nameof(Golems.TMPawnGolem.ToggleRangedAttacks));
+            MP.RegisterSyncMethod(typeof(Golems.TMPawnGolem), nameof(Golems.TMPawnGolem.RequestDeactivate));
+            MP.RegisterSyncMethod(typeof(Golems.TMPawnGolem), nameof(Golems.TMPawnGolem.SetRestPosition));
+            MP.RegisterSyncMethod(typeof(Golems.GolemUtility), nameof(Golems.GolemUtility.AssignMaster));
         }
 
         #endregion

@@ -17,13 +17,17 @@ namespace TorannMagic.Achievements
             // Transaction boundaries only. Never patch storage, import, generation or editor APIs.
             string[] names = {
                 "ClassInitiation.CompleteBook", "JobDriver_GladiatorInitiation.Complete", "ClassEnrollment.ChooseWanderer",
+                "ClassEnrollment.ChooseCorpseChild", "CorpseChild.Complete",
                 "ClassAscension.Complete", "WandererLessons.Read",
                 "GladiatorMastery.Choose", "GladiatorAscension.Choose",
                 "BladeMastery.Claim", "BladeAscension.Choose", "RangerMastery.Claim", "RangerAscension.Choose",
                 "SniperMastery.Claim", "SniperAscension.Choose",
                 "ApothecaryMartialPath.Claim", "CommanderMartialPath.Claim", "DeathKnightMartialPath.Claim",
                 "FacelessMartialPath.Claim", "MonkMartialPath.Claim", "PsionicMartialPath.Claim",
-                "ShadowWalkerMartialPath.Claim", "SuperSoldierMartialPath.Advance"
+                "ShadowWalkerMartialPath.Claim", "SuperSoldierMartialPath.Advance",
+                "CustomClassProgression.TryEnrollSpecificBaseClass",
+                "CustomClassProgression.TryEnrollAdvancedClass",
+                "CustomClassProgression.TryAdvanceStage"
             };
             foreach (string name in names)
             {

@@ -163,4 +163,24 @@
       <ArmorRating_Blunt>9.39</ArmorRating_Blunt>
     </value>
   </Operation>
+  <!--Odyssey Gravship Mana Turret: preserve Verb_ManaTurret network debit while scaling bolt penetration to CE armor.-->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="TM_GravshipManaBolt"]/projectile</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ThingDef[defName="TM_GravshipManaBolt"]/projectile/damageAmountBase</xpath>
+          <value>
+            <damageAmountBase>22</damageAmountBase>
+          </value>
+        </li>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/ThingDef[defName="TM_GravshipManaBolt"]/projectile</xpath>
+          <value>
+            <armorPenetrationBase>0.55</armorPenetrationBase>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
 </Patch>
