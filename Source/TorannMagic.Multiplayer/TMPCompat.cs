@@ -459,6 +459,7 @@ namespace TorannMagic
             MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.ApothecaryBrewInfusion));
             MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.TuneWeatherFront));
             MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.DismissWeatherFront));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.SetActiveVisualAspect));
         }
 
         #endregion
