@@ -477,6 +477,13 @@ namespace TorannMagic
             MP.RegisterSyncMethod(typeof(Golems.TMPawnGolem), nameof(Golems.TMPawnGolem.RequestDeactivate));
             MP.RegisterSyncMethod(typeof(Golems.TMPawnGolem), nameof(Golems.TMPawnGolem.SetRestPosition));
             MP.RegisterSyncMethod(typeof(Golems.GolemUtility), nameof(Golems.GolemUtility.AssignMaster));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.GolemToggleActiveState));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.GolemSetUpgradeEnabled));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.GolemOrderComponentOnTable));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.GolemQueueUpgrade));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.GolemOrderAllAndQueueUpgrade));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.OrderArcaneImplanterJob));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.PortalDispatchJob));
         }
 
         #endregion
