@@ -423,6 +423,7 @@ namespace TorannMagic
             MP.RegisterSyncMethod(typeof(ClassProgression.SpiritPsyfocusRecovery), nameof(ClassProgression.SpiritPsyfocusRecovery.TryUse));
 
             MP.RegisterSyncMethod(typeof(ColonyAtlas.GameComponent_ColonyAtlas), nameof(ColonyAtlas.GameComponent_ColonyAtlas.AdvanceNodeSynced));
+            MP.RegisterSyncMethod(typeof(ColonyAtlas.GameComponent_ColonyAtlas), nameof(ColonyAtlas.GameComponent_ColonyAtlas.UnlockPathSynced));
 
             MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.UpgradeMagicSkill));
             MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.LearnMagicPower));
