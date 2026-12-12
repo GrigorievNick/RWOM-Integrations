@@ -34,18 +34,19 @@ public class WoundedEvacuationQuest : QuestNode
         int evacuationWindow = 2 * GenDate.TicksPerDay;
         string casualtyTag = QuestGenUtility.HardcodedTargetQuestTagWithQuestID("orderCasualty");
         QuestUtility.AddQuestTag(casualty, casualtyTag);
-        quest.AddPart(new QuestPart_EvacuationGuest { guest = casualty, inSignal = accepted });
+        quest.AddPart(new QuestPart_ExtraFaction
+        {
+            affectedPawns = new List<Pawn> { casualty },
+            extraFaction = new ExtraFaction(sponsor, ExtraFactionType.HomeFaction)
+        });
+        quest.AddPart(new QuestPart_SetAllApparelLocked { inSignal = accepted, pawns = new List<Pawn> { casualty } });
         quest.AddPart(new QuestPart_PawnsArrive
         {
             inSignal = accepted, mapParent = map.Parent,
-            pawns = new List<Pawn> { casualty }, arrivalMode = PawnsArrivalModeDefOf.EdgeWalkIn
+            pawns = new List<Pawn> { casualty }, joinPlayer = true,
+            arrivalMode = PawnsArrivalModeDefOf.EdgeWalkIn
         });
-        var shelter = map.mapPawns.FreeColonistsSpawned.FirstOrDefault()?.Position ?? map.Center;
-        quest.AddPart(new QuestPart_WaitForDurationThenExit
-        {
-            inSignal = accepted, mapParent = map.Parent, faction = sponsor, point = shelter,
-            pawns = new List<Pawn> { casualty }, durationTicks = evacuationWindow
-        });
+        quest.AddPart(new QuestPart_EvacuationGuest { guest = casualty, sponsor = sponsor, inSignal = accepted });
 
         var shuttle = QuestGen_Shuttle.GenerateShuttle(owningFaction: sponsor, requiredPawns: new[] { casualty },
             dropEverythingIfUnsatisfied: true, hideControls: false);
@@ -67,11 +68,25 @@ public class WoundedEvacuationQuest : QuestNode
 
     protected virtual void PrepareGuest(Pawn guest)
     {
-        var part = guest.health.hediffSet.GetNotMissingParts().FirstOrDefault(record => record.def == BodyPartDefOf.Leg)
+        var leg = guest.health.hediffSet.GetNotMissingParts().FirstOrDefault(record => record.def == BodyPartDefOf.Leg)
             ?? guest.RaceProps.body.corePart;
-        var injury = HediffMaker.MakeHediff(HediffDefOf.Cut, guest, part);
-        injury.Severity = 8f;
-        guest.health.AddHediff(injury, part);
+        var cut = HediffMaker.MakeHediff(HediffDefOf.Cut, guest, leg);
+        cut.Severity = 9f;
+        guest.health.AddHediff(cut, leg);
+
+        var torso = guest.RaceProps.body.corePart;
+        if (torso != null && torso != leg)
+        {
+            var bruiseDef = DefDatabase<HediffDef>.GetNamedSilentFail("Bruise") ?? HediffDefOf.Cut;
+            var bruise = HediffMaker.MakeHediff(bruiseDef, guest, torso);
+            bruise.Severity = 8f;
+            guest.health.AddHediff(bruise, torso);
+        }
+        HealthUtility.AdjustSeverity(guest, HediffDefOf.BloodLoss, 0.25f);
+        if (guest.playerSettings != null)
+        {
+            guest.playerSettings.selfTend = false;
+        }
     }
 
     protected virtual void AddTerms(Quest quest, Faction sponsor, Map map, Pawn guest, string success)
@@ -123,18 +138,39 @@ public sealed class FoldWitnessEvacuationQuest : WoundedEvacuationQuest
 public sealed class QuestPart_EvacuationGuest : QuestPart
 {
     public Pawn guest;
+    public Faction sponsor;
     public string inSignal;
 
     public override void Notify_QuestSignalReceived(Signal signal)
     {
         base.Notify_QuestSignalReceived(signal);
-        if (signal.tag == inSignal) guest?.guest?.SetGuestStatus(Faction.OfPlayer);
+        if (signal.tag != inSignal || guest == null) return;
+        Faction playerFaction = Current.Game?.World?.factionManager != null ? Faction.OfPlayerSilentFail : null;
+        if (playerFaction != null && guest.Faction != playerFaction)
+        {
+            guest.SetFaction(playerFaction);
+        }
+        if (guest.playerSettings != null)
+        {
+            guest.playerSettings.selfTend = false;
+        }
     }
 
     public override void Cleanup()
     {
-        if (guest?.guest?.HostFaction == Faction.OfPlayer && guest.guest.GuestStatus == GuestStatus.Guest)
-            guest.guest.SetGuestStatus(null);
+        if (guest is { Dead: false, Destroyed: false })
+        {
+            Faction playerFaction = Current.Game?.World?.factionManager != null ? Faction.OfPlayerSilentFail : null;
+            if (playerFaction != null && guest.guest?.HostFaction == playerFaction && guest.guest.GuestStatus == GuestStatus.Guest)
+            {
+                guest.guest.SetGuestStatus(null);
+            }
+            Faction returnFaction = sponsor ?? guest.GetExtraHomeFaction();
+            if (returnFaction != null && playerFaction != null && guest.Faction == playerFaction)
+            {
+                FactionAidWithdrawal.Schedule(guest, returnFaction, quest);
+            }
+        }
         base.Cleanup();
     }
 
@@ -142,6 +178,7 @@ public sealed class QuestPart_EvacuationGuest : QuestPart
     {
         base.ExposeData();
         Scribe_References.Look(ref guest, "guest");
+        Scribe_References.Look(ref sponsor, "sponsor");
         Scribe_Values.Look(ref inSignal, "inSignal");
     }
 }
