@@ -32,7 +32,7 @@ namespace TorannMagic.Integrations
             if (___stat != spread && ___stat != sway) return;
             var verb = thing.TryGetComp<CompEquippable>()?.PrimaryVerb;
             if (verb?.caster is Building_TechnoTurret turret && ceVerb.IsInstanceOfType(verb))
-                __result *= 1f - .01f * Mathf.Clamp(power(turret), 0, 15);
+                __result *= 1f - .03f * Mathf.Clamp(power(turret), 0, 5);
         }
     }
 }

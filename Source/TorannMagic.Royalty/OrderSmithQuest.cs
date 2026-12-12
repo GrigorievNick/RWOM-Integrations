@@ -68,8 +68,7 @@ public sealed class OrderSmithQuest : QuestNode
         if (!Suitable(home)) home = Find.Maps.FirstOrDefault(Suitable);
         order = Find.FactionManager.AllFactionsVisible.FirstOrDefault(faction => faction.def.defName == "TM_WarriorOrder" &&
             !faction.defeated && faction.def.HasRoyalTitles && !faction.HostileTo(Faction.OfPlayer) &&
-            PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive_Colonists
-                .Any(pawn => pawn.royalty?.GetCurrentTitle(faction)?.seniority >= RequiredSeniority));
+            FactionContractRewards.HasColonistWithTitleTier(faction, RequiredSeniority));
         return home != null && order != null;
     }
 }

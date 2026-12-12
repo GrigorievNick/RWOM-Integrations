@@ -16,8 +16,7 @@ public sealed class GuildCargoQuest : StolenArtifactQuest
     protected override string CachePartDef => "TM_Royalty_CovenCargoDepot";
 
     protected override bool CanSponsor(Faction faction)
-        => PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive_Colonists
-            .Any(pawn => pawn.royalty?.GetCurrentTitle(faction)?.seniority >= RequiredSeniority);
+        => FactionContractRewards.HasColonistWithTitleTier(faction, RequiredSeniority);
 
     protected override QuestPart_ReturnCampItem CreateObjective(Site site)
     {

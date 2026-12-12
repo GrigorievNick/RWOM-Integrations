@@ -56,8 +56,7 @@ public sealed class GuildDefectorQuest : QuestNode
         home = slate.Get<Map>("map");
         if (!Valid(home)) home = Find.Maps.FirstOrDefault(Valid);
         guild = Find.FactionManager.AllFactionsVisible.FirstOrDefault(faction => faction.def.defName == "TM_AssassinGuild" &&
-            !faction.defeated && faction.def.HasRoyalTitles && PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive_Colonists
-                .Any(pawn => pawn.royalty?.GetCurrentTitle(faction)?.seniority >= RequiredSeniority));
+            !faction.defeated && faction.def.HasRoyalTitles && FactionContractRewards.HasColonistWithTitleTier(faction, RequiredSeniority));
         coven = Find.FactionManager.AllFactionsVisible.FirstOrDefault(faction =>
             faction.def.defName == "TM_DarkCoven" && !faction.defeated && faction.HostileTo(Faction.OfPlayer));
         return home != null && guild != null && coven != null && Find.Storyteller.difficulty.allowViolentQuests;

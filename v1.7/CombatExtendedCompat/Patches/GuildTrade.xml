@@ -13,13 +13,44 @@
       </value>
     </nomatch>
   </Operation>
-  <Operation Class="PatchOperationAdd">
+  <Operation Class="PatchOperationConditional">
     <xpath>Defs/TraderKindDef[defName="TM_AssassinGuild_Caravan" or defName="TM_AssassinGuild_Base"]/stockGenerators</xpath>
-    <value>
-      <li Class="StockGenerator_Tag">
-        <tradeTag>TM_GuildRifleAmmo</tradeTag>
-        <countRange>25~50</countRange>
-      </li>
-    </value>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/TraderKindDef[defName="TM_AssassinGuild_Caravan" or defName="TM_AssassinGuild_Base"]/stockGenerators</xpath>
+      <value>
+        <li Class="StockGenerator_Tag">
+          <tradeTag>TM_GuildRifleAmmo</tradeTag>
+          <countRange>25~50</countRange>
+        </li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RoyalTitlePermitDef[defName="TM_Permit_AssassinGuild_EquipmentCache"]/royalAid/itemsToDrop/Gun_SmokeLauncher</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="CE_Weapon_GrenadeSmoke"]</xpath>
+      <match Class="PatchOperationSequence">
+        <operations>
+          <li Class="PatchOperationReplace">
+            <xpath>Defs/RoyalTitlePermitDef[defName="TM_Permit_AssassinGuild_EquipmentCache"]/royalAid/itemsToDrop/Gun_SmokeLauncher</xpath>
+            <value>
+              <CE_Weapon_GrenadeSmoke>5</CE_Weapon_GrenadeSmoke>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <xpath>Defs/RoyalTitlePermitDef[defName="TM_Permit_AssassinGuild_EquipmentCache"]/description</xpath>
+            <value>
+              <description>Request a cache containing five smoke grenades, three doses of medicine and six survival meals.</description>
+            </value>
+          </li>
+        </operations>
+      </match>
+      <nomatch Class="PatchOperationReplace">
+        <xpath>Defs/RoyalTitlePermitDef[defName="TM_Permit_AssassinGuild_EquipmentCache"]/royalAid/itemsToDrop/Gun_SmokeLauncher</xpath>
+        <value>
+          <Apparel_SmokepopBelt>1</Apparel_SmokepopBelt>
+        </value>
+      </nomatch>
+    </match>
   </Operation>
 </Patch>

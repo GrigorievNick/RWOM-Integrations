@@ -13,6 +13,19 @@ namespace TorannMagic.Integrations
     {
         private static readonly ConditionalWeakTable<Thing, BeamInterception> interceptedBeams = new();
         private static PropertyInfo beamDamage;
+        private static Map cachedShieldMap;
+        private static MapComponent_MagicalCombat cachedShieldField;
+
+        private static MapComponent_MagicalCombat GetField(Map map)
+        {
+            if (map == null) return null;
+            if (ReferenceEquals(map, cachedShieldMap) && cachedShieldField != null && ReferenceEquals(cachedShieldField.map, map))
+                return cachedShieldField;
+            var field = map.GetComponent<MapComponent_MagicalCombat>();
+            cachedShieldMap = map;
+            cachedShieldField = field;
+            return field;
+        }
 
         internal static void Install(Harmony harmony)
         {
@@ -31,7 +44,7 @@ namespace TorannMagic.Integrations
 
             bool Block(Thing shot, Vector3 from, Vector3 to)
             {
-                var field = shot?.Map?.GetComponent<MapComponent_MagicalCombat>();
+                var field = GetField(shot?.Map);
                 if (field?.HasShieldReceipts != true || shot.Destroyed) return false;
                 var source = (Thing)launcher.GetValue(shot);
                 var start = (Vector2)origin.GetValue(shot);
@@ -71,7 +84,7 @@ namespace TorannMagic.Integrations
                 return;
             }
 
-            var field = __instance.Map?.GetComponent<MapComponent_MagicalCombat>();
+            var field = GetField(__instance.Map);
             if (field?.HasShieldReceipts != true || ___launcher == null) return;
             var start = new Vector3(___origin.x, __0.y, ___origin.y);
             // CE has already resolved terrain and cover before drawing the beam to its actual endpoint.

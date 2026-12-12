@@ -52,8 +52,7 @@ public sealed class CovenRecordsQuest : QuestNode
         home = slate.Get<Map>("map");
         if (!Suitable(home)) home = Find.Maps.FirstOrDefault(Suitable);
         coven = Find.FactionManager.AllFactionsVisible.FirstOrDefault(faction => faction.def.defName == "TM_DarkCoven" &&
-            !faction.defeated && faction.def.HasRoyalTitles && PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive_Colonists
-                .Any(pawn => pawn.royalty?.GetCurrentTitle(faction)?.seniority >= RequiredSeniority));
+            !faction.defeated && faction.def.HasRoyalTitles && FactionContractRewards.HasColonistWithTitleTier(faction, RequiredSeniority));
         return home != null && coven != null;
     }
 }

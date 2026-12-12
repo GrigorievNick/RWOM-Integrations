@@ -55,8 +55,7 @@ public sealed class OrderCrossingQuest : QuestNode
         if (!Suitable(home)) home = Find.Maps.FirstOrDefault(Suitable);
         order = Find.FactionManager.AllFactionsVisible.FirstOrDefault(faction => faction.def.defName == "TM_WarriorOrder" &&
             !faction.defeated && faction.def.HasRoyalTitles && !faction.HostileTo(Faction.OfPlayer) &&
-            PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive_Colonists
-                .Any(pawn => pawn.royalty?.GetCurrentTitle(faction)?.seniority >= RequiredSeniority));
+            FactionContractRewards.HasColonistWithTitleTier(faction, RequiredSeniority));
         guild = Find.FactionManager.AllFactionsVisible.FirstOrDefault(faction => faction.def.defName == "TM_AssassinGuild" &&
             !faction.defeated && faction.HostileTo(Faction.OfPlayer));
         return home != null && order != null && guild != null && Find.Storyteller.difficulty.allowViolentQuests;

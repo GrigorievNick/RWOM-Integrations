@@ -56,9 +56,12 @@ namespace TorannMagic.Integrations.ModernCCCompat
             return summary.HasMagic ? $"M{summary.MagicLevel}" : $"F{summary.MightLevel}";
         }
 
+        private static bool cachedOptionsBetaEnabled;
+
         private static List<ClassOption> Options()
         {
-            if (cachedOptions != null) return cachedOptions;
+            bool betaEnabled = ClassProgressionFeature.Enabled;
+            if (cachedOptions != null && cachedOptionsBetaEnabled == betaEnabled) return cachedOptions;
             var list = new List<ClassOption>();
             var seen = new HashSet<string>(StringComparer.Ordinal);
 
@@ -72,10 +75,13 @@ namespace TorannMagic.Integrations.ModernCCCompat
                 list.Add(new ClassOption(def, deg?.degree ?? 0, label, isMagic, isMight, isVocation));
             }
 
-            // Beta vocations first
-            TryAdd("TM_VocationMage", true, false, true);
-            TryAdd("TM_VocationWarrior", false, true, true);
-            TryAdd("TM_VocationWarriorMage", true, true, true);
+            if (betaEnabled)
+            {
+                // Beta vocations first
+                TryAdd("TM_VocationMage", true, false, true);
+                TryAdd("TM_VocationWarrior", false, true, true);
+                TryAdd("TM_VocationWarriorMage", true, true, true);
+            }
 
             foreach (var entry in TM_ClassGroups.MagicEntriesField)
                 TryAdd(entry.trait, true, false);
@@ -99,6 +105,7 @@ namespace TorannMagic.Integrations.ModernCCCompat
             cachedOptions = list.OrderByDescending(o => o.IsVocation)
                 .ThenBy(o => o.Label, StringComparer.CurrentCultureIgnoreCase)
                 .ToList();
+            cachedOptionsBetaEnabled = betaEnabled;
             return cachedOptions;
         }
 

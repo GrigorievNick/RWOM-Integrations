@@ -62,8 +62,7 @@ public sealed class CovenRitualDefenseQuest : QuestNode
         home = slate.Get<Map>("map");
         if (!Suitable(home)) home = Find.Maps.FirstOrDefault(Suitable);
         coven = Find.FactionManager.AllFactionsVisible.FirstOrDefault(faction => faction.def.defName == "TM_DarkCoven" &&
-            !faction.defeated && faction.def.HasRoyalTitles && PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive_Colonists
-                .Any(pawn => pawn.royalty?.GetCurrentTitle(faction)?.seniority >= RequiredSeniority));
+            !faction.defeated && faction.def.HasRoyalTitles && FactionContractRewards.HasColonistWithTitleTier(faction, RequiredSeniority));
         guild = Find.FactionManager.AllFactionsVisible.FirstOrDefault(faction => faction.def.defName == "TM_AssassinGuild" &&
             !faction.defeated && faction.HostileTo(Faction.OfPlayer));
         return home != null && coven != null && guild != null && Find.Storyteller.difficulty.allowViolentQuests;

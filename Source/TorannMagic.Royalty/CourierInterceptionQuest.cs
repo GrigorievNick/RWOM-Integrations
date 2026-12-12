@@ -47,7 +47,7 @@ public sealed class CourierInterceptionQuest : QuestNode
         };
         quest.AddPart(delivery);
         FactionContractRewards.Add(guild, home, delivery.OutSignalCompleted, favor: 7, goodwill: 15,
-            new ThingDefCount(ThingDef.Named("Gun_SmokeLauncher"), 1),
+            FactionContractRewards.SmokeEquipmentReward(),
             new ThingDefCount(ThingDefOf.MedicineIndustrial, 6));
         quest.End(QuestEndOutcome.Success, inSignal: delivery.OutSignalCompleted, sendStandardLetter: true);
         quest.End(QuestEndOutcome.Fail, inSignal: delivery.OutSignalCompleted + ".Lost", sendStandardLetter: true);

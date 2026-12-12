@@ -65,8 +65,7 @@ public sealed class FoldSurveyQuest : QuestNode
         if (!Suitable(home)) home = Find.Maps.FirstOrDefault(Suitable);
         fold = Find.FactionManager.AllFactionsVisible.FirstOrDefault(faction => faction.def.defName == "Seers" &&
             !faction.defeated && faction.def.HasRoyalTitles && !faction.HostileTo(Faction.OfPlayer) &&
-            PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive_Colonists
-                .Any(pawn => pawn.royalty?.GetCurrentTitle(faction)?.seniority >= RequiredSeniority));
+            FactionContractRewards.HasColonistWithTitleTier(faction, RequiredSeniority));
         return home != null && fold != null;
     }
 }

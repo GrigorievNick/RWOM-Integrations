@@ -1,3 +1,4 @@
+using System.Linq;
 using RimWorld;
 using RimWorld.QuestGen;
 using Verse;
@@ -6,6 +7,28 @@ namespace TorannMagic.Royalty;
 
 internal static class FactionContractRewards
 {
+    internal static RoyalTitleDef MinimumAwardableTitle(Faction faction, int tierIndex)
+    {
+        var titles = faction?.def?.RoyalTitlesAwardableInSeniorityOrderForReading;
+        return titles != null && tierIndex >= 0 && tierIndex < titles.Count ? titles[tierIndex] : null;
+    }
+
+    internal static bool HasColonistWithTitleTier(Faction faction, int tierIndex)
+        => MinimumAwardableTitle(faction, tierIndex) is RoyalTitleDef minTitle
+            && PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive_Colonists
+                .Any(pawn => pawn.royalty?.GetCurrentTitle(faction)?.seniority >= minTitle.seniority);
+
+    internal static ThingDefCount SmokeEquipmentReward()
+    {
+        var smokeLauncher = DefDatabase<ThingDef>.GetNamedSilentFail("Gun_SmokeLauncher");
+        if (smokeLauncher != null) return new ThingDefCount(smokeLauncher, 1);
+        var ceSmokeGrenade = DefDatabase<ThingDef>.GetNamedSilentFail("CE_Weapon_GrenadeSmoke");
+        if (ceSmokeGrenade != null) return new ThingDefCount(ceSmokeGrenade, 5);
+        var smokepop = DefDatabase<ThingDef>.GetNamedSilentFail("Apparel_SmokepopBelt");
+        if (smokepop != null) return new ThingDefCount(smokepop, 1);
+        return new ThingDefCount(ThingDefOf.MedicineIndustrial, 2);
+    }
+
     internal static void Add(Faction sponsor, Map home, string success, int favor, int goodwill, params ThingDefCount[] supplies)
         => AddAlternatives(sponsor, home, success, favor, goodwill, supplies);
 

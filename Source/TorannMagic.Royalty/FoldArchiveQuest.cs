@@ -47,8 +47,7 @@ public sealed class FoldArchiveQuest : QuestNode
         if (!Suitable(home)) home = Find.Maps.FirstOrDefault(Suitable);
         fold = Find.FactionManager.AllFactionsVisible.FirstOrDefault(faction => faction.def.defName == "Seers" &&
             !faction.defeated && faction.def.HasRoyalTitles && !faction.HostileTo(Faction.OfPlayer) &&
-            PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive_Colonists
-                .Any(pawn => pawn.royalty?.GetCurrentTitle(faction)?.seniority >= RequiredSeniority));
+            FactionContractRewards.HasColonistWithTitleTier(faction, RequiredSeniority));
         coven = Find.FactionManager.AllFactionsVisible.FirstOrDefault(faction => faction.def.defName == "TM_DarkCoven" &&
             !faction.defeated && faction.HostileTo(Faction.OfPlayer));
         return home != null && fold != null && coven != null && Find.Storyteller.difficulty.allowViolentQuests;

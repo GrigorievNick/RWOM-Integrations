@@ -15,8 +15,7 @@ public sealed class CovenVaultQuest : StolenArtifactQuest
     protected override string CachePartDef => "TM_Royalty_OrderSealedVault";
 
     protected override bool CanSponsor(Faction faction)
-        => PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive_Colonists
-            .Any(pawn => pawn.royalty?.GetCurrentTitle(faction)?.seniority >= RequiredSeniority);
+        => FactionContractRewards.HasColonistWithTitleTier(faction, RequiredSeniority);
 
     protected override QuestPart_ReturnCampItem CreateObjective(RimWorld.Planet.Site site) => new() { camp = site };
 

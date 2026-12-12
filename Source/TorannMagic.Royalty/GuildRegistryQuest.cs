@@ -13,8 +13,7 @@ public sealed class GuildRegistryQuest : StolenArtifactQuest
     protected override string CachePartDef => "TM_Royalty_CovenRegistryCache";
 
     protected override bool CanSponsor(Faction faction)
-        => PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive_Colonists
-            .Any(pawn => pawn.royalty?.GetCurrentTitle(faction)?.seniority >= 2);
+        => FactionContractRewards.HasColonistWithTitleTier(faction, 2);
 
     protected override QuestPart_ReturnCampItem CreateObjective(Site site) => new() { camp = site };
 
@@ -25,7 +24,7 @@ public sealed class GuildRegistryQuest : StolenArtifactQuest
             faction = sponsor, minimumTitle = sponsor.def.RoyalTitlesAwardableInSeniorityOrderForReading[2]
         });
         FactionContractRewards.Add(sponsor, home, success, favor: 8, goodwill: 15,
-            new ThingDefCount(ThingDef.Named("TM_CastScroll_Blink"), 2), new ThingDefCount(ThingDef.Named("Gun_SmokeLauncher"), 1));
+            new ThingDefCount(ThingDef.Named("TM_CastScroll_Blink"), 2), FactionContractRewards.SmokeEquipmentReward());
     }
 }
 

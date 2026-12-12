@@ -97,20 +97,24 @@ namespace TorannMagic.Integrations
             }
         }
 
-        private static void RefreshVerb(CompEquippable __instance, Verb __result) =>
+        private static void RefreshVerb(CompEquippable __instance, Verb __result)
+        {
+            if (!CompCombatExtendedTechnoWeapon.HasAnyCopy) return;
             __instance.parent.TryGetComp<CompCombatExtendedTechnoWeapon>()?.Refresh(__result);
+        }
 
         private static void ApplyRank(Thing thing, StatDef ___stat, ref float __result)
         {
+            if (!CompCombatExtendedTechnoWeapon.HasAnyCopy) return;
             if (___stat != StatDefOf.RangedWeapon_Cooldown && ___stat != StatDefOf.RangedWeapon_DamageMultiplier) return;
             var identity = thing.TryGetComp<CompCombatExtendedTechnoWeapon>();
             if (identity?.IsCopy != true) return;
-            __result *= 1f + (___stat == StatDefOf.RangedWeapon_Cooldown ? -.02f : .02f) * identity.Power;
+            __result *= 1f + (___stat == StatDefOf.RangedWeapon_Cooldown ? -.04f : .04f) * Mathf.Clamp(identity.Power, 0, 8);
         }
 
         private static void VanishOnDrop(bool __result, ref ThingWithComps resultingEq)
         {
-            if (!__result || resultingEq?.TryGetComp<CompCombatExtendedTechnoWeapon>()?.IsCopy != true) return;
+            if (!__result || !CompCombatExtendedTechnoWeapon.HasAnyCopy || resultingEq?.TryGetComp<CompCombatExtendedTechnoWeapon>()?.IsCopy != true) return;
             if (!resultingEq.Destroyed) resultingEq.Destroy(DestroyMode.Vanish);
             resultingEq = null;
         }
@@ -118,12 +122,13 @@ namespace TorannMagic.Integrations
         private static void KeepCopyEquipped(ThingComp __instance, ref bool __0)
         {
             // A fresh copy is empty by design. Leave it available for reloading when CE finds no sidearm.
-            if (__0 && (__instance.parent as Pawn)?.equipment?.Primary?.TryGetComp<CompCombatExtendedTechnoWeapon>()?.IsCopy == true)
+            if (__0 && CompCombatExtendedTechnoWeapon.HasAnyCopy && (__instance.parent as Pawn)?.equipment?.Primary?.TryGetComp<CompCombatExtendedTechnoWeapon>()?.IsCopy == true)
                 __0 = false;
         }
 
         private static void RestoreModeBurst(ThingComp __instance)
         {
+            if (!CompCombatExtendedTechnoWeapon.HasAnyCopy) return;
             var weapon = __instance.parent;
             var identity = weapon.TryGetComp<CompCombatExtendedTechnoWeapon>();
             if (identity?.IsCopy == true)
@@ -132,28 +137,57 @@ namespace TorannMagic.Integrations
 
         private static void PreventSale(Thing __0, ref bool __result)
         {
-            if (__result && __0?.TryGetComp<CompCombatExtendedTechnoWeapon>()?.IsCopy == true) __result = false;
+            if (__result && CompCombatExtendedTechnoWeapon.HasAnyCopy && __0?.TryGetComp<CompCombatExtendedTechnoWeapon>()?.IsCopy == true) __result = false;
         }
     }
 
     public sealed class CompCombatExtendedTechnoWeapon : ThingComp
     {
+        private static volatile bool hasAnyCopy;
+        private static int activeGameHash;
+        private static ThingDef cachedBaseLabelDef;
+
+        private static void EnsureCurrentGame()
+        {
+            int gameHash = Current.Game != null ? System.Runtime.CompilerServices.RuntimeHelpers.GetHashCode(Current.Game) : 0;
+            if (gameHash != activeGameHash)
+            {
+                hasAnyCopy = false;
+                activeGameHash = gameHash;
+            }
+        }
+
+        internal static bool HasAnyCopy
+        {
+            get
+            {
+                EnsureCurrentGame();
+                return hasAnyCopy;
+            }
+        }
+
         private int power = -1;
         private VerbProperties enhanced;
         private int enhancedBurst;
 
         internal bool IsCopy => power >= 0;
         internal int Power => power;
-        internal void Mark(int rank) => power = Math.Max(0, rank);
+        internal void Mark(int rank)
+        {
+            EnsureCurrentGame();
+            power = Math.Max(0, rank);
+            hasAnyCopy = true;
+        }
 
         internal void Refresh(Verb verb)
         {
             if (power <= 0 || verb?.verbProps == null || verb.verbProps == enhanced) return;
+            int clamped = Mathf.Clamp(power, 0, 8);
             var properties = verb.verbProps.MemberwiseClone();
-            properties.range *= 1f + .02f * power;
-            properties.warmupTime *= 1f - .02f * power;
-            properties.burstShotCount = Mathf.Max(1, Mathf.RoundToInt(properties.burstShotCount * (1f + .02f * power)));
-            properties.ticksBetweenBurstShots = Mathf.Max(1, Mathf.RoundToInt(properties.ticksBetweenBurstShots * (1f - .02f * power)));
+            properties.range *= 1f + .04f * clamped;
+            properties.warmupTime *= 1f - .04f * clamped;
+            properties.burstShotCount = Mathf.Max(1, Mathf.RoundToInt(properties.burstShotCount * (1f + .04f * clamped)));
+            properties.ticksBetweenBurstShots = Mathf.Max(1, Mathf.RoundToInt(properties.ticksBetweenBurstShots * (1f - .04f * clamped)));
             enhancedBurst = properties.burstShotCount;
             enhanced = properties;
             verb.verbProps = properties;
@@ -166,10 +200,21 @@ namespace TorannMagic.Integrations
                 enhanced.burstShotCount = enhancedBurst;
         }
 
-        public override string TransformLabel(string label) => IsCopy
-            ? label + " (" + ThingDef.Named("TM_TechnoWeapon_Base0").label + ")"
-            : label;
+        public override string TransformLabel(string label)
+        {
+            if (!IsCopy) return label;
+            cachedBaseLabelDef ??= DefDatabase<ThingDef>.GetNamed("TM_TechnoWeapon_Base0");
+            return label + " (" + cachedBaseLabelDef.label + ")";
+        }
 
-        public override void PostExposeData() => Scribe_Values.Look(ref power, "TM_ceTechnoWeaponPower", -1);
+        public override void PostExposeData()
+        {
+            Scribe_Values.Look(ref power, "TM_ceTechnoWeaponPower", -1);
+            if (power >= 0)
+            {
+                EnsureCurrentGame();
+                hasAnyCopy = true;
+            }
+        }
     }
 }

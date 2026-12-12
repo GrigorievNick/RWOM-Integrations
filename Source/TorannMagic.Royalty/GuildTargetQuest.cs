@@ -41,7 +41,7 @@ public sealed class GuildTargetQuest : QuestNode
         };
         quest.AddPart(objective);
         FactionContractRewards.Add(guild, home, objective.OutSignalCompleted, favor: 10, goodwill: 16,
-            new ThingDefCount(ThingDef.Named("BookOfShadow"), 1), new ThingDefCount(ThingDef.Named("Gun_SmokeLauncher"), 1));
+            new ThingDefCount(ThingDef.Named("BookOfShadow"), 1), FactionContractRewards.SmokeEquipmentReward());
         quest.End(QuestEndOutcome.Success, inSignal: objective.OutSignalCompleted, sendStandardLetter: true);
         quest.End(QuestEndOutcome.Fail, inSignal: objective.OutSignalCompleted + ".Escaped", sendStandardLetter: true);
         quest.AddDeadline(8 * GenDate.TicksPerDay);
@@ -53,8 +53,7 @@ public sealed class GuildTargetQuest : QuestNode
         home = slate.Get<Map>("map");
         if (!Valid(home)) home = Find.Maps.FirstOrDefault(Valid);
         guild = Find.FactionManager.AllFactionsVisible.FirstOrDefault(faction => faction.def.defName == "TM_AssassinGuild" &&
-            !faction.defeated && faction.def.HasRoyalTitles && PawnsFinder.AllMapsCaravansAndTravellingTransporters_Alive_Colonists
-                .Any(pawn => pawn.royalty?.GetCurrentTitle(faction)?.seniority >= 3));
+            !faction.defeated && faction.def.HasRoyalTitles && FactionContractRewards.HasColonistWithTitleTier(faction, 3));
         coven = Find.FactionManager.AllFactionsVisible.FirstOrDefault(faction =>
             faction.def.defName == "TM_DarkCoven" && !faction.defeated && faction.HostileTo(Faction.OfPlayer));
         return home != null && guild != null && coven != null && Find.Storyteller.difficulty.allowViolentQuests;
