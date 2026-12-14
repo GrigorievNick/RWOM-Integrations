@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Title_ArcaneFold_1.label>Посвячений</TM_Title_ArcaneFold_1.label>
+  <TM_Title_ArcaneFold_2.label>Адепт Згину</TM_Title_ArcaneFold_2.label>
+  <TM_Title_ArcaneFold_3.label>Хранитель сувоїв</TM_Title_ArcaneFold_3.label>
+  <TM_Title_ArcaneFold_4.label>Архіваріус Згину</TM_Title_ArcaneFold_4.label>
+  <TM_Title_ArcaneFold_5.label>Тлумач рун</TM_Title_ArcaneFold_5.label>
+  <TM_Title_ArcaneFold_6.label>Вартовий печаток</TM_Title_ArcaneFold_6.label>
+  <TM_Title_ArcaneFold_7.label>Магістр Згину</TM_Title_ArcaneFold_7.label>
+  <TM_Title_ArcaneFold_8.label>Охоронець Згину</TM_Title_ArcaneFold_8.label>
+  <TM_Title_ArcaneFold_9.label>Верховний магістр</TM_Title_ArcaneFold_9.label>
+  <TM_Title_ArcaneFold_10.label>Архонт Згину</TM_Title_ArcaneFold_10.label>
+  <TM_Title_WarriorOrder_1.label>Новобранець</TM_Title_WarriorOrder_1.label>
+  <TM_Title_WarriorOrder_2.label>Зброєносець</TM_Title_WarriorOrder_2.label>
+  <TM_Title_WarriorOrder_3.label>Щитоносець</TM_Title_WarriorOrder_3.label>
+  <TM_Title_WarriorOrder_4.label>Клинок Ордену</TM_Title_WarriorOrder_4.label>
+  <TM_Title_WarriorOrder_5.label>Ветеран Ордену</TM_Title_WarriorOrder_5.label>
+  <TM_Title_WarriorOrder_6.label>Прапороносець</TM_Title_WarriorOrder_6.label>
+  <TM_Title_WarriorOrder_7.label>Капітан Ордену</TM_Title_WarriorOrder_7.label>
+  <TM_Title_WarriorOrder_8.label>Командор Ордену</TM_Title_WarriorOrder_8.label>
+  <TM_Title_WarriorOrder_9.label>Маршал Ордену</TM_Title_WarriorOrder_9.label>
+  <TM_Title_WarriorOrder_10.label>Великий маршал</TM_Title_WarriorOrder_10.label>
+  <TM_Title_DarkCoven_1.label>Шукач Кола</TM_Title_DarkCoven_1.label>
+  <TM_Title_DarkCoven_2.label>Послушник Кола</TM_Title_DarkCoven_2.label>
+  <TM_Title_DarkCoven_3.label>Тлумач печаток</TM_Title_DarkCoven_3.label>
+  <TM_Title_DarkCoven_4.label>Заклинач Кола</TM_Title_DarkCoven_4.label>
+  <TM_Title_DarkCoven_5.label>Закликач Кола</TM_Title_DarkCoven_5.label>
+  <TM_Title_DarkCoven_6.label>Хранитель забороненої печатки</TM_Title_DarkCoven_6.label>
+  <TM_Title_DarkCoven_7.label>Магістр Кола</TM_Title_DarkCoven_7.label>
+  <TM_Title_DarkCoven_8.label>Володар ритуалів</TM_Title_DarkCoven_8.label>
+  <TM_Title_DarkCoven_9.label>Архімаг Кола</TM_Title_DarkCoven_9.label>
+  <TM_Title_DarkCoven_10.label>Верховний магістр Кола</TM_Title_DarkCoven_10.label>
+  <TM_Title_AssassinGuild_1.label>Інформатор</TM_Title_AssassinGuild_1.label>
+  <TM_Title_AssassinGuild_2.label>Зв'язковий</TM_Title_AssassinGuild_2.label>
+  <TM_Title_AssassinGuild_3.label>Спостерігач</TM_Title_AssassinGuild_3.label>
+  <TM_Title_AssassinGuild_4.label>Ловець</TM_Title_AssassinGuild_4.label>
+  <TM_Title_AssassinGuild_5.label>Клинок Гільдії</TM_Title_AssassinGuild_5.label>
+  <TM_Title_AssassinGuild_6.label>Тінь Гільдії</TM_Title_AssassinGuild_6.label>
+  <TM_Title_AssassinGuild_7.label>Старший агент</TM_Title_AssassinGuild_7.label>
+  <TM_Title_AssassinGuild_8.label>Майстер контрактів</TM_Title_AssassinGuild_8.label>
+  <TM_Title_AssassinGuild_9.label>Хранитель імен</TM_Title_AssassinGuild_9.label>
+  <TM_Title_AssassinGuild_10.label>Перший клинок</TM_Title_AssassinGuild_10.label>
+</LanguageData>

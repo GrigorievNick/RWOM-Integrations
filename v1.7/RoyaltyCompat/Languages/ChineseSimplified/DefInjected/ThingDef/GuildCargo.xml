@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_CargoDecoy.description>为特定刺客公会契约准备的秘社货物仿制品。将其带到指定中转站以调换真品。</TM_Royalty_CargoDecoy.description>
+  <TM_Royalty_CargoDecoy.label>公会调换赝品</TM_Royalty_CargoDecoy.label>
+  <TM_Royalty_CovenCargo.description>公会要求交付的密封货物真品。</TM_Royalty_CovenCargo.description>
+  <TM_Royalty_CovenCargo.label>秘社货物</TM_Royalty_CovenCargo.label>
+  <TM_Royalty_CovenCargoCrate.description>秘社中转站内的密封货箱。携带公会调换赝品时，殖民者可取出货物真品并将赝品留在箱内。强行破坏货箱会毁掉箱内物品。</TM_Royalty_CovenCargoCrate.description>
+  <TM_Royalty_CovenCargoCrate.label>密封的秘社货箱</TM_Royalty_CovenCargoCrate.label>
+</LanguageData>

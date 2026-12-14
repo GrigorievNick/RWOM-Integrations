@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_FoldRestoreSeal>防護の封印を修復する</TM_Royalty_FoldRestoreSeal>
+  <TM_Royalty_FoldSealDamaged>防護の封印が損傷しています。</TM_Royalty_FoldSealDamaged>
+  <TM_Royalty_FoldSealNeedsOffering>到達可能な封印と、{0}個の未加工マジサイトのスタックが必要です</TM_Royalty_FoldSealNeedsOffering>
+  <TM_Royalty_FoldSealRestored>防護の封印が修復されました。</TM_Royalty_FoldSealRestored>
+</LanguageData>

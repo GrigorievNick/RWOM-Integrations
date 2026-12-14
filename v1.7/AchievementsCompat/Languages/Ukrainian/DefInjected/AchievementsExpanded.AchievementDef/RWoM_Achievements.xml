@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Achievement_dedication.label>Обраний шлях</TM_Achievement_dedication.label>
+  <TM_Achievement_dedication.description>Здобудьте основу свого першого класу ігровим шляхом у новій системі прогресії.</TM_Achievement_dedication.description>
+  <TM_Achievement_mastery.label>Майстер мистецтва</TM_Achievement_mastery.label>
+  <TM_Achievement_mastery.description>Просуньте клас від ступеня адепта до майстра, завершивши його навчання.</TM_Achievement_mastery.description>
+  <TM_Achievement_ascension.label>Понад майстерністю</TM_Achievement_ascension.label>
+  <TM_Achievement_ascension.description>Завершіть вознесіння класу після досягнення ступеня майстра.</TM_Achievement_ascension.description>
+  <TM_Achievement_hybrid.label>Два мистецтва, єдиний шлях</TM_Achievement_hybrid.label>
+  <TM_Achievement_hybrid.description>Досягніть ступеня майстра на шляху Мандрівника — Воїна-мага.</TM_Achievement_hybrid.description>
+  <TM_Achievement_rebirth.label>За межею смертної оболонки</TM_Achievement_rebirth.label>
+  <TM_Achievement_rebirth.description>Проведіть оплачений ритуал переродження Духа для своєї колонії.</TM_Achievement_rebirth.description>
+  <TM_Achievement_ship.label>Арканні обрії</TM_Achievement_ship.label>
+  <TM_Achievement_ship.description>Запустіть гравікорабель колонії, оснащений магічним гравідвигуном.</TM_Achievement_ship.description>
+</LanguageData>

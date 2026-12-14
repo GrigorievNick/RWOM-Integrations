@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Permit_ArcaneFold_MagicyteSupply.label>suministro de magicita</TM_Permit_ArcaneFold_MagicyteSupply.label>
+  <TM_Permit_ArcaneFold_MagicyteSupply.description>Solicita un envío de 60 de magicita sin refinar.</TM_Permit_ArcaneFold_MagicyteSupply.description>
+  <TM_Permit_WarriorOrder_FieldSupplies.label>suministros de campaña</TM_Permit_WarriorOrder_FieldSupplies.label>
+  <TM_Permit_WarriorOrder_FieldSupplies.description>Solicita un envío de 12 comidas de supervivencia y 6 dosis de medicina.</TM_Permit_WarriorOrder_FieldSupplies.description>
+  <TM_Permit_DarkCoven_ReagentCache.label>alijo de reactivos</TM_Permit_DarkCoven_ReagentCache.label>
+  <TM_Permit_DarkCoven_ReagentCache.description>Solicita un alijo con 40 de magicita sin refinar y 2 pociones de maná.</TM_Permit_DarkCoven_ReagentCache.description>
+  <TM_Permit_AssassinGuild_EquipmentCache.label>alijo de equipo</TM_Permit_AssassinGuild_EquipmentCache.label>
+  <TM_Permit_AssassinGuild_EquipmentCache.description>Solicita un alijo con un lanzahumo, tres dosis de medicina y seis comidas de supervivencia.</TM_Permit_AssassinGuild_EquipmentCache.description>
+  <TM_Permit_ArcaneFold_ScrollSelection.label>pergamino del archivo</TM_Permit_ArcaneFold_ScrollSelection.label>
+  <TM_Permit_ArcaneFold_ScrollSelection.description>Elige un pergamino de lanzamiento de los archivos: Curar, Parpadeo o Purificar.</TM_Permit_ArcaneFold_ScrollSelection.description>
+  <TM_Permit_WarriorOrder_Arsenal.label>arsenal de la Orden</TM_Permit_WarriorOrder_Arsenal.label>
+  <TM_Permit_WarriorOrder_Arsenal.description>Elige un arma del arsenal de la Orden: una lanza de elefante, un colmillo de elefante o un arco de elefante.</TM_Permit_WarriorOrder_Arsenal.description>
+  <TM_Permit_DarkCoven_ForbiddenScroll.label>pergamino prohibido</TM_Permit_DarkCoven_ForbiddenScroll.label>
+  <TM_Permit_DarkCoven_ForbiddenScroll.description>Solicita una entrega discreta del pergamino de nigromante Consumir cadáveres en masa.</TM_Permit_DarkCoven_ForbiddenScroll.description>
+  <TM_Permit_AssassinGuild_Intelligence.label>inteligencia del objetivo</TM_Permit_AssassinGuild_Intelligence.label>
+  <TM_Permit_AssassinGuild_Intelligence.description>Solicita al Gremio un informe sobre los guardias del lugar de un contrato activo.</TM_Permit_AssassinGuild_Intelligence.description>
+  <TM_Permit_ArcaneFold_FieldHealer.label>llamar sanador de campaña</TM_Permit_ArcaneFold_FieldHealer.label>
+  <TM_Permit_ArcaneFold_FieldHealer.description>Solicita un sanador de campaña en lanzadera durante tres días. Puede atender a colonos y realizar operaciones médicas. Asegúrate de que embarque en la lanzadera de regreso.</TM_Permit_ArcaneFold_FieldHealer.description>
+  <TM_Permit_WarriorOrder_DefenseSquad.label>llamar defensores de la Orden</TM_Permit_WarriorOrder_DefenseSquad.label>
+  <TM_Permit_WarriorOrder_DefenseSquad.description>Llama a tres caballeros de la Orden de Guerreros para defender la colonia.</TM_Permit_WarriorOrder_DefenseSquad.description>
+  <TM_Permit_DarkCoven_BoundElemental.label>vincular un elemental de tierra</TM_Permit_DarkCoven_BoundElemental.label>
+  <TM_Permit_DarkCoven_BoundElemental.description>Invoca el sello del Círculo para llamar a un elemental menor de tierra. Custodiará la colonia de quien llama durante doce horas.</TM_Permit_DarkCoven_BoundElemental.description>
+  <TM_Permit_AssassinGuild_FieldScout.label>llamar explorador del Gremio</TM_Permit_AssassinGuild_FieldScout.label>
+  <TM_Permit_AssassinGuild_FieldScout.description>Llama a un explorador mientras estés en el lugar de un contrato activo del Gremio. Puedes dirigirlo para explorar o combatir hasta un día, hasta que abandone el lugar o hasta que termine el contrato.</TM_Permit_AssassinGuild_FieldScout.description>
+  <TM_Permit_ArcaneFold_ArchiveMarket.label>abrir mercado del archivo</TM_Permit_ArcaneFold_ArchiveMarket.label>
+  <TM_Permit_ArcaneFold_ArchiveMarket.description>Solicita acceso al catálogo orbital restringido del Pliegue. El comerciante dispone de tomos raros, pergaminos de lanzamiento y magicita. Paga la mercancía con plata mediante el sistema habitual de comercio orbital.</TM_Permit_ArcaneFold_ArchiveMarket.description>
+  <TM_Permit_WarriorOrder_CaravanEscort.label>solicitar escolta de caravana</TM_Permit_WarriorOrder_CaravanEscort.label>
+  <TM_Permit_WarriorOrder_CaravanEscort.description>Pide a dos caballeros que acompañen a tu caravana hasta su destino actual durante un máximo de siete días. Combatirán a tu lado si la caravana es atacada y se marcharán al llegar al destino o si cambias la ruta.</TM_Permit_WarriorOrder_CaravanEscort.description>
+  <TM_Permit_DarkCoven_Ritualist.label>llamar ritualista del Aquelarre</TM_Permit_DarkCoven_Ritualist.label>
+  <TM_Permit_DarkCoven_Ritualist.description>Solicita un conjurador armado del Aquelarre mientras estés en el mapa de un contrato activo del Aquelarre. El ritualista se unirá a tu expedición durante un día, hasta que abandones el lugar o hasta finalizar el contrato.</TM_Permit_DarkCoven_Ritualist.description>
+  <TM_Permit_AssassinGuild_Extraction.label>llamar lanzadera de extracción</TM_Permit_AssassinGuild_Extraction.label>
+  <TM_Permit_AssassinGuild_Extraction.description>Llama a una lanzadera sin distintivos al mapa de un contrato activo del Gremio. Embarca a tu expedición e indica un destino a la lanzadera mediante los controles habituales de lanzamiento.</TM_Permit_AssassinGuild_Extraction.description>
+  <TM_Permit_ArcaneFold_MasterTome.label>encargar un tomo de maestría</TM_Permit_ArcaneFold_MasterTome.label>
+  <TM_Permit_ArcaneFold_MasterTome.description>Elige un tomo de maestría del archivo restringido: Arcanista, Cronomante o Encantador.</TM_Permit_ArcaneFold_MasterTome.description>
+  <TM_Permit_WarriorOrder_MarshalArmory.label>encargar equipo de la Orden</TM_Permit_WarriorOrder_MarshalArmory.label>
+  <TM_Permit_WarriorOrder_MarshalArmory.description>Elige una pieza de la armería del gran mariscal: un sable de thrumbo, un arco de thrumbo o una armadura real.</TM_Permit_WarriorOrder_MarshalArmory.description>
+  <TM_Permit_DarkCoven_RelicOfTheCircle.label>reclamar una reliquia del Círculo</TM_Permit_DarkCoven_RelicOfTheCircle.label>
+  <TM_Permit_DarkCoven_RelicOfTheCircle.description>Elige una reliquia para entrega discreta: un Orbe de almas, un Orbe necrótico o el Anillo de malicia.</TM_Permit_DarkCoven_RelicOfTheCircle.description>
+  <TM_Permit_AssassinGuild_OperationSquad.label>contratar escuadra del Gremio</TM_Permit_AssassinGuild_OperationSquad.label>
+  <TM_Permit_AssassinGuild_OperationSquad.description>Contrata a un acechador, un mago sombrío y una hoja hechizada del Gremio para la operación actual. Se retirarán tras un día, cuando el grupo abandone el lugar o cuando termine el contrato.</TM_Permit_AssassinGuild_OperationSquad.description>
+</LanguageData>

@@ -6,7 +6,7 @@
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
-  <modVersion>1.7.2.25</modVersion>
+  <modVersion>1.7.2.29</modVersion>
   <modDependencies>
     <li>
       <packageId>huginn.rwom.core</packageId>

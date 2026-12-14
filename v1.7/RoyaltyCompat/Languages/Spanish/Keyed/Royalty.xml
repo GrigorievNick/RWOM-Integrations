@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_ArchiveMarketOpen>Contactar con el comerciante actual del archivo</TM_Royalty_ArchiveMarketOpen>
+  <TM_Royalty_ArchiveMarketRestricted>Solo un colono con el privilegio de archivo del Pliegue puede usar este mercado.</TM_Royalty_ArchiveMarketRestricted>
+  <TM_Royalty_CacheNoLandingSpot>No hay ningún lugar despejado al aire libre para el alijo cerca de quien llama.</TM_Royalty_CacheNoLandingSpot>
+  <TM_Royalty_ElementalArrived>El elemental vinculado del Círculo defenderá la colonia durante doce horas.</TM_Royalty_ElementalArrived>
+  <TM_Royalty_ElementalNoRoom>No hay espacio para invocar al elemental cerca de quien llama.</TM_Royalty_ElementalNoRoom>
+  <TM_Royalty_EscortDeparted>La escolta de caravana de la Orden ha finalizado.</TM_Royalty_EscortDeparted>
+  <TM_Royalty_EscortJoined>Dos caballeros de la Orden se han unido a la caravana.</TM_Royalty_EscortJoined>
+  <TM_Royalty_EscortNeedsRoute>La Orden requiere una caravana con ruta activa, una colonia no hostil y sin otra escolta ya asignada.</TM_Royalty_EscortNeedsRoute>
+  <TM_Royalty_ExtractionDispatched>El Gremio ha enviado una lanzadera sin distintivos.</TM_Royalty_ExtractionDispatched>
+  <TM_Royalty_ExtractionNoContract>El Gremio puede extraerte desde el lugar de un contrato activo del Gremio en la superficie del planeta.</TM_Royalty_ExtractionNoContract>
+  <TM_Royalty_ExtractionNoLanding>No se ha encontrado una zona de aterrizaje adecuada para la lanzadera cerca de quien llama.</TM_Royalty_ExtractionNoLanding>
+  <TM_Royalty_FieldSpecialistNoContract>Debes encontrarte en el lugar de un contrato activo de esta facción sin otro especialista en servicio.</TM_Royalty_FieldSpecialistNoContract>
+  <TM_Royalty_GuildSquadArrivedText>Tres combatientes del Gremio se han unido a la operación. Se retirarán tras un día, al abandonar el lugar o cuando termine el contrato.</TM_Royalty_GuildSquadArrivedText>
+  <TM_Royalty_GuildSquadArrivedTitle>Escuadra del Gremio en posición</TM_Royalty_GuildSquadArrivedTitle>
+  <TM_Royalty_GuildSquadWithdrew>La escuadra del Gremio se ha retirado.</TM_Royalty_GuildSquadWithdrew>
+  <TM_Royalty_IntelligenceCount>Defensores activos en el lugar: {0}. Roles observados: {1}.</TM_Royalty_IntelligenceCount>
+  <TM_Royalty_IntelligenceEstimate>Fuerza defensiva estimada: {0} puntos de amenaza. Defensores probables: {1}.</TM_Royalty_IntelligenceEstimate>
+  <TM_Royalty_IntelligenceNoTarget>Ningún contrato activo del Gremio tiene un lugar que explorar.</TM_Royalty_IntelligenceNoTarget>
+  <TM_Royalty_IntelligenceReport>Objetivo: {0}\nFacción defensora: {1}\n\n{2}</TM_Royalty_IntelligenceReport>
+  <TM_Royalty_IntelligenceTitle>Informe de inteligencia del Gremio</TM_Royalty_IntelligenceTitle>
+  <TM_Royalty_OathAmbushDesc>{RIVAL_name} ha descubierto el encuentro. Protege al emisario y ahuyenta o reduce a los atacantes. El juramento podrá realizarse cuando el emisario esté a salvo.</TM_Royalty_OathAmbushDesc>
+  <TM_Royalty_OathAmbushTitle>Emboscada en el punto de encuentro</TM_Royalty_OathAmbushTitle>
+  <TM_Royalty_OathChoiceDesc>El emisario de {FACTION_name} está listo para escuchar el juramento de un colono. El título pertenecerá a ese colono. La relación de la colonia con la facción es un asunto aparte.</TM_Royalty_OathChoiceDesc>
+  <TM_Royalty_OathChoiceTitle>Un juramento de servicio</TM_Royalty_OathChoiceTitle>
+  <TM_Royalty_OathDecline>Marcharse sin jurar</TM_Royalty_OathDecline>
+  <TM_Royalty_OathFailed>El encuentro secreto ha terminado sin juramento.</TM_Royalty_OathFailed>
+  <TM_Royalty_OathInvitationDesc>{FACTION_name} ha dejado instrucciones para una reunión privada. Envía una caravana en un plazo de seis días si uno de tus colonos desea prestar juramento y obtener el primer título. El punto de encuentro podría estar comprometido.</TM_Royalty_OathInvitationDesc>
+  <TM_Royalty_OathInvitationTitle>Invitación secreta</TM_Royalty_OathInvitationTitle>
+  <TM_Royalty_OathSwear>Hacer que {PAWN_labelShort} preste juramento</TM_Royalty_OathSwear>
+  <TM_Royalty_OathVisit>Acudir al encuentro secreto</TM_Royalty_OathVisit>
+  <TM_Royalty_OrderBannerCampSecured>El campamento del Gremio ha sido despejado. Ya puedes devolver el estandarte a la Orden.</TM_Royalty_OrderBannerCampSecured>
+  <TM_Royalty_RitualistArrivedText>El ritualista del Aquelarre se ha unido a tu expedición. Se retirará tras un día, cuando abandone el lugar o cuando termine el contrato.</TM_Royalty_RitualistArrivedText>
+  <TM_Royalty_RitualistArrivedTitle>Ritualista del Aquelarre en posición</TM_Royalty_RitualistArrivedTitle>
+  <TM_Royalty_RitualistWithdrew>El ritualista del Aquelarre se ha retirado.</TM_Royalty_RitualistWithdrew>
+  <TM_Royalty_ScoutArrivedText>El explorador del Gremio se ha unido a la expedición. Se retirará tras un día, cuando abandone el lugar o cuando termine el contrato.</TM_Royalty_ScoutArrivedText>
+  <TM_Royalty_ScoutArrivedTitle>Explorador del Gremio en posición</TM_Royalty_ScoutArrivedTitle>
+  <TM_Royalty_ScoutWithdrew>El explorador del Gremio se ha retirado.</TM_Royalty_ScoutWithdrew>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_CovenCargo.label>remessa do Coven</TM_Royalty_CovenCargo.label>
+  <TM_Royalty_CovenCargo.description>A remessa selada original que a Guilda deseja receber.</TM_Royalty_CovenCargo.description>
+  <TM_Royalty_CargoDecoy.label>remessa substituta da Guilda</TM_Royalty_CargoDecoy.label>
+  <TM_Royalty_CargoDecoy.description>Uma réplica da remessa do Coven preparada para um contrato específico da Guilda de Assassinos. Leve-a ao depósito marcado para substituir o original.</TM_Royalty_CargoDecoy.description>
+  <TM_Royalty_CovenCargoCrate.label>caixa de carga selada do Coven</TM_Royalty_CovenCargoCrate.label>
+  <TM_Royalty_CovenCargoCrate.description>Uma caixa selada no depósito do Coven. A réplica da Guilda permite que um colono retire a remessa e deixe a réplica dentro. Quebrar a caixa destrói seu conteúdo.</TM_Royalty_CovenCargoCrate.description>
+</LanguageData>

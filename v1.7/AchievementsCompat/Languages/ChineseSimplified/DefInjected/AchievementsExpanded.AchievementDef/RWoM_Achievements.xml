@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Achievement_ascension.description>在达到大师阶段后完成一次职业飞升。</TM_Achievement_ascension.description>
+  <TM_Achievement_ascension.label>超凡入圣</TM_Achievement_ascension.label>
+  <TM_Achievement_dedication.description>在新版职业进阶系统中通过正常游玩取得首个职业基础入门。</TM_Achievement_dedication.description>
+  <TM_Achievement_dedication.label>择道而行</TM_Achievement_dedication.label>
+  <TM_Achievement_hybrid.description>在魔战士流浪者之路上达到大师阶段。</TM_Achievement_hybrid.description>
+  <TM_Achievement_hybrid.label>魔武同途</TM_Achievement_hybrid.label>
+  <TM_Achievement_mastery.description>完成一项职业的试炼与研习，从精通晋升至大师。</TM_Achievement_mastery.description>
+  <TM_Achievement_mastery.label>登峰造极</TM_Achievement_mastery.label>
+  <TM_Achievement_rebirth.description>为你的殖民地完成一次付费的灵体转生仪式。</TM_Achievement_rebirth.description>
+  <TM_Achievement_rebirth.label>超脱凡躯</TM_Achievement_rebirth.label>
+  <TM_Achievement_ship.description>发射一艘由魔法引力引擎驱动的玩家殖民地引力舰。</TM_Achievement_ship.description>
+  <TM_Achievement_ship.label>奥术天际</TM_Achievement_ship.label>
+</LanguageData>

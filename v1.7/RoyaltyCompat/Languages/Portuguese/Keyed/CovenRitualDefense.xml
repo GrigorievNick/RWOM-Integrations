@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_CovenCircleAssault>Os atacantes da Guilda descobriram o ritual. Mantenha o ritualista vivo e detenha os atacantes.</TM_Royalty_CovenCircleAssault>
+  <TM_Royalty_CovenCircleAssaultLabel>A Guilda ataca o rito oculto</TM_Royalty_CovenCircleAssaultLabel>
+  <TM_Royalty_CovenPerformRitual>Realizar o rito oculto</TM_Royalty_CovenPerformRitual>
+  <TM_Royalty_CovenRitualCompleted>O rito oculto está concluído. Defenda o círculo até repelir o ataque da Guilda.</TM_Royalty_CovenRitualCompleted>
+  <TM_Royalty_CovenRitualNeedsGuard>requer {0}, um círculo acessível e um defensor apto</TM_Royalty_CovenRitualNeedsGuard>
+</LanguageData>

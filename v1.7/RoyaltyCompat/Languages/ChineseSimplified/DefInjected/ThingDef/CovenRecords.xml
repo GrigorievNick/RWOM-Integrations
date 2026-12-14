@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_CovenGateDiagram.description>跨位面门扉上所设封印的原始结构图。</TM_Royalty_CovenGateDiagram.description>
+  <TM_Royalty_CovenGateDiagram.label>门扉封印图</TM_Royalty_CovenGateDiagram.label>
+  <TM_Royalty_CovenNames.description>受档案馆禁忌仪式束缚之人的手写名录原件。</TM_Royalty_CovenNames.description>
+  <TM_Royalty_CovenNames.label>契约名录</TM_Royalty_CovenNames.label>
+  <TM_Royalty_CovenRitualLedger.description>记录禁忌仪式日期与耗材的档案馆原始账册。</TM_Royalty_CovenRitualLedger.description>
+  <TM_Royalty_CovenRitualLedger.label>仪式账册</TM_Royalty_CovenRitualLedger.label>
+</LanguageData>

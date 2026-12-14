@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_CovenVaultRelic.description>被战士教团没收的原始棱晶。暗黑秘社正等待将其取回。</TM_Royalty_CovenVaultRelic.description>
+  <TM_Royalty_CovenVaultRelic.label>被没收的秘社棱晶</TM_Royalty_CovenVaultRelic.label>
+  <TM_Royalty_OrderSealedVault.description>两道独立的防护封印锁住了这座战地宝库。在取出棱晶前强行破坏外壳或封印，会触发自毁机制震碎内部棱晶。</TM_Royalty_OrderSealedVault.description>
+  <TM_Royalty_OrderSealedVault.label>双重封印教团宝库</TM_Royalty_OrderSealedVault.label>
+  <TM_Royalty_OrderVaultSeal.description>连接战地宝库的两道防护封印之一。命令一名殖民者安全解除它。</TM_Royalty_OrderVaultSeal.description>
+  <TM_Royalty_OrderVaultSeal.label>教团宝库封印</TM_Royalty_OrderVaultSeal.label>
+</LanguageData>

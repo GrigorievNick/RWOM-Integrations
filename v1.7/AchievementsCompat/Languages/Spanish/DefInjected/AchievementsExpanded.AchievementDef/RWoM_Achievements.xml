@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Achievement_dedication.label>Un camino elegido</TM_Achievement_dedication.label>
+  <TM_Achievement_dedication.description>Obtén tus primeros fundamentos de clase jugando con el nuevo sistema de progresión.</TM_Achievement_dedication.description>
+  <TM_Achievement_mastery.label>Maestro del arte</TM_Achievement_mastery.label>
+  <TM_Achievement_mastery.description>Haz avanzar una clase de adepto a maestro completando su entrenamiento.</TM_Achievement_mastery.description>
+  <TM_Achievement_ascension.label>Más allá de la maestría</TM_Achievement_ascension.label>
+  <TM_Achievement_ascension.description>Completa una ascensión de clase tras alcanzar la maestría.</TM_Achievement_ascension.description>
+  <TM_Achievement_hybrid.label>Dos artes, un camino</TM_Achievement_hybrid.label>
+  <TM_Achievement_hybrid.description>Alcanza la maestría en la senda del Errante guerrero mago.</TM_Achievement_hybrid.description>
+  <TM_Achievement_rebirth.label>Más allá del velo mortal</TM_Achievement_rebirth.label>
+  <TM_Achievement_rebirth.description>Completa un ritual pagado de renacimiento espiritual para tu colonia.</TM_Achievement_rebirth.description>
+  <TM_Achievement_ship.label>Horizontes arcanos</TM_Achievement_ship.label>
+  <TM_Achievement_ship.description>Lanza una gravinave de tu colonia impulsada por un gravimotor mágico.</TM_Achievement_ship.description>
+</LanguageData>

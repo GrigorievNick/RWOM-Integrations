@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_ArchiveArrived>秘盟已将档案柜送达。暗黑秘社的第一波袭击预计将在约四小时后抵达。请保护档案柜完好无损，并击退两波进攻。</TM_Royalty_ArchiveArrived>
+  <TM_Royalty_ArchiveArrivedLabel>秘盟档案柜已送达</TM_Royalty_ArchiveArrivedLabel>
+  <TM_Royalty_ArchiveAssault>第 {0}/{1} 波敌军已抵达。暗黑秘社正企图摧毁秘盟档案柜。</TM_Royalty_ArchiveAssault>
+  <TM_Royalty_ArchiveAssaultLabel>秘社突袭档案柜</TM_Royalty_ArchiveAssaultLabel>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_CovenCargo.label>魔女団の積荷</TM_Royalty_CovenCargo.label>
+  <TM_Royalty_CovenCargo.description>ギルドが引き渡しを求めている、封印された本物の積荷です。</TM_Royalty_CovenCargo.description>
+  <TM_Royalty_CargoDecoy.label>ギルドの偽装積荷</TM_Royalty_CargoDecoy.label>
+  <TM_Royalty_CargoDecoy.description>暗殺者ギルドの特定契約のために用意された魔女団貨物の精巧な模造品です。指定された集積所へ運び、本物とすり替えてください。</TM_Royalty_CargoDecoy.description>
+  <TM_Royalty_CovenCargoCrate.label>封印された魔女団の輸送木箱</TM_Royalty_CovenCargoCrate.label>
+  <TM_Royalty_CovenCargoCrate.description>魔女団の集積所に置かれた封印木箱です。ギルドの偽装積荷があれば、入植者が中の積荷を取り出して偽装品を残すことができます。木箱を破壊すると中身も失われます。</TM_Royalty_CovenCargoCrate.description>
+</LanguageData>

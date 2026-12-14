@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_CovenVaultRelic.label>вилучена призма Ковену</TM_Royalty_CovenVaultRelic.label>
+  <TM_Royalty_CovenVaultRelic.description>Оригінальна призма, конфіскована Орденом воїнів. Темний Ковен чекає на її повернення.</TM_Royalty_CovenVaultRelic.description>
+  <TM_Royalty_OrderSealedVault.label>сховище Ордену з подвійною печаткою</TM_Royalty_OrderSealedVault.label>
+  <TM_Royalty_OrderSealedVault.description>Сховище замкнене двома печатками. Пошкодження корпусу або будь-якої печатки до вилучення призми зруйнує її.</TM_Royalty_OrderSealedVault.description>
+  <TM_Royalty_OrderVaultSeal.label>печатка сховища Ордену</TM_Royalty_OrderVaultSeal.label>
+  <TM_Royalty_OrderVaultSeal.description>Одна з двох охоронних печаток, під'єднаних до польового сховища. Накажіть колоністові безпечно її зняти.</TM_Royalty_OrderVaultSeal.description>
+</LanguageData>

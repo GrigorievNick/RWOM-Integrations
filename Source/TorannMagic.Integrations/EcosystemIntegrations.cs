@@ -343,10 +343,10 @@ namespace TorannMagic.Integrations
 
         private static bool SafeIsHostile(Pawn pawn, Faction fac)
         {
-            if (pawn == null || fac == null) return false;
+            if (pawn == null || fac == null || pawn.Faction == fac) return false;
             try
             {
-                if (pawn.mindState != null && pawn.Faction?.RelationWith(fac, allowNull: true) != null)
+                if (pawn.mindState != null && (pawn.Faction == null || pawn.Faction.RelationWith(fac, allowNull: true) != null))
                     return pawn.HostileTo(fac);
                 return pawn.Faction != null && pawn.Faction != fac
                     && pawn.Faction.RelationWith(fac, allowNull: true)?.kind == FactionRelationKind.Hostile;

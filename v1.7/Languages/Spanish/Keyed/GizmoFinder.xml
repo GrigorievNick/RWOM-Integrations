@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RWOMI_FinderUnavailable>Estas opciones requieren Gizmo Finder con una interfaz de búsqueda compatible.</RWOMI_FinderUnavailable>
+  <RWOMI_FinderDescription>Elige cómo se nombran los botones de hechizos de RWoM y qué nombres adicionales puede buscar Gizmo Finder.</RWOMI_FinderDescription>
+  <RWOMI_FinderLabel>Nombres de botones de hechizos</RWOMI_FinderLabel>
+  <RWOMI_FinderMode_Original>Nombre original del botón</RWOMI_FinderMode_Original>
+  <RWOMI_FinderMode_SpellName>Nombre del hechizo</RWOMI_FinderMode_SpellName>
+  <RWOMI_FinderMode_SpellNameAndId>Nombre del hechizo + ID interno</RWOMI_FinderMode_SpellNameAndId>
+  <RWOMI_FinderSpellNames>Buscar también por nombre del hechizo</RWOMI_FinderSpellNames>
+  <RWOMI_FinderDefNames>Buscar también por ID interno</RWOMI_FinderDefNames>
+  <RWOMI_FinderSearchNote>Los nombres originales y los mostrados en los botones siguen pudiendo buscarse. Estas opciones solo afectan a los botones de hechizos existentes de RWoM; no otorgan habilidades.</RWOMI_FinderSearchNote>
+</LanguageData>

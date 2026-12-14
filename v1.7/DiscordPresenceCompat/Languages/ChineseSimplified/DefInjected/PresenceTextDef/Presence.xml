@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RWoM_Presence_Arcane.state>魔法殖民地 · {date}</RWoM_Presence_Arcane.state>
+  <RWoM_Presence_Forge.state>已解锁奥术锻造 · {date}</RWoM_Presence_Forge.state>
+  <RWoM_Presence_Portals.state>掌握传送门魔法的殖民地 · {date}</RWoM_Presence_Portals.state>
+</LanguageData>

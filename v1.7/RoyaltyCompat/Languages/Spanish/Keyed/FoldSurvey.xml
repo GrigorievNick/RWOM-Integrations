@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_FoldSurveyNeedsEscort>requiere un marcador accesible y un escolta apto en este mapa</TM_Royalty_FoldSurveyNeedsEscort>
+  <TM_Royalty_FoldSurveyRecorded>{0} ha registrado las runas. Escolta al investigador de vuelta a la colonia que aceptó el encargo.</TM_Royalty_FoldSurveyRecorded>
+  <TM_Royalty_FoldSurveyResearcherOnly>solo {0} puede tomar las lecturas</TM_Royalty_FoldSurveyResearcherOnly>
+  <TM_Royalty_FoldSurveyStudy>Registrar las runas</TM_Royalty_FoldSurveyStudy>
+</LanguageData>

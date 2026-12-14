@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_ArchiveMarketOpen>联系当前档案馆商人</TM_Royalty_ArchiveMarketOpen>
+  <TM_Royalty_ArchiveMarketRestricted>只有拥有秘盟档案馆特权的殖民者才能使用该市场。</TM_Royalty_ArchiveMarketRestricted>
+  <TM_Royalty_CacheNoLandingSpot>呼叫者附近没有开阔无遮挡的室外空投地点。</TM_Royalty_CacheNoLandingSpot>
+  <TM_Royalty_ElementalArrived>秘环的契约元素生物将保卫殖民地十二小时。</TM_Royalty_ElementalArrived>
+  <TM_Royalty_ElementalNoRoom>呼叫者附近没有足够空间召唤元素生物。</TM_Royalty_ElementalNoRoom>
+  <TM_Royalty_EscortDeparted>教团的远行队护卫任务已结束。</TM_Royalty_EscortDeparted>
+  <TM_Royalty_EscortJoined>两名教团骑士已加入远行队。</TM_Royalty_EscortJoined>
+  <TM_Royalty_EscortNeedsRoute>教团护卫需要一支正在行进中、非敌对殖民地所属且尚未配备护卫的远行队。</TM_Royalty_EscortNeedsRoute>
+  <TM_Royalty_ExtractionDispatched>公会已派出一架无标识穿梭机。</TM_Royalty_ExtractionDispatched>
+  <TM_Royalty_ExtractionNoContract>公会只能从星球表面正在执行中的公会契约任务地点撤离人员。</TM_Royalty_ExtractionNoContract>
+  <TM_Royalty_ExtractionNoLanding>呼叫者附近未找到合适的穿梭机着陆点。</TM_Royalty_ExtractionNoLanding>
+  <TM_Royalty_FieldSpecialistNoContract>你必须身处该派系正在执行中的契约任务地点，且现场没有其他在勤专员。</TM_Royalty_FieldSpecialistNoContract>
+  <TM_Royalty_GuildSquadArrivedText>三名公会战士已加入行动。他们将在一天后、离开现场时或契约结束时撤离。</TM_Royalty_GuildSquadArrivedText>
+  <TM_Royalty_GuildSquadArrivedTitle>公会小队抵达现场</TM_Royalty_GuildSquadArrivedTitle>
+  <TM_Royalty_GuildSquadWithdrew>公会小队已撤离。</TM_Royalty_GuildSquadWithdrew>
+  <TM_Royalty_IntelligenceCount>现场活跃守军人数：{0}。已确认职责：{1}。</TM_Royalty_IntelligenceCount>
+  <TM_Royalty_IntelligenceEstimate>预估防御强度：{0} 点威胁值。可能驻守人员：{1}。</TM_Royalty_IntelligenceEstimate>
+  <TM_Royalty_IntelligenceNoTarget>当前没有可供侦察的进行中公会契约地点。</TM_Royalty_IntelligenceNoTarget>
+  <TM_Royalty_IntelligenceReport>目标：{0}\n驻守派系：{1}\n\n{2}</TM_Royalty_IntelligenceReport>
+  <TM_Royalty_IntelligenceTitle>公会情报简报</TM_Royalty_IntelligenceTitle>
+  <TM_Royalty_OathAmbushDesc>{RIVAL_name} 发现了此次会面。请保护特使安全，击退或制服袭击者。待特使脱险后即可继续立誓仪式。</TM_Royalty_OathAmbushDesc>
+  <TM_Royalty_OathAmbushTitle>密会遭伏</TM_Royalty_OathAmbushTitle>
+  <TM_Royalty_OathChoiceDesc>{FACTION_name} 的特使已准备好聆听一名殖民者的誓言。头衔将授予该殖民者个人，殖民地与该派系的外交关系则另行计算。</TM_Royalty_OathChoiceDesc>
+  <TM_Royalty_OathChoiceTitle>效忠誓约</TM_Royalty_OathChoiceTitle>
+  <TM_Royalty_OathDecline>不立誓并离开</TM_Royalty_OathDecline>
+  <TM_Royalty_OathFailed>秘密会面已结束，未立下誓约。</TM_Royalty_OathFailed>
+  <TM_Royalty_OathInvitationDesc>{FACTION_name} 留下了秘密会面的指引。若你方有殖民者愿意立誓并获取首个头衔，请在六天内派出远行队前往。会面地点可能已走漏风声。</TM_Royalty_OathInvitationDesc>
+  <TM_Royalty_OathInvitationTitle>秘密邀约</TM_Royalty_OathInvitationTitle>
+  <TM_Royalty_OathSwear>让 {PAWN_labelShort} 立下誓约</TM_Royalty_OathSwear>
+  <TM_Royalty_OathVisit>出席秘密会面</TM_Royalty_OathVisit>
+  <TM_Royalty_OrderBannerCampSecured>公会营地已肃清。你现在可以将战旗归还给教团。</TM_Royalty_OrderBannerCampSecured>
+  <TM_Royalty_RitualistArrivedText>秘社仪式师已加入远征队。他们将在一天后、离开现场时或契约结束时撤离。</TM_Royalty_RitualistArrivedText>
+  <TM_Royalty_RitualistArrivedTitle>秘社仪式师抵达现场</TM_Royalty_RitualistArrivedTitle>
+  <TM_Royalty_RitualistWithdrew>秘社仪式师已撤离。</TM_Royalty_RitualistWithdrew>
+  <TM_Royalty_ScoutArrivedText>公会斥候已加入远征队。他们将在一天后、离开现场时或契约结束时撤离。</TM_Royalty_ScoutArrivedText>
+  <TM_Royalty_ScoutArrivedTitle>公会斥候抵达现场</TM_Royalty_ScoutArrivedTitle>
+  <TM_Royalty_ScoutWithdrew>公会斥候已撤离。</TM_Royalty_ScoutWithdrew>
+</LanguageData>

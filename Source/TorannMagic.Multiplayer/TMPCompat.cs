@@ -436,6 +436,7 @@ namespace TorannMagic
             MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.ChooseNoviceSpell));
             MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.AdvanceCustomClassStage));
             MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.RequestTomeEncounter));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.RespecSkillPoints));
 
             MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.SetBardCadence));
             MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.BardConcert));
@@ -491,6 +492,7 @@ namespace TorannMagic
             MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.ActivateSoldierDoctrine));
             MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.ActivateShadowUmbralEclipse));
             MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.AwakenDualShadow));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.PerformMulticlassCircleRitual));
             MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.InvokeSoloDemon));
             MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.PhylacteryBind));
             MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.PhylacteryRefuel));

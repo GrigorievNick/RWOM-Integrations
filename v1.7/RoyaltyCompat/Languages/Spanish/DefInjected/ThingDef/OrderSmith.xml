@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_OrderForgedBlade.label>hoja encargada de la Orden</TM_Royalty_OrderForgedBlade.label>
+  <TM_Royalty_OrderForgedBlade.description>Una hoja recién forjada por encargo de la Orden de Guerreros. Debe entregarse junto con su armero para su inspección.</TM_Royalty_OrderForgedBlade.description>
+  <TM_Royalty_OrderFieldForge.label>fragua de campaña de la Orden</TM_Royalty_OrderFieldForge.label>
+  <TM_Royalty_OrderFieldForge.description>Una fragua dedicada al encargo con un lingote de acero reservado. Lleva aquí al armero designado por la Orden para usarla.</TM_Royalty_OrderFieldForge.description>
+</LanguageData>

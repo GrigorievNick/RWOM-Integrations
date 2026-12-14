@@ -9,11 +9,13 @@
   <TM_Royalty_OrderWoundedEvacuation.questNameRules.rulesStrings>
     <li>questName->Эвакуация для Ордена</li>
   </TM_Royalty_OrderWoundedEvacuation.questNameRules.rulesStrings>
+  <TM_Royalty_OrderWoundedEvacuation.questDescriptionRules.rulesStrings>
     <li>questDescription->Орден воинов просит эвакуировать раненого новобранца, отставшего от патруля. Новобранец доберётся до вашего поселения пешком. Вы можете помочь бойцу с раной, прежде чем отправить его домой на шаттле Ордена в течение двух дней.</li>
   </TM_Royalty_OrderWoundedEvacuation.questDescriptionRules.rulesStrings>
   <TM_Royalty_FoldStolenArtifact.questNameRules.rulesStrings>
     <li>questName->Украденная сфера Сгиба</li>
   </TM_Royalty_FoldStolenArtifact.questNameRules.rulesStrings>
+  <TM_Royalty_FoldStolenArtifact.questDescriptionRules.rulesStrings>
     <li>questDescription->Злые волшебники украли Сферу вечности у Тайного Сгиба. Артефакт нашли в охраняемом лагере неподалёку. Заберите именно эту сферу и выгрузите её в колонии, принявшей заказ. Сгиб заберёт артефакт и выдаст выбранную награду. После принятия задания у вас будет двенадцать дней.</li>
   </TM_Royalty_FoldStolenArtifact.questDescriptionRules.rulesStrings>
   <TM_Royalty_GuildCourier.questNameRules.rulesStrings>
@@ -49,11 +51,13 @@
   <TM_Royalty_GuildRegistry.questNameRules.rulesStrings>
     <li>questName->Похищенный реестр Гильдии</li>
   </TM_Royalty_GuildRegistry.questNameRules.rulesStrings>
+  <TM_Royalty_GuildRegistry.questDescriptionRules.rulesStrings>
     <li>questDescription->Ковен запер украденный реестр контрактов Гильдии в каменном сейфе. Вскройте сейф целым и выгрузите подлинник в колонии, принявшей заказ. При разрушении сейфа реестр пропадёт. Наблюдателю Гильдии или колонисту с более высоким титулом даётся двенадцать дней после принятия.</li>
   </TM_Royalty_GuildRegistry.questDescriptionRules.rulesStrings>
   <TM_Royalty_GuildTarget.questNameRules.rulesStrings>
     <li>questName->Цель под охраной Ковена</li>
   </TM_Royalty_GuildTarget.questNameRules.rulesStrings>
+  <TM_Royalty_GuildTarget.questDescriptionRules.rulesStrings>
     <li>questDescription->Гильдия назначила целью заклинателя Ковена по имени [guildTarget]. Устраните цель в указанном лагере. Стража может остаться в живых. Если цель скроется, заказ будет провален. Принять его может Ловчий Гильдии или колонист с более высоким титулом. Срок заказа восемь дней.</li>
   </TM_Royalty_GuildTarget.questDescriptionRules.rulesStrings>
   <TM_Royalty_GuildDefector.questNameRules.rulesStrings><li>questName->Эвакуация перебежчика Ковена</li></TM_Royalty_GuildDefector.questNameRules.rulesStrings>

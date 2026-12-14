@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_OrderBladeForged>{0}が特注の刀剣を鍛え上げました。刀鍛冶と刀剣の両方を依頼を受諾したコロニーへ持ち帰ってください。</TM_Royalty_OrderBladeForged>
+  <TM_Royalty_OrderForgeBlade>特注の刀剣を鍛造する</TM_Royalty_OrderForgeBlade>
+  <TM_Royalty_OrderForgeRequirements>使用可能な鍛冶炉、鋼材ビレット、および行動可能な護衛が必要です</TM_Royalty_OrderForgeRequirements>
+  <TM_Royalty_OrderSmithOnly>この刀剣を鍛造できるのは{0}のみです</TM_Royalty_OrderSmithOnly>
+</LanguageData>

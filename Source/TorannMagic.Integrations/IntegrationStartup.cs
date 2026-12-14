@@ -31,6 +31,7 @@ namespace TorannMagic.Integrations
             TryInstall(nameof(CombatExtendedReflection), () => CombatExtendedReflection.Install(harmony));
             TryInstall(nameof(EcosystemIntegrations), () => EcosystemIntegrations.Install(harmony));
             TryInstall(nameof(ColonyAtlasClusters), ColonyAtlasClusters.Install);
+            TryInstall(nameof(AtmosphereOverhaulAdapter), AtmosphereOverhaulAdapter.Install);
         }
 
         private static void TryInstall(string name, Action install)

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_ArchiveArrived>El Pliegue ha entregado su armario de archivo. Se espera la primera oleada del Aquelarre en unas cuatro horas. Mantén el armario intacto y repele ambas oleadas.</TM_Royalty_ArchiveArrived>
+  <TM_Royalty_ArchiveArrivedLabel>El archivo del Pliegue ha llegado</TM_Royalty_ArchiveArrivedLabel>
+  <TM_Royalty_ArchiveAssault>Ha llegado la oleada {0} de {1}. El Aquelarre intenta destruir el armario de archivo del Pliegue.</TM_Royalty_ArchiveAssault>
+  <TM_Royalty_ArchiveAssaultLabel>Asalto del Aquelarre al archivo</TM_Royalty_ArchiveAssaultLabel>
+</LanguageData>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RWoM_Presence_Arcane.state>魔法のコロニー · {date}</RWoM_Presence_Arcane.state>
+  <RWoM_Presence_Forge.state>魔導鍛造を解放済み · {date}</RWoM_Presence_Forge.state>
+  <RWoM_Presence_Portals.state>ポータル魔法を操るコロニー · {date}</RWoM_Presence_Portals.state>
+</LanguageData>

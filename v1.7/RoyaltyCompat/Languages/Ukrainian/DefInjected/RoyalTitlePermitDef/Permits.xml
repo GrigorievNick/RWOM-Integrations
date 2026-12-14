@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Permit_ArcaneFold_MagicyteSupply.label>постачання магіциту</TM_Permit_ArcaneFold_MagicyteSupply.label>
+  <TM_Permit_ArcaneFold_MagicyteSupply.description>Запитати поставку 60 одиниць необробленого магіциту.</TM_Permit_ArcaneFold_MagicyteSupply.description>
+  <TM_Permit_WarriorOrder_FieldSupplies.label>польові припаси</TM_Permit_WarriorOrder_FieldSupplies.label>
+  <TM_Permit_WarriorOrder_FieldSupplies.description>Запитати поставку 12 сухих пайків і 6 упаковок медикаментів.</TM_Permit_WarriorOrder_FieldSupplies.description>
+  <TM_Permit_DarkCoven_ReagentCache.label>схованка з реагентами</TM_Permit_DarkCoven_ReagentCache.label>
+  <TM_Permit_DarkCoven_ReagentCache.description>Запитати схованку з 40 одиницями необробленого магіциту та 2 зіллями мани.</TM_Permit_DarkCoven_ReagentCache.description>
+  <TM_Permit_AssassinGuild_EquipmentCache.label>схованка зі спорядженням</TM_Permit_AssassinGuild_EquipmentCache.label>
+  <TM_Permit_AssassinGuild_EquipmentCache.description>Запитати схованку з димовим гранатометом, 3 упаковками медикаментів і 6 сухими пайками.</TM_Permit_AssassinGuild_EquipmentCache.description>
+  <TM_Permit_ArcaneFold_ScrollSelection.label>сувій з архіву</TM_Permit_ArcaneFold_ScrollSelection.label>
+  <TM_Permit_ArcaneFold_ScrollSelection.description>Виберіть один бойовий сувій з архіву: «Зцілення», «Стрибок» або «Очищення».</TM_Permit_ArcaneFold_ScrollSelection.description>
+  <TM_Permit_WarriorOrder_Arsenal.label>арсенал Ордену</TM_Permit_WarriorOrder_Arsenal.label>
+  <TM_Permit_WarriorOrder_Arsenal.description>Виберіть одну зброю з арсеналу Ордену: спис, бивень або лук зі слонової кістки.</TM_Permit_WarriorOrder_Arsenal.description>
+  <TM_Permit_DarkCoven_ForbiddenScroll.label>заборонений сувій</TM_Permit_DarkCoven_ForbiddenScroll.label>
+  <TM_Permit_DarkCoven_ForbiddenScroll.description>Запитайте таємну доставку сувою некроманта «Масове поглинання трупів».</TM_Permit_DarkCoven_ForbiddenScroll.description>
+  <TM_Permit_AssassinGuild_Intelligence.label>розвіддані про ціль</TM_Permit_AssassinGuild_Intelligence.label>
+  <TM_Permit_AssassinGuild_Intelligence.description>Запитайте в Гільдії звіт про охорону на місці чинного контракту.</TM_Permit_AssassinGuild_Intelligence.description>
+  <TM_Permit_ArcaneFold_FieldHealer.label>викликати польового цілителя</TM_Permit_ArcaneFold_FieldHealer.label>
+  <TM_Permit_ArcaneFold_FieldHealer.description>Запитайте польового цілителя шатлом на три дні. Він може лікувати колоністів і проводити хірургічні операції. Подбайте про те, щоб він сів на зворотний шатл.</TM_Permit_ArcaneFold_FieldHealer.description>
+  <TM_Permit_WarriorOrder_DefenseSquad.label>викликати захисників Ордену</TM_Permit_WarriorOrder_DefenseSquad.label>
+  <TM_Permit_WarriorOrder_DefenseSquad.description>Викличте трьох лицарів Ордену воїнів для захисту колонії.</TM_Permit_WarriorOrder_DefenseSquad.description>
+  <TM_Permit_DarkCoven_BoundElemental.label>зв'язати елементаля землі</TM_Permit_DarkCoven_BoundElemental.label>
+  <TM_Permit_DarkCoven_BoundElemental.description>Задійте печатку Кола, щоб закликати малого елементаля землі. Він захищатиме колонію протягом дванадцяти годин.</TM_Permit_DarkCoven_BoundElemental.description>
+  <TM_Permit_AssassinGuild_FieldScout.label>викликати розвідника Гільдії</TM_Permit_AssassinGuild_FieldScout.label>
+  <TM_Permit_AssassinGuild_FieldScout.description>Викличте одного розвідника на місце чинного контракту Гільдії. Ви можете скеровувати його на розвідку або в бій до однієї доби, до виходу з локації або до завершення контракту.</TM_Permit_AssassinGuild_FieldScout.description>
+  <TM_Permit_ArcaneFold_ArchiveMarket.label>відкрити ринок архіву</TM_Permit_ArcaneFold_ArchiveMarket.label>
+  <TM_Permit_ArcaneFold_ArchiveMarket.description>Запитайте доступ до закритого орбітального каталогу Згину. Торговець пропонує рідкісні томи, сувої заклинань і магіцит. Оплата здійснюється сріблом через звичайну систему орбітальної торгівлі.</TM_Permit_ArcaneFold_ArchiveMarket.description>
+  <TM_Permit_WarriorOrder_CaravanEscort.label>запитати супровід каравану</TM_Permit_WarriorOrder_CaravanEscort.label>
+  <TM_Permit_WarriorOrder_CaravanEscort.description>Попросіть двох лицарів супроводжувати ваш караван до поточного пункту призначення протягом щонайбільше семи днів. У разі нападу вони б'ються на вашому боці та йдуть після прибуття або зміни маршруту.</TM_Permit_WarriorOrder_CaravanEscort.description>
+  <TM_Permit_DarkCoven_Ritualist.label>викликати ритуаліста Ковену</TM_Permit_DarkCoven_Ritualist.label>
+  <TM_Permit_DarkCoven_Ritualist.description>Запитайте озброєного заклинача Ковену на карті чинного контракту Ковену. Ритуаліст приєднується до вашої вилазки на одну добу, до виходу з локації або до завершення контракту.</TM_Permit_DarkCoven_Ritualist.description>
+  <TM_Permit_AssassinGuild_Extraction.label>викликати евакуаційний шатл</TM_Permit_AssassinGuild_Extraction.label>
+  <TM_Permit_AssassinGuild_Extraction.description>Викличте шатл без розпізнавальних знаків на карту чинного контракту Гільдії. Посадіть загін і задайте пункт призначення звичайними елементами керування запуском.</TM_Permit_AssassinGuild_Extraction.description>
+  <TM_Permit_ArcaneFold_MasterTome.label>замовити том майстра</TM_Permit_ArcaneFold_MasterTome.label>
+  <TM_Permit_ArcaneFold_MasterTome.description>Виберіть один том майстра із закритого архіву: Арканіста, Хрономанта або Зачаровувача.</TM_Permit_ArcaneFold_MasterTome.description>
+  <TM_Permit_WarriorOrder_MarshalArmory.label>замовити спорядження Ордену</TM_Permit_WarriorOrder_MarshalArmory.label>
+  <TM_Permit_WarriorOrder_MarshalArmory.description>Виберіть один предмет зі зброярні великого маршала: шаблю з рогу трумбо, лук із рогу трумбо або королівський обладунок.</TM_Permit_WarriorOrder_MarshalArmory.description>
+  <TM_Permit_DarkCoven_RelicOfTheCircle.label>отримати реліквію Кола</TM_Permit_DarkCoven_RelicOfTheCircle.label>
+  <TM_Permit_DarkCoven_RelicOfTheCircle.description>Виберіть одну реліквію для таємної доставки: Кулю душ, Некротичну сферу або Перстень злоби.</TM_Permit_DarkCoven_RelicOfTheCircle.description>
+  <TM_Permit_AssassinGuild_OperationSquad.label>найняти загін Гільдії</TM_Permit_AssassinGuild_OperationSquad.label>
+  <TM_Permit_AssassinGuild_OperationSquad.description>Найміть ловця, арканіста та чароклинка Гільдії на поточну операцію. Вони відійдуть за добу, після виходу групи з локації або після завершення контракту.</TM_Permit_AssassinGuild_OperationSquad.description>
+</LanguageData>

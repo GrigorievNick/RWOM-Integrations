@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_GuildRegistry.label>registro de contratos del Gremio</TM_Royalty_GuildRegistry.label>
+  <TM_Royalty_GuildRegistry.description>Un libro con nombres, pagos y contratos pendientes. El Gremio de Asesinos aguarda el original.</TM_Royalty_GuildRegistry.description>
+  <TM_Royalty_CovenRegistrySafe.label>caja fuerte de piedra sellada</TM_Royalty_CovenRegistrySafe.label>
+  <TM_Royalty_CovenRegistrySafe.description>Una caja fuerte del Aquelarre que protege documentos robados. Ábrela intacta para recuperar su contenido. Romperla destruye las páginas de su interior.</TM_Royalty_CovenRegistrySafe.description>
+</LanguageData>

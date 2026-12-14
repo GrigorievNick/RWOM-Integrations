@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_MCE_Blocked>制限中</TM_MCE_Blocked>
+  <TM_MCE_ClearClass>クラスを解除</TM_MCE_ClearClass>
+  <TM_MCE_FilterAll>すべて</TM_MCE_FilterAll>
+  <TM_MCE_FilterMagic>魔法</TM_MCE_FilterMagic>
+  <TM_MCE_FilterMight>武術</TM_MCE_FilterMight>
+  <TM_MCE_ManaAllergyWarn>マナアレルギー有効: 魔法クラスは選択できません</TM_MCE_ManaAllergyWarn>
+  <TM_MCE_ModeBeta>ベータ進行システム</TM_MCE_ModeBeta>
+  <TM_MCE_ModeClassic>クラシックモード</TM_MCE_ModeClassic>
+  <TM_MCE_OpenWiki>魔導書百科事典</TM_MCE_OpenWiki>
+  <TM_MCE_QuickClassHeader>クイッククラス割り当て（元に戻す／やり直し対応）</TM_MCE_QuickClassHeader>
+  <TM_MCE_SummaryHeader>魔法の世界 (A RimWorld of Magic)</TM_MCE_SummaryHeader>
+  <TM_MCE_TagHybrid>ハイブリッド</TM_MCE_TagHybrid>
+  <TM_MCE_TagVocation>天職</TM_MCE_TagVocation>
+</LanguageData>

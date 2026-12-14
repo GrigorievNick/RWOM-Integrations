@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_OrderForgedBlade.label>замовлений клинок Ордену</TM_Royalty_OrderForgedBlade.label>
+  <TM_Royalty_OrderForgedBlade.description>Щойно викуваний клинок на замовлення Ордену воїнів. Його необхідно доставити разом зі зброярем для перевірки.</TM_Royalty_OrderForgedBlade.description>
+  <TM_Royalty_OrderFieldForge.label>польове горно Ордену</TM_Royalty_OrderFieldForge.label>
+  <TM_Royalty_OrderFieldForge.description>Спеціальне горно із зарезервованою сталевою заготовкою. Приведіть сюди призначеного Орденом зброяра, щоб скористатися ним.</TM_Royalty_OrderFieldForge.description>
+</LanguageData>

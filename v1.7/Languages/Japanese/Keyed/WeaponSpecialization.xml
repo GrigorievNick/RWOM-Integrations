@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RWOMI_WeaponTitle>スーパーソルジャー: 武器専門化</RWOMI_WeaponTitle>
+  <RWOMI_WeaponSettingsDescription>個別の遠距離武器ごとに専門化の適合カテゴリを設定し、定義ベースの強化予測値を比較します。追加の武器MODや Gizmo Finder は必須ではありません。</RWOMI_WeaponSettingsDescription>
+  <RWOMI_WeaponOpen>武器適合設定・強化シミュレーター</RWOMI_WeaponOpen>
+  <RWOMI_WeaponOpenTip>検索可能な武器カタログ、カテゴリ上書き設定、および読み取り専用の強化シミュレーターを開きます。カテゴリの変更は即座にMOD設定へ保存されますが、XMLの書き換えやスキルの付与は行いません。</RWOMI_WeaponOpenTip>
+  <RWOMI_WeaponWindowDescription>左側から武器を選択してください。カテゴリの上書きは即座に保存されます。流派・威力ランク・攻撃手段の選択はシミュレーション表示専用です。</RWOMI_WeaponWindowDescription>
+  <RWOMI_WeaponCloseTip>このウィンドウを閉じます。実際のカテゴリ変更はすでに保存されており、シミュレーション設定はポーンやアイテムに影響しません。</RWOMI_WeaponCloseTip>
+  <RWOMI_WeaponSearch>武器を検索</RWOMI_WeaponSearch>
+  <RWOMI_WeaponSearchTip>翻訳後の武器名、内部defName、MOD名、またはパッケージIDで検索します。下のMODフィルターと併用できます。</RWOMI_WeaponSearchTip>
+  <RWOMI_WeaponAllMods>すべてのMOD</RWOMI_WeaponAllMods>
+  <RWOMI_WeaponMod>MOD</RWOMI_WeaponMod>
+  <RWOMI_WeaponModTip>カタログを特定の追加元MODの武器のみに絞り込みます。「すべてのMOD」を選ぶと検索文字列を残したままフィルターを解除します。</RWOMI_WeaponModTip>
+  <RWOMI_WeaponCount>該当武器数: {0}</RWOMI_WeaponCount>
+  <RWOMI_WeaponListTip>一致した遠距離武器の一覧をスクロールします。武器を選択するとカテゴリ設定と強化予測を表示します。</RWOMI_WeaponListTip>
+  <RWOMI_WeaponNoResults>一致する武器がありません。検索条件をクリアするか「すべてのMOD」を選択してください。</RWOMI_WeaponNoResults>
+  <RWOMI_WeaponSelectTip>この武器定義を選択します。アイテムの生成や装備は行われません。</RWOMI_WeaponSelectTip>
+  <RWOMI_WeaponNoSelection>一覧から遠距離武器を選択してください。一覧が空の場合は検索文字列またはMODフィルターを解除してください。</RWOMI_WeaponNoSelection>
+  <RWOMI_WeaponDetailsTip>スクロールしてカテゴリ設定、シミュレーション操作、全比較項目、および予測の注意事項を確認できます。</RWOMI_WeaponDetailsTip>
+  <RWOMI_WeaponMultiplayerLocked>マルチプレイセッション中: カテゴリ変更およびリセット操作はロックされています（閲覧とシミュレーションは利用可能）。セッション開始前に全参加者で同じ上書き設定を使用してください。これらの設定は自動同期されません。</RWOMI_WeaponMultiplayerLocked>
+  <RWOMI_WeaponMultiplayerNote>マルチプレイ注意: セッション開始前に全参加者で同一の上書き設定を行ってください。この設定は自動同期されず、セッション中はカテゴリ編集がロックされます。</RWOMI_WeaponMultiplayerNote>
+  <RWOMI_WeaponCategory>専門化カテゴリ</RWOMI_WeaponCategory>
+  <RWOMI_WeaponRecognized>現在適合する流派: {0}</RWOMI_WeaponRecognized>
+  <RWOMI_WeaponUnrecognized>なし</RWOMI_WeaponUnrecognized>
+  <RWOMI_WeaponCategoryTip>この武器の専門化適合カテゴリのみを変更し、即座に保存します。「自動」は既存の名称・XML・ワイルドカード規則に従い、明示的なカテゴリ指定はその流派専用になります。「無効」は武器自体を使用可能にしたまま専門化ボーナスのみ対象外にします。流派や威力ランクを付与するものではありません。</RWOMI_WeaponCategoryTip>
+  <RWOMI_WeaponCategory_Auto>自動（既存ルール）</RWOMI_WeaponCategory_Auto>
+  <RWOMI_WeaponCategory_Disabled>無効</RWOMI_WeaponCategory_Disabled>
+  <RWOMI_WeaponCategory_Pistol>ピストル</RWOMI_WeaponCategory_Pistol>
+  <RWOMI_WeaponCategory_Rifle>ライフル</RWOMI_WeaponCategory_Rifle>
+  <RWOMI_WeaponCategory_Shotgun>ショットガン</RWOMI_WeaponCategory_Shotgun>
+  <RWOMI_WeaponCategoryTip_Auto>この武器の上書き設定を削除し、既存の武器名・XMLカテゴリ・ワイルドカード規則を使用します。専門化スキル自体は付与しません。</RWOMI_WeaponCategoryTip_Auto>
+  <RWOMI_WeaponCategoryTip_Disabled>この武器をピストル・ライフル・ショットガン専門化の対象から除外します。アイテム自体が無効化または削除されることはありません。</RWOMI_WeaponCategoryTip_Disabled>
+  <RWOMI_WeaponCategoryTip_Pistol>既存の名称・XML規則より優先して、この武器を専門化判定においてピストル専用として扱います。</RWOMI_WeaponCategoryTip_Pistol>
+  <RWOMI_WeaponCategoryTip_Rifle>既存の名称・XML規則より優先して、この武器を専門化判定においてライフル専用として扱います。</RWOMI_WeaponCategoryTip_Rifle>
+  <RWOMI_WeaponCategoryTip_Shotgun>既存の名称・XML規則より優先して、この武器を専門化判定においてショットガン専用として扱います。</RWOMI_WeaponCategoryTip_Shotgun>
+  <RWOMI_WeaponResetSelected>選択中の武器を「自動」に戻す</RWOMI_WeaponResetSelected>
+  <RWOMI_WeaponResetSelectedTip>選択中の武器の上書き設定のみを削除して即座に保存し、既定の自動判定に戻します。</RWOMI_WeaponResetSelectedTip>
+  <RWOMI_WeaponResetAll>すべての武器上書きをリセット…</RWOMI_WeaponResetAll>
+  <RWOMI_WeaponResetAllTip>確認ダイアログを表示したあと、現在未導入のMODの項目を含め、保存されているすべての武器上書き設定を削除します。検索やシミュレーション条件は設定に含まれません。</RWOMI_WeaponResetAllTip>
+  <RWOMI_WeaponResetAllConfirm>すべての武器専門化の上書き設定を「自動」にリセットしますか？フィルターで非表示の武器や現在未導入のMODの項目もすべて対象となり、既定の判定規則に戻ります。習得スキルやランクは変更されません。</RWOMI_WeaponResetAllConfirm>
+  <RWOMI_WeaponSimulator>強化シミュレーター</RWOMI_WeaponSimulator>
+  <RWOMI_WeaponSchool>シミュレートする流派</RWOMI_WeaponSchool>
+  <RWOMI_WeaponSchoolTip>この予測表示で使用する流派を選択します。実戦で効果を得るには装備者が対応する専門化と威力ランクを実際に習得している必要があります。ポーンの流派を習得・変更するものではありません。</RWOMI_WeaponSchoolTip>
+  <RWOMI_WeaponSchool_TM_PistolSpec>ピストル専門化</RWOMI_WeaponSchool_TM_PistolSpec>
+  <RWOMI_WeaponSchool_TM_RifleSpec>ライフル専門化</RWOMI_WeaponSchool_TM_RifleSpec>
+  <RWOMI_WeaponSchool_TM_ShotgunSpec>ショットガン専門化</RWOMI_WeaponSchool_TM_ShotgunSpec>
+  <RWOMI_WeaponPower>シミュレート威力ランク: {0} / {1}</RWOMI_WeaponPower>
+  <RWOMI_WeaponPowerTip>0から選択流派の実際の最大威力ランクまでスライドして指定します。0では強化がありません。これは予測表示であり、ポーンや習得ランクを変更するものではありません。</RWOMI_WeaponPowerTip>
+  <RWOMI_WeaponNoVerb>遠距離攻撃定義なし</RWOMI_WeaponNoVerb>
+  <RWOMI_WeaponVerbName>攻撃 {0}: {1}</RWOMI_WeaponVerbName>
+  <RWOMI_WeaponVerbTip>予測計算の対象とする遠距離攻撃定義を選択します。攻撃番号は元の定義インデックスを保持しています。一度に比較されるのは1つの攻撃のみで、実際の射撃は行われません。</RWOMI_WeaponVerbTip>
+  <RWOMI_WeaponReason_None>この選択に対する有効な強化予測はありません。</RWOMI_WeaponReason_None>
+  <RWOMI_WeaponReason_Disabled>この武器の専門化適合は「無効」に設定されています。専門化ボーナスは適用されず、数値は変化しません。</RWOMI_WeaponReason_Disabled>
+  <RWOMI_WeaponReason_Mismatch>現在のカテゴリ規則では、この武器はシミュレート中の流派と一致しません。数値は変化しません。</RWOMI_WeaponReason_Mismatch>
+  <RWOMI_WeaponReason_RankZero>威力ランクが0のため強化は適用されず、数値は変化しません。</RWOMI_WeaponReason_RankZero>
+  <RWOMI_WeaponReason_Unsupported>カスタムまたは非対応の攻撃処理のため予測を利用できません。「-」はボーナスが0であることではなく不明であることを意味し、実戦ではステータス補正が適用される場合があります。実際の挙動はプレイ内で確認してください。</RWOMI_WeaponReason_Unsupported>
+  <RWOMI_WeaponReason_Eligible>シミュレート中の流派に適合しています。強化後の値は装備者が対応する専門化を選択した威力ランクで習得していることを前提としています（設定だけでは付与されません）。</RWOMI_WeaponReason_Eligible>
+  <RWOMI_WeaponParameter>項目</RWOMI_WeaponParameter>
+  <RWOMI_WeaponBaseline>基準値</RWOMI_WeaponBaseline>
+  <RWOMI_WeaponEnhanced>強化後</RWOMI_WeaponEnhanced>
+  <RWOMI_WeaponDelta>変化量</RWOMI_WeaponDelta>
+  <RWOMI_WeaponStat_Damage>ダメージ倍率 (×)</RWOMI_WeaponStat_Damage>
+  <RWOMI_WeaponStat_Cooldown>クールダウン (秒・低いほど優秀)</RWOMI_WeaponStat_Cooldown>
+  <RWOMI_WeaponStat_Touch>命中精度・至近 (%)</RWOMI_WeaponStat_Touch>
+  <RWOMI_WeaponStat_Short>命中精度・近距離 (%)</RWOMI_WeaponStat_Short>
+  <RWOMI_WeaponStat_Medium>命中精度・中距離 (%)</RWOMI_WeaponStat_Medium>
+  <RWOMI_WeaponStat_Long>命中精度・遠距離 (%)</RWOMI_WeaponStat_Long>
+  <RWOMI_WeaponStat_Range>射程 (マス)</RWOMI_WeaponStat_Range>
+  <RWOMI_WeaponStat_Warmup>照準時間 (秒・低いほど優秀)</RWOMI_WeaponStat_Warmup>
+  <RWOMI_WeaponStat_Burst>バースト発射数</RWOMI_WeaponStat_Burst>
+  <RWOMI_WeaponStat_Interval>バースト間隔 (ティック・低いほど優秀)</RWOMI_WeaponStat_Interval>
+  <RWOMI_WeaponLowerBetter>値が低いほど優秀です。マイナスの変化量は待機時間の短縮を意味します。</RWOMI_WeaponLowerBetter>
+  <RWOMI_WeaponHigherBetter>値が高いほどその性能が向上します。実戦での結果は武器や戦況によって異なります。</RWOMI_WeaponHigherBetter>
+  <RWOMI_WeaponComparisonTip>定義上の基準値 / 共通式による強化後の値 / 強化後と基準値の差分です。表示値は丸められていますが、内部計算は正確な値で行われます。不明なカスタム予測は「-」で表示され、ボーナスが存在しないことを示すものではありません。</RWOMI_WeaponComparisonTip>
+  <RWOMI_WeaponUnitsNote>時間単位: 照準時間・クールダウンは秒、バースト間隔はティック（60ティック＝1秒）。射程: マス。命中精度の変化量: パーセントポイント（pp）。ダメージは弾丸自体の威力ではなく武器のダメージ倍率です。</RWOMI_WeaponUnitsNote>
+  <RWOMI_WeaponUnit_PercentagePoints> pp</RWOMI_WeaponUnit_PercentagePoints>
+  <RWOMI_WeaponUnit_Percent>%</RWOMI_WeaponUnit_Percent>
+  <RWOMI_WeaponUnit_Multiplier>×</RWOMI_WeaponUnit_Multiplier>
+  <RWOMI_WeaponRoundedBurst>このランクでは計算上のバースト発射数の変化が丸められ、同じ整数発射数になります。</RWOMI_WeaponRoundedBurst>
+  <RWOMI_WeaponRoundedInterval>このランクでは計算上のバースト間隔の変化が丸められ、同じ整数ティック数になります。</RWOMI_WeaponRoundedInterval>
+  <RWOMI_WeaponForecast>ポーン個人の実戦ダメージではなく武器定義のみに基づく予測値です。武器の生成や発射を行わず、実戦の専門化と同じ強化計算式を使用しています。品質、素材、射手や対象の状態補正、その他の補正やサードパーティ製カスタム挙動はこの比較では保証されません。シミュレーションによってポーン、アイテム、リソース、乱数状態、セーブデータが変更されることはありません。</RWOMI_WeaponForecast>
+  <RWOMI_FinderLabelTip>既存のRWoM呪文ボタンの表示方法を選択します。元のボタン名も引き続き検索可能で、アビリティ自体は付与されません。</RWOMI_FinderLabelTip>
+  <RWOMI_FinderSpellNamesTip>元のボタン名や表示名に加え、翻訳された呪文名でも Gizmo Finder で検索一致するようにします。</RWOMI_FinderSpellNamesTip>
+  <RWOMI_FinderDefNamesTip>定義やMODの特定に便利な内部defNameでも Gizmo Finder で検索一致するようにします。</RWOMI_FinderDefNamesTip>
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Achievement_dedication.label>Um Caminho Escolhido</TM_Achievement_dedication.label>
+  <TM_Achievement_dedication.description>Conquiste a sua primeira iniciação de classe durante o jogo no novo sistema de progressão.</TM_Achievement_dedication.description>
+  <TM_Achievement_mastery.label>Mestre da Arte</TM_Achievement_mastery.label>
+  <TM_Achievement_mastery.description>Faça uma classe avançar de adepto para mestre concluindo o seu treino.</TM_Achievement_mastery.description>
+  <TM_Achievement_ascension.label>Além da Mestria</TM_Achievement_ascension.label>
+  <TM_Achievement_ascension.description>Conclua uma ascensão de classe após alcançar o grau de mestre.</TM_Achievement_ascension.description>
+  <TM_Achievement_hybrid.label>Duas Artes, Um Caminho</TM_Achievement_hybrid.label>
+  <TM_Achievement_hybrid.description>Alcance o grau de mestre no caminho de Guerreiro-Mago Errante.</TM_Achievement_hybrid.description>
+  <TM_Achievement_rebirth.label>Além do Invólucro Mortal</TM_Achievement_rebirth.label>
+  <TM_Achievement_rebirth.description>Conclua um ritual pago de renascimento de Espírito para a sua colónia.</TM_Achievement_rebirth.description>
+  <TM_Achievement_ship.label>Horizontes Arcanos</TM_Achievement_ship.label>
+  <TM_Achievement_ship.description>Lance uma gravinave da colónia alimentada por um gravimotor mágico.</TM_Achievement_ship.description>
+</LanguageData>

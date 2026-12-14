@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_GuildRegistry.label>registro de contratos da Guilda</TM_Royalty_GuildRegistry.label>
+  <TM_Royalty_GuildRegistry.description>Um livro com nomes, pagamentos e contratos pendentes. A Guilda de Assassinos aguarda o original.</TM_Royalty_GuildRegistry.description>
+  <TM_Royalty_CovenRegistrySafe.label>cofre de pedra selado</TM_Royalty_CovenRegistrySafe.label>
+  <TM_Royalty_CovenRegistrySafe.description>Um cofre do Coven que protege documentos roubados. Abra o cofre intacto para recuperar seu conteúdo. Quebrá-lo destrói as páginas dentro.</TM_Royalty_CovenRegistrySafe.description>
+</LanguageData>

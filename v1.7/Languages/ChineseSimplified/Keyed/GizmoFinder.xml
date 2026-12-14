@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RWOMI_FinderUnavailable>这些选项需要安装带有兼容搜索接口的 Gizmo Finder 模组。</RWOMI_FinderUnavailable>
+  <RWOMI_FinderDescription>选择 RWoM 法术按钮的显示名称格式，以及允许 Gizmo Finder 检索的附加名称。</RWOMI_FinderDescription>
+  <RWOMI_FinderLabel>法术按钮名称</RWOMI_FinderLabel>
+  <RWOMI_FinderMode_Original>原始按钮名称</RWOMI_FinderMode_Original>
+  <RWOMI_FinderMode_SpellName>法术名称</RWOMI_FinderMode_SpellName>
+  <RWOMI_FinderMode_SpellNameAndId>法术名称 + 内部 ID</RWOMI_FinderMode_SpellNameAndId>
+  <RWOMI_FinderSpellNames>同时允许按法术名称搜索</RWOMI_FinderSpellNames>
+  <RWOMI_FinderDefNames>同时允许按内部 ID 搜索</RWOMI_FinderDefNames>
+  <RWOMI_FinderSearchNote>当前显示名称与原始按钮名称始终可供搜索。这些选项仅影响角色已有的 RWoM 法术按钮，不会授予新能力。</RWOMI_FinderSearchNote>
+</LanguageData>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_MCE_Blocked>已锁定</TM_MCE_Blocked>
+  <TM_MCE_ClearClass>清除职业</TM_MCE_ClearClass>
+  <TM_MCE_FilterAll>全部</TM_MCE_FilterAll>
+  <TM_MCE_FilterMagic>魔法</TM_MCE_FilterMagic>
+  <TM_MCE_FilterMight>武技</TM_MCE_FilterMight>
+  <TM_MCE_ManaAllergyWarn>魔力过敏生效中：魔法职业已锁定</TM_MCE_ManaAllergyWarn>
+  <TM_MCE_ModeBeta>新版进阶（测试版）</TM_MCE_ModeBeta>
+  <TM_MCE_ModeClassic>经典模式</TM_MCE_ModeClassic>
+  <TM_MCE_OpenWiki>魔典百科</TM_MCE_OpenWiki>
+  <TM_MCE_QuickClassHeader>快速分配职业（支持撤销 / 重做）</TM_MCE_QuickClassHeader>
+  <TM_MCE_SummaryHeader>边缘世界魔法 (A RimWorld of Magic)</TM_MCE_SummaryHeader>
+  <TM_MCE_TagHybrid>混合</TM_MCE_TagHybrid>
+  <TM_MCE_TagVocation>天职</TM_MCE_TagVocation>
+</LanguageData>

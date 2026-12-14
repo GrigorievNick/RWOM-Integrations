@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Title_ArcaneFold_1.label>iniciado</TM_Title_ArcaneFold_1.label>
+  <TM_Title_ArcaneFold_2.label>adepto del Pliegue</TM_Title_ArcaneFold_2.label>
+  <TM_Title_ArcaneFold_3.label>custodio de pergaminos</TM_Title_ArcaneFold_3.label>
+  <TM_Title_ArcaneFold_4.label>archivero del Pliegue</TM_Title_ArcaneFold_4.label>
+  <TM_Title_ArcaneFold_5.label>lector de runas</TM_Title_ArcaneFold_5.label>
+  <TM_Title_ArcaneFold_6.label>celador de sellos</TM_Title_ArcaneFold_6.label>
+  <TM_Title_ArcaneFold_7.label>magíster del Pliegue</TM_Title_ArcaneFold_7.label>
+  <TM_Title_ArcaneFold_8.label>guardián del Pliegue</TM_Title_ArcaneFold_8.label>
+  <TM_Title_ArcaneFold_9.label>alto magíster</TM_Title_ArcaneFold_9.label>
+  <TM_Title_ArcaneFold_10.label>arconte del Pliegue</TM_Title_ArcaneFold_10.label>
+  <TM_Title_WarriorOrder_1.label>recluta</TM_Title_WarriorOrder_1.label>
+  <TM_Title_WarriorOrder_2.label>escudero</TM_Title_WarriorOrder_2.label>
+  <TM_Title_WarriorOrder_3.label>portaescudos</TM_Title_WarriorOrder_3.label>
+  <TM_Title_WarriorOrder_4.label>espada de la Orden</TM_Title_WarriorOrder_4.label>
+  <TM_Title_WarriorOrder_5.label>veterano de la Orden</TM_Title_WarriorOrder_5.label>
+  <TM_Title_WarriorOrder_6.label>abanderado</TM_Title_WarriorOrder_6.label>
+  <TM_Title_WarriorOrder_7.label>capitán de la Orden</TM_Title_WarriorOrder_7.label>
+  <TM_Title_WarriorOrder_8.label>comandante de la Orden</TM_Title_WarriorOrder_8.label>
+  <TM_Title_WarriorOrder_9.label>mariscal de la Orden</TM_Title_WarriorOrder_9.label>
+  <TM_Title_WarriorOrder_10.label>gran mariscal</TM_Title_WarriorOrder_10.label>
+  <TM_Title_DarkCoven_1.label>buscador del Círculo</TM_Title_DarkCoven_1.label>
+  <TM_Title_DarkCoven_2.label>acólito del Círculo</TM_Title_DarkCoven_2.label>
+  <TM_Title_DarkCoven_3.label>lector de sellos</TM_Title_DarkCoven_3.label>
+  <TM_Title_DarkCoven_4.label>conjurador del Círculo</TM_Title_DarkCoven_4.label>
+  <TM_Title_DarkCoven_5.label>invocador del Círculo</TM_Title_DarkCoven_5.label>
+  <TM_Title_DarkCoven_6.label>custodio del sello prohibido</TM_Title_DarkCoven_6.label>
+  <TM_Title_DarkCoven_7.label>magíster del Círculo</TM_Title_DarkCoven_7.label>
+  <TM_Title_DarkCoven_8.label>maestro de rituales</TM_Title_DarkCoven_8.label>
+  <TM_Title_DarkCoven_9.label>archimago del Círculo</TM_Title_DarkCoven_9.label>
+  <TM_Title_DarkCoven_10.label>alto magíster del Círculo</TM_Title_DarkCoven_10.label>
+  <TM_Title_AssassinGuild_1.label>informante</TM_Title_AssassinGuild_1.label>
+  <TM_Title_AssassinGuild_2.label>contacto</TM_Title_AssassinGuild_2.label>
+  <TM_Title_AssassinGuild_3.label>vigía</TM_Title_AssassinGuild_3.label>
+  <TM_Title_AssassinGuild_4.label>cazador</TM_Title_AssassinGuild_4.label>
+  <TM_Title_AssassinGuild_5.label>hoja del Gremio</TM_Title_AssassinGuild_5.label>
+  <TM_Title_AssassinGuild_6.label>sombra del Gremio</TM_Title_AssassinGuild_6.label>
+  <TM_Title_AssassinGuild_7.label>agente veterano</TM_Title_AssassinGuild_7.label>
+  <TM_Title_AssassinGuild_8.label>maestro de contratos</TM_Title_AssassinGuild_8.label>
+  <TM_Title_AssassinGuild_9.label>custodio de nombres</TM_Title_AssassinGuild_9.label>
+  <TM_Title_AssassinGuild_10.label>primera hoja</TM_Title_AssassinGuild_10.label>
+</LanguageData>

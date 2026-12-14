@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Permit_ArcaneFold_ArchiveMarket.description>申请访问秘盟受限的轨道名录。该商人出售稀有典籍、施法卷轴与魔法原石，可通过常规轨道交易系统使用白银购买商品。</TM_Permit_ArcaneFold_ArchiveMarket.description>
+  <TM_Permit_ArcaneFold_ArchiveMarket.label>开启档案馆市场</TM_Permit_ArcaneFold_ArchiveMarket.label>
+  <TM_Permit_ArcaneFold_FieldHealer.description>申请派遣一名乘穿梭机前来的战地医师驻留三天。医师可为殖民者包扎伤口并施行外科手术。期满后请安排其登上返程穿梭机。</TM_Permit_ArcaneFold_FieldHealer.description>
+  <TM_Permit_ArcaneFold_FieldHealer.label>呼叫战地医师</TM_Permit_ArcaneFold_FieldHealer.label>
+  <TM_Permit_ArcaneFold_MagicyteSupply.description>申请空投 60 个粗糙的魔法原石。</TM_Permit_ArcaneFold_MagicyteSupply.description>
+  <TM_Permit_ArcaneFold_MagicyteSupply.label>魔法原石补给</TM_Permit_ArcaneFold_MagicyteSupply.label>
+  <TM_Permit_ArcaneFold_MasterTome.description>从受限档案馆中任选一本精通典籍：奥术师、时空法师或附魔师。</TM_Permit_ArcaneFold_MasterTome.description>
+  <TM_Permit_ArcaneFold_MasterTome.label>申领精通典籍</TM_Permit_ArcaneFold_MasterTome.label>
+  <TM_Permit_ArcaneFold_ScrollSelection.description>从档案馆中任选一张施法卷轴：治疗术、闪烁或净化术。</TM_Permit_ArcaneFold_ScrollSelection.description>
+  <TM_Permit_ArcaneFold_ScrollSelection.label>档案馆卷轴</TM_Permit_ArcaneFold_ScrollSelection.label>
+  <TM_Permit_AssassinGuild_EquipmentCache.description>申请空投一箱装备物资，内含一具烟雾发射器、三份医药与六份生存口粮。</TM_Permit_AssassinGuild_EquipmentCache.description>
+  <TM_Permit_AssassinGuild_EquipmentCache.label>装备物资箱</TM_Permit_AssassinGuild_EquipmentCache.label>
+  <TM_Permit_AssassinGuild_Extraction.description>呼叫一架无标识穿梭机前往正在执行中的公会契约地图。让远征小队登机后，使用常规发射控件指定目的地。</TM_Permit_AssassinGuild_Extraction.description>
+  <TM_Permit_AssassinGuild_Extraction.label>呼叫撤离穿梭机</TM_Permit_AssassinGuild_Extraction.label>
+  <TM_Permit_AssassinGuild_FieldScout.description>在执行中的公会契约地点呼叫一名斥候。你可指挥其探索或战斗最多一天，直至其离开现场或契约结束。</TM_Permit_AssassinGuild_FieldScout.description>
+  <TM_Permit_AssassinGuild_FieldScout.label>呼叫公会斥候</TM_Permit_AssassinGuild_FieldScout.label>
+  <TM_Permit_AssassinGuild_Intelligence.description>向公会索取有关当前契约任务地点守卫兵力的情报简报。</TM_Permit_AssassinGuild_Intelligence.description>
+  <TM_Permit_AssassinGuild_Intelligence.label>目标情报侦察</TM_Permit_AssassinGuild_Intelligence.label>
+  <TM_Permit_AssassinGuild_OperationSquad.description>为当前行动雇佣一名公会潜猎者、一名暗影法师与一名魔剑士。他们将在一天后、队伍离开现场时或契约结束时撤离。</TM_Permit_AssassinGuild_OperationSquad.description>
+  <TM_Permit_AssassinGuild_OperationSquad.label>雇佣公会行动小队</TM_Permit_AssassinGuild_OperationSquad.label>
+  <TM_Permit_DarkCoven_BoundElemental.description>启用秘环封印召唤一只次级土元素，为呼叫者所在的殖民地驻防十二小时。</TM_Permit_DarkCoven_BoundElemental.description>
+  <TM_Permit_DarkCoven_BoundElemental.label>束缚土元素</TM_Permit_DarkCoven_BoundElemental.label>
+  <TM_Permit_DarkCoven_ForbiddenScroll.description>申请秘密投送一张死灵法师的“群体攥取死亡”卷轴。</TM_Permit_DarkCoven_ForbiddenScroll.description>
+  <TM_Permit_DarkCoven_ForbiddenScroll.label>禁忌卷轴</TM_Permit_DarkCoven_ForbiddenScroll.label>
+  <TM_Permit_DarkCoven_ReagentCache.description>申请空投一箱施法材料，内含 40 个粗糙的魔法原石与 2 瓶魔法药剂。</TM_Permit_DarkCoven_ReagentCache.description>
+  <TM_Permit_DarkCoven_ReagentCache.label>施法材料箱</TM_Permit_DarkCoven_ReagentCache.label>
+  <TM_Permit_DarkCoven_RelicOfTheCircle.description>任选一件秘环遗物进行秘密投送：灵魂宝珠、死灵宝珠或恶念之戒。</TM_Permit_DarkCoven_RelicOfTheCircle.description>
+  <TM_Permit_DarkCoven_RelicOfTheCircle.label>申领秘环遗物</TM_Permit_DarkCoven_RelicOfTheCircle.label>
+  <TM_Permit_DarkCoven_Ritualist.description>在执行中的秘社契约地图上呼叫一名全副武装的秘社施法者。该仪式师将随远征队行动一天，或直至离开现场或完成契约。</TM_Permit_DarkCoven_Ritualist.description>
+  <TM_Permit_DarkCoven_Ritualist.label>呼叫秘社仪式师</TM_Permit_DarkCoven_Ritualist.label>
+  <TM_Permit_WarriorOrder_Arsenal.description>从教团武库中任选一件武器：象牙长矛、象牙战刃或巨象长弓。</TM_Permit_WarriorOrder_Arsenal.description>
+  <TM_Permit_WarriorOrder_Arsenal.label>教团武库</TM_Permit_WarriorOrder_Arsenal.label>
+  <TM_Permit_WarriorOrder_CaravanEscort.description>请求两名骑士护送你的远行队前往当前目的地，最长七天。若远行队遇袭，骑士将并肩作战，并在抵达目的地或更改路线时离开。</TM_Permit_WarriorOrder_CaravanEscort.description>
+  <TM_Permit_WarriorOrder_CaravanEscort.label>请求商队护卫</TM_Permit_WarriorOrder_CaravanEscort.label>
+  <TM_Permit_WarriorOrder_DefenseSquad.description>呼叫三名战士教团骑士前来保卫殖民地。</TM_Permit_WarriorOrder_DefenseSquad.description>
+  <TM_Permit_WarriorOrder_DefenseSquad.label>呼叫教团守军</TM_Permit_WarriorOrder_DefenseSquad.label>
+  <TM_Permit_WarriorOrder_FieldSupplies.description>申请空投 12 份生存口粮与 6 份医药。</TM_Permit_WarriorOrder_FieldSupplies.description>
+  <TM_Permit_WarriorOrder_FieldSupplies.label>战地补给</TM_Permit_WarriorOrder_FieldSupplies.label>
+  <TM_Permit_WarriorOrder_MarshalArmory.description>从大元帅的军械库中任选一件装备：敲击兽军刀、敲击兽长弓或勇者战铠。</TM_Permit_WarriorOrder_MarshalArmory.description>
+  <TM_Permit_WarriorOrder_MarshalArmory.label>申领教团神兵</TM_Permit_WarriorOrder_MarshalArmory.label>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_ArchiveArrived>秘術結社の書庫保管箱が到着しました。約4時間後に魔女団の第1波が襲来する見込みです。保管箱を無傷のまま守り抜き、両方の襲撃を撃退してください。</TM_Royalty_ArchiveArrived>
+  <TM_Royalty_ArchiveArrivedLabel>秘術結社の書庫が到着</TM_Royalty_ArchiveArrivedLabel>
+  <TM_Royalty_ArchiveAssault>第{0}波（全{1}波）が到来しました。魔女団は秘術結社の書庫保管箱を破壊しようとしています。</TM_Royalty_ArchiveAssault>
+  <TM_Royalty_ArchiveAssaultLabel>魔女団による書庫襲撃</TM_Royalty_ArchiveAssaultLabel>
+</LanguageData>

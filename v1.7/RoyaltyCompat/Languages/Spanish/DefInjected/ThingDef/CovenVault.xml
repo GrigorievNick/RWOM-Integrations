@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_CovenVaultRelic.label>prisma confiscado del Aquelarre</TM_Royalty_CovenVaultRelic.label>
+  <TM_Royalty_CovenVaultRelic.description>El prisma original confiscado por la Orden de Guerreros. El Aquelarre Oscuro aguarda su devolución.</TM_Royalty_CovenVaultRelic.description>
+  <TM_Royalty_OrderSealedVault.label>cámara de doble sello de la Orden</TM_Royalty_OrderSealedVault.label>
+  <TM_Royalty_OrderSealedVault.description>La cámara está cerrada por dos sellos. Dañar la estructura o un sello antes de extraer el prisma lo destruirá.</TM_Royalty_OrderSealedVault.description>
+  <TM_Royalty_OrderVaultSeal.label>sello de la cámara de la Orden</TM_Royalty_OrderVaultSeal.label>
+  <TM_Royalty_OrderVaultSeal.description>Uno de los dos sellos protectores conectados a la cámara de campaña. Ordena a un colono liberarlo de forma segura.</TM_Royalty_OrderVaultSeal.description>
+</LanguageData>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_CrossingAssault>刺客公会已抵达东岸。其袭击者将企图强渡桥梁并摧毁军旗。</TM_Royalty_CrossingAssault>
+  <TM_Royalty_CrossingAssaultLabel>公会进攻渡口</TM_Royalty_CrossingAssaultLabel>
+  <TM_Royalty_CrossingProgress>已坚守时间：{0} / 4 小时。</TM_Royalty_CrossingProgress>
+  <TM_Royalty_CrossingReached>围绕军旗坚守西岸阵地。只有站立状态的殖民者守在军旗附近的时间才会累计进四小时进度。</TM_Royalty_CrossingReached>
+  <TM_Royalty_CrossingReachedLabel>教团渡口</TM_Royalty_CrossingReachedLabel>
+  <TM_Royalty_CrossingRelief>渡口成功守住。战士教团的接防分队现已驻守桥梁。</TM_Royalty_CrossingRelief>
+  <TM_Royalty_CrossingReliefLabel>教团援军抵达渡口</TM_Royalty_CrossingReliefLabel>
+  <TM_Royalty_CrossingSecured>教团已接管渡口</TM_Royalty_CrossingSecured>
+</LanguageData>

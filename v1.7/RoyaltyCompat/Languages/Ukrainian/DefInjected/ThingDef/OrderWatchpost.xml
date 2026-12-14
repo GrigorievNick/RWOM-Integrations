@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_OrderWatchpostBeacon.label>сигнальна жаровня Ордену</TM_Royalty_OrderWatchpostBeacon.label>
+  <TM_Royalty_OrderWatchpostBeacon.description>Орден використовує цю жаровню як сигнал, що сторожовий пост у безпеці. Запаліть її, щоб викликати змінний гарнізон після знешкодження охоронців Гільдії.</TM_Royalty_OrderWatchpostBeacon.description>
+</LanguageData>

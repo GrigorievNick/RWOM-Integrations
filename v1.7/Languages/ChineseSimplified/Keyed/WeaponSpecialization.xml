@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RWOMI_WeaponTitle>超级士兵：武器专精</RWOMI_WeaponTitle>
+  <RWOMI_WeaponSettingsDescription>为单个远程武器设置专精兼容性，并对比基于定义的强化预测。无需额外武器模组或 Gizmo Finder。</RWOMI_WeaponSettingsDescription>
+  <RWOMI_WeaponOpen>武器兼容性与强化模拟器</RWOMI_WeaponOpen>
+  <RWOMI_WeaponOpenTip>打开可搜索的武器目录、类别覆盖设置与只读强化模拟器。类别修改会立即保存到模组设置中，不会修改 XML 或授予技能。</RWOMI_WeaponOpenTip>
+  <RWOMI_WeaponWindowDescription>在左侧选择一件武器。类别覆盖会立即保存；流派、威力等级与攻击方式选择仅用于模拟预览。</RWOMI_WeaponWindowDescription>
+  <RWOMI_WeaponCloseTip>关闭窗口。实际的类别更改已自动保存；模拟选项不会改动任何角色或物品。</RWOMI_WeaponCloseTip>
+  <RWOMI_WeaponSearch>搜索武器</RWOMI_WeaponSearch>
+  <RWOMI_WeaponSearchTip>按已翻译的武器名称、内部 defName、模组名称或包 ID 搜索。可与下方的模组筛选器组合使用。</RWOMI_WeaponSearchTip>
+  <RWOMI_WeaponAllMods>全部模组</RWOMI_WeaponAllMods>
+  <RWOMI_WeaponMod>所属模组</RWOMI_WeaponMod>
+  <RWOMI_WeaponModTip>将目录限制为单一来源模组。选择“全部模组”可移除此筛选，且不会清空搜索框。</RWOMI_WeaponModTip>
+  <RWOMI_WeaponCount>找到武器：{0}</RWOMI_WeaponCount>
+  <RWOMI_WeaponListTip>滚动浏览匹配的远程武器，点击条目查看其类别与强化预测。</RWOMI_WeaponListTip>
+  <RWOMI_WeaponNoResults>没有匹配的武器。请清空搜索词或选择“全部模组”。</RWOMI_WeaponNoResults>
+  <RWOMI_WeaponSelectTip>选中此武器定义。不会生成或装备任何物品。</RWOMI_WeaponSelectTip>
+  <RWOMI_WeaponNoSelection>请从列表中选择一件远程武器。若列表为空，请清空搜索词或模组筛选器。</RWOMI_WeaponNoSelection>
+  <RWOMI_WeaponDetailsTip>向下滚动查看类别设置、模拟控件、全部对比行及预测说明。</RWOMI_WeaponDetailsTip>
+  <RWOMI_WeaponMultiplayerLocked>多人联机会话中：类别修改与重置已锁定，仍可浏览和模拟。所有玩家必须在开局前使用相同的覆盖设置，这些设置不会自动同步。</RWOMI_WeaponMultiplayerLocked>
+  <RWOMI_WeaponMultiplayerNote>多人联机提示：请在会话开始前确保所有玩家设置了完全一致的类别覆盖。此类设置不会自动同步，且在会话进行期间锁定。</RWOMI_WeaponMultiplayerNote>
+  <RWOMI_WeaponCategory>专精类别</RWOMI_WeaponCategory>
+  <RWOMI_WeaponRecognized>当前兼容的流派：{0}</RWOMI_WeaponRecognized>
+  <RWOMI_WeaponUnrecognized>无</RWOMI_WeaponUnrecognized>
+  <RWOMI_WeaponCategoryTip>仅修改该武器的专精兼容性并立即保存。“自动”使用原有的名称、XML 与通配符规则；手动指定的类别具有排他性。“禁用”保留武器本身可用，但排除专精加成。此设置不会授予任何流派或威力等级。</RWOMI_WeaponCategoryTip>
+  <RWOMI_WeaponCategory_Auto>自动（默认规则）</RWOMI_WeaponCategory_Auto>
+  <RWOMI_WeaponCategory_Disabled>禁用</RWOMI_WeaponCategory_Disabled>
+  <RWOMI_WeaponCategory_Pistol>手枪</RWOMI_WeaponCategory_Pistol>
+  <RWOMI_WeaponCategory_Rifle>步枪</RWOMI_WeaponCategory_Rifle>
+  <RWOMI_WeaponCategory_Shotgun>霰弹枪</RWOMI_WeaponCategory_Shotgun>
+  <RWOMI_WeaponCategoryTip_Auto>移除手动覆盖，恢复使用原有的武器名称、XML 类别与通配符判定规则。不会授予专精。</RWOMI_WeaponCategoryTip_Auto>
+  <RWOMI_WeaponCategoryTip_Disabled>将此武器排除出手枪、步枪与霰弹枪专精兼容范围。武器物品本身不会被禁用或移除。</RWOMI_WeaponCategoryTip_Disabled>
+  <RWOMI_WeaponCategoryTip_Pistol>在专精兼容性判定中将此武器专门视为手枪（优先于原有的名称与 XML 规则）。</RWOMI_WeaponCategoryTip_Pistol>
+  <RWOMI_WeaponCategoryTip_Rifle>在专精兼容性判定中将此武器专门视为步枪（优先于原有的名称与 XML 规则）。</RWOMI_WeaponCategoryTip_Rifle>
+  <RWOMI_WeaponCategoryTip_Shotgun>在专精兼容性判定中将此武器专门视为霰弹枪（优先于原有的名称与 XML 规则）。</RWOMI_WeaponCategoryTip_Shotgun>
+  <RWOMI_WeaponResetSelected>将所选武器重置为“自动”</RWOMI_WeaponResetSelected>
+  <RWOMI_WeaponResetSelectedTip>仅移除当前所选武器的类别覆盖并立即保存，恢复默认匹配规则。</RWOMI_WeaponResetSelectedTip>
+  <RWOMI_WeaponResetAll>重置所有武器类别覆盖…</RWOMI_WeaponResetAll>
+  <RWOMI_WeaponResetAllTip>确认后移除所有已保存的武器类别覆盖（包括当前未加载模组的条目）。搜索词与模拟选项不属于保存设置。</RWOMI_WeaponResetAllTip>
+  <RWOMI_WeaponResetAllConfirm>确定将所有武器专精类别覆盖重置为“自动”吗？这包括被筛选器隐藏的武器以及当前未加载模组的条目。原有的默认匹配规则将恢复，任何角色的技能与等级均不会改变。</RWOMI_WeaponResetAllConfirm>
+  <RWOMI_WeaponSimulator>强化模拟器</RWOMI_WeaponSimulator>
+  <RWOMI_WeaponSchool>模拟流派</RWOMI_WeaponSchool>
+  <RWOMI_WeaponSchoolTip>仅选择用于本次预测的流派。实际装备者仍需习得对应的专精及威力等级。此选项不会教会或切换角色的流派。</RWOMI_WeaponSchoolTip>
+  <RWOMI_WeaponSchool_TM_PistolSpec>手枪专精</RWOMI_WeaponSchool_TM_PistolSpec>
+  <RWOMI_WeaponSchool_TM_RifleSpec>步枪专精</RWOMI_WeaponSchool_TM_RifleSpec>
+  <RWOMI_WeaponSchool_TM_ShotgunSpec>霰弹枪专精</RWOMI_WeaponSchool_TM_ShotgunSpec>
+  <RWOMI_WeaponPower>模拟威力等级：{0} / {1}</RWOMI_WeaponPower>
+  <RWOMI_WeaponPowerTip>在 0 至所选流派实际最大威力等级之间滑动。0 级无强化效果。此滑块仅供预测，不会改变角色或已学等级。</RWOMI_WeaponPowerTip>
+  <RWOMI_WeaponNoVerb>无远程攻击定义</RWOMI_WeaponNoVerb>
+  <RWOMI_WeaponVerbName>攻击 {0}：{1}</RWOMI_WeaponVerbName>
+  <RWOMI_WeaponVerbTip>选择用于计算预测的远程攻击定义。编号保留武器原始定义中的索引。每次仅对比一种攻击方式，不会模拟实际开火。</RWOMI_WeaponVerbTip>
+  <RWOMI_WeaponReason_None>当前所选参数没有可用的强化预测。</RWOMI_WeaponReason_None>
+  <RWOMI_WeaponReason_Disabled>此武器的专精兼容性已设为“禁用”。专精加成不生效，各项数值保持不变。</RWOMI_WeaponReason_Disabled>
+  <RWOMI_WeaponReason_Mismatch>按当前类别规则，此武器与所模拟的流派不匹配。各项数值保持不变。</RWOMI_WeaponReason_Mismatch>
+  <RWOMI_WeaponReason_RankZero>威力等级为 0，无强化效果，各项数值保持不变。</RWOMI_WeaponReason_RankZero>
+  <RWOMI_WeaponReason_Unsupported>自定义或不受支持的攻击机制无法生成预测。横线代表未知而非零加成——实战中属性加成仍可能生效，请在游戏内确认对应武器模组的表现。</RWOMI_WeaponReason_Unsupported>
+  <RWOMI_WeaponReason_Eligible>与所模拟的流派兼容。强化后数值假定实际使用者已习得对应专精并达到所选威力等级；本设置不会直接授予专精。</RWOMI_WeaponReason_Eligible>
+  <RWOMI_WeaponParameter>参数</RWOMI_WeaponParameter>
+  <RWOMI_WeaponBaseline>基础值</RWOMI_WeaponBaseline>
+  <RWOMI_WeaponEnhanced>强化后</RWOMI_WeaponEnhanced>
+  <RWOMI_WeaponDelta>变化量</RWOMI_WeaponDelta>
+  <RWOMI_WeaponStat_Damage>伤害倍率 (×)</RWOMI_WeaponStat_Damage>
+  <RWOMI_WeaponStat_Cooldown>冷却时间（秒；越低越好）</RWOMI_WeaponStat_Cooldown>
+  <RWOMI_WeaponStat_Touch>贴身命中率 (%)</RWOMI_WeaponStat_Touch>
+  <RWOMI_WeaponStat_Short>近距命中率 (%)</RWOMI_WeaponStat_Short>
+  <RWOMI_WeaponStat_Medium>中距命中率 (%)</RWOMI_WeaponStat_Medium>
+  <RWOMI_WeaponStat_Long>远距命中率 (%)</RWOMI_WeaponStat_Long>
+  <RWOMI_WeaponStat_Range>射程（格）</RWOMI_WeaponStat_Range>
+  <RWOMI_WeaponStat_Warmup>瞄准时间（秒；越低越好）</RWOMI_WeaponStat_Warmup>
+  <RWOMI_WeaponStat_Burst>连发发数</RWOMI_WeaponStat_Burst>
+  <RWOMI_WeaponStat_Interval>连发间隔（刻；越低越好）</RWOMI_WeaponStat_Interval>
+  <RWOMI_WeaponLowerBetter>数值越低越好。负数变化代表延迟缩短。</RWOMI_WeaponLowerBetter>
+  <RWOMI_WeaponHigherBetter>数值越高代表该项参数提升越多。实际战斗表现取决于具体武器与战况。</RWOMI_WeaponHigherBetter>
+  <RWOMI_WeaponComparisonTip>武器定义基础值 / 共享公式强化值 / 强化值减基础值。界面显示数值经过四舍五入，底层计算使用原始精度。未知的自定义机制显示为横线，并不代表没有加成。</RWOMI_WeaponComparisonTip>
+  <RWOMI_WeaponUnitsNote>时间单位：瞄准与冷却为秒，连发间隔为刻（60 刻 = 1 秒）。射程单位：格。命中率变化单位：百分点。伤害显示为倍率而非弹体基础伤害。</RWOMI_WeaponUnitsNote>
+  <RWOMI_WeaponUnit_PercentagePoints> 百分点</RWOMI_WeaponUnit_PercentagePoints>
+  <RWOMI_WeaponUnit_Percent>%</RWOMI_WeaponUnit_Percent>
+  <RWOMI_WeaponUnit_Multiplier>×</RWOMI_WeaponUnit_Multiplier>
+  <RWOMI_WeaponRoundedBurst>在此等级下，计算出的连发数变化四舍五入后仍为相同的整数发数。</RWOMI_WeaponRoundedBurst>
+  <RWOMI_WeaponRoundedInterval>在此等级下，计算出的连发间隔变化四舍五入后仍为相同的整数刻数。</RWOMI_WeaponRoundedInterval>
+  <RWOMI_WeaponForecast>仅基于武器定义的预测，并非特定角色的实战伤害。它采用与实战专精相同的强化公式，但不会生成或发射武器。品质、材质、角色与目标状态、其他修正项以及第三方模组的自定义机制不在本对比保证范围内。模拟不会修改任何角色、物品、资源、随机数状态或存档数据。</RWOMI_WeaponForecast>
+  <RWOMI_FinderLabelTip>选择已有 RWoM 法术按钮的显示方式。其原始名称仍可供搜索；不会授予任何能力。</RWOMI_FinderLabelTip>
+  <RWOMI_FinderSpellNamesTip>允许 Gizmo Finder 除原始及显示按钮名称外，还能匹配法术的已翻译名称。</RWOMI_FinderSpellNamesTip>
+  <RWOMI_FinderDefNamesTip>允许 Gizmo Finder 匹配法术的内部 defName，便于查找定义及识别所属模组。</RWOMI_FinderDefNamesTip>
+</LanguageData>

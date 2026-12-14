@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_CovenRitualLedger.label>livro de rituais</TM_Royalty_CovenRitualLedger.label>
+  <TM_Royalty_CovenRitualLedger.description>O livro original do arquivo regista as datas e os custos de ritos proibidos.</TM_Royalty_CovenRitualLedger.description>
+  <TM_Royalty_CovenGateDiagram.label>diagrama do portal</TM_Royalty_CovenGateDiagram.label>
+  <TM_Royalty_CovenGateDiagram.description>Os diagramas originais de um selo colocado num portal interplanar.</TM_Royalty_CovenGateDiagram.description>
+  <TM_Royalty_CovenNames.label>registo de nomes</TM_Royalty_CovenNames.label>
+  <TM_Royalty_CovenNames.description>O registo manuscrito original das pessoas vinculadas pelos ritos proibidos do arquivo.</TM_Royalty_CovenNames.description>
+</LanguageData>

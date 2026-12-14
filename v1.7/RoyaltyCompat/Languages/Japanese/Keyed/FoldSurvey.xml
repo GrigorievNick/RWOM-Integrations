@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_FoldSurveyNeedsEscort>到達可能な標石と、このマップ上にいる行動可能な護衛が必要です</TM_Royalty_FoldSurveyNeedsEscort>
+  <TM_Royalty_FoldSurveyRecorded>{0}がルーンの記録を完了しました。研究員を依頼を受諾したコロニーまで護衛して連れ帰ってください。</TM_Royalty_FoldSurveyRecorded>
+  <TM_Royalty_FoldSurveyResearcherOnly>計測を行えるのは{0}のみです</TM_Royalty_FoldSurveyResearcherOnly>
+  <TM_Royalty_FoldSurveyStudy>ルーンを記録する</TM_Royalty_FoldSurveyStudy>
+</LanguageData>
