@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_CovenCargo.label>груз Ковена</TM_Royalty_CovenCargo.label>
+  <TM_Royalty_CovenCargo.description>Подлинный запечатанный груз, который Гильдия хочет получить.</TM_Royalty_CovenCargo.description>
+  <TM_Royalty_CargoDecoy.label>муляж груза Гильдии</TM_Royalty_CargoDecoy.label>
+  <TM_Royalty_CargoDecoy.description>Копия груза Ковена для конкретного заказа Гильдии убийц. Доставьте её на отмеченный склад для подмены.</TM_Royalty_CargoDecoy.description>
+  <TM_Royalty_CovenCargoCrate.label>запечатанный ящик Ковена</TM_Royalty_CovenCargoCrate.label>
+  <TM_Royalty_CovenCargoCrate.description>Ящик на складе Ковена. С муляжом Гильдии можно заменить груз и забрать оригинал. Разрушение ящика уничтожит содержимое.</TM_Royalty_CovenCargoCrate.description>
+</LanguageData>

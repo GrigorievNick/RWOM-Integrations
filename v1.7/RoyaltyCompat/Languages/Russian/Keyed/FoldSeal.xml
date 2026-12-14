@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_FoldRestoreSeal>Восстановить защитную печать</TM_Royalty_FoldRestoreSeal>
+  <TM_Royalty_FoldSealNeedsOffering>нужен доступ к печати и стопка из {0} ед. магицита</TM_Royalty_FoldSealNeedsOffering>
+  <TM_Royalty_FoldSealRestored>Защитная печать восстановлена.</TM_Royalty_FoldSealRestored>
+  <TM_Royalty_FoldSealDamaged>Защитная печать повреждена.</TM_Royalty_FoldSealDamaged>
+</LanguageData>

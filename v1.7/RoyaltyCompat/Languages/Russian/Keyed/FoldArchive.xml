@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_ArchiveArrivedLabel>Архив Сгиба доставлен</TM_Royalty_ArchiveArrivedLabel>
+  <TM_Royalty_ArchiveArrived>Сгиб доставил архивный шкаф. Первую волну Ковена ожидают примерно через четыре часа. Сохраните шкаф и отразите обе атаки.</TM_Royalty_ArchiveArrived>
+  <TM_Royalty_ArchiveAssaultLabel>Ковен штурмует архив</TM_Royalty_ArchiveAssaultLabel>
+  <TM_Royalty_ArchiveAssault>Прибыла волна {0} из {1}. Бойцы Ковена пытаются уничтожить архивный шкаф Сгиба.</TM_Royalty_ArchiveAssault>
+</LanguageData>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Permit_ArcaneFold_MagicyteSupply.label>Поставка магицита</TM_Permit_ArcaneFold_MagicyteSupply.label>
+  <TM_Permit_ArcaneFold_MagicyteSupply.description>Запросить поставку 60 единиц необработанного магицита.</TM_Permit_ArcaneFold_MagicyteSupply.description>
+  <TM_Permit_WarriorOrder_FieldSupplies.label>Полевые припасы</TM_Permit_WarriorOrder_FieldSupplies.label>
+  <TM_Permit_WarriorOrder_FieldSupplies.description>Запросить 12 сухих пайков и 6 единиц аптечки.</TM_Permit_WarriorOrder_FieldSupplies.description>
+  <TM_Permit_DarkCoven_ReagentCache.label>Тайник с реагентами</TM_Permit_DarkCoven_ReagentCache.label>
+  <TM_Permit_DarkCoven_ReagentCache.description>Запросить тайник с 40 единицами необработанного магицита и 2 зельями маны.</TM_Permit_DarkCoven_ReagentCache.description>
+  <TM_Permit_AssassinGuild_EquipmentCache.label>Тайник со снаряжением</TM_Permit_AssassinGuild_EquipmentCache.label>
+  <TM_Permit_AssassinGuild_EquipmentCache.description>Запросить тайник с дымовой установкой, 3 единицами аптечки и 6 сухими пайками.</TM_Permit_AssassinGuild_EquipmentCache.description>
+  <TM_Permit_ArcaneFold_ScrollSelection.label>Свиток из архива</TM_Permit_ArcaneFold_ScrollSelection.label>
+  <TM_Permit_ArcaneFold_ScrollSelection.description>Выберите один свиток из архива: «Лечение», «Скачок» или «Очищение».</TM_Permit_ArcaneFold_ScrollSelection.description>
+  <TM_Permit_WarriorOrder_Arsenal.label>Арсенал Ордена</TM_Permit_WarriorOrder_Arsenal.label>
+  <TM_Permit_WarriorOrder_Arsenal.description>Выберите одно оружие из арсенала Ордена: слоновье копьё, бивень или лук.</TM_Permit_WarriorOrder_Arsenal.description>
+  <TM_Permit_DarkCoven_ForbiddenScroll.label>Запретный свиток</TM_Permit_DarkCoven_ForbiddenScroll.label>
+  <TM_Permit_DarkCoven_ForbiddenScroll.description>Запросите тайную доставку свитка некроманта «Массовое поглощение трупов».</TM_Permit_DarkCoven_ForbiddenScroll.description>
+  <TM_Permit_AssassinGuild_Intelligence.label>Сведения об охране</TM_Permit_AssassinGuild_Intelligence.label>
+  <TM_Permit_AssassinGuild_Intelligence.description>Запросите у Гильдии донесение об охране места, связанного с действующим контрактом.</TM_Permit_AssassinGuild_Intelligence.description>
+  <TM_Permit_ArcaneFold_FieldHealer.label>Вызвать полевого целителя</TM_Permit_ArcaneFold_FieldHealer.label>
+  <TM_Permit_ArcaneFold_FieldHealer.description>Шаттл доставит полевого целителя на три дня. Он сможет лечить колонистов и проводить операции. Затем отправьте его обратно на шаттле.</TM_Permit_ArcaneFold_FieldHealer.description>
+  <TM_Permit_WarriorOrder_DefenseSquad.label>Вызвать защитников Ордена</TM_Permit_WarriorOrder_DefenseSquad.label>
+  <TM_Permit_WarriorOrder_DefenseSquad.description>Позовите трёх рыцарей Ордена воинов для защиты колонии.</TM_Permit_WarriorOrder_DefenseSquad.description>
+  <TM_Permit_DarkCoven_BoundElemental.label>Связать элементаля земли</TM_Permit_DarkCoven_BoundElemental.label>
+  <TM_Permit_DarkCoven_BoundElemental.description>Воспользуйтесь печатью Круга, чтобы призвать малого элементаля земли. Он будет защищать колонию двенадцать часов.</TM_Permit_DarkCoven_BoundElemental.description>
+  <TM_Permit_AssassinGuild_FieldScout.label>Вызвать разведчика Гильдии</TM_Permit_AssassinGuild_FieldScout.label>
+  <TM_Permit_AssassinGuild_FieldScout.description>На месте действующего контракта Гильдии вызовите разведчика. Ему можно поручить разведку карты и бой. Он уйдёт через сутки, при уходе с карты задания или после завершения контракта.</TM_Permit_AssassinGuild_FieldScout.description>
+  <TM_Permit_ArcaneFold_ArchiveMarket.label>Открыть рынок архива</TM_Permit_ArcaneFold_ArchiveMarket.label>
+  <TM_Permit_ArcaneFold_ArchiveMarket.description>Запросите доступ к закрытому орбитальному ассортименту Сгиба. Редкие тома, свитки и магицит покупаются за серебро.</TM_Permit_ArcaneFold_ArchiveMarket.description>
+  <TM_Permit_WarriorOrder_CaravanEscort.label>Запросить охрану каравана</TM_Permit_WarriorOrder_CaravanEscort.label>
+  <TM_Permit_WarriorOrder_CaravanEscort.description>Два рыцаря сопровождают караван до выбранного пункта назначения, до семи суток. При нападении они выступают на вашей стороне. Рыцари уходят по прибытии или при смене маршрута.</TM_Permit_WarriorOrder_CaravanEscort.description>
+  <TM_Permit_DarkCoven_Ritualist.label>Вызвать ритуалиста Ковена</TM_Permit_DarkCoven_Ritualist.label>
+  <TM_Permit_DarkCoven_Ritualist.description>На карте действующего контракта Ковена вызовите вооружённого заклинателя. Он присоединится к вылазке на сутки или до ухода с карты или завершения контракта.</TM_Permit_DarkCoven_Ritualist.description>
+  <TM_Permit_AssassinGuild_Extraction.label>Вызвать эвакуационный шаттл</TM_Permit_AssassinGuild_Extraction.label>
+  <TM_Permit_AssassinGuild_Extraction.description>Вызовите шаттл без опознавательных знаков на карту действующего контракта Гильдии. Посадите в него отряд и выберите пункт назначения.</TM_Permit_AssassinGuild_Extraction.description>
+  <TM_Permit_ArcaneFold_MasterTome.label>заказать том мастера</TM_Permit_ArcaneFold_MasterTome.label>
+  <TM_Permit_ArcaneFold_MasterTome.description>Выберите один том мастера из закрытого архива: арканиста, хрономанта или зачарователя.</TM_Permit_ArcaneFold_MasterTome.description>
+  <TM_Permit_WarriorOrder_MarshalArmory.label>заказать снаряжение Ордена</TM_Permit_WarriorOrder_MarshalArmory.label>
+  <TM_Permit_WarriorOrder_MarshalArmory.description>Выберите один предмет из арсенала великого маршала: саблю из рога трумбо, лук трумбо или королевские доспехи.</TM_Permit_WarriorOrder_MarshalArmory.description>
+  <TM_Permit_DarkCoven_RelicOfTheCircle.label>получить реликвию Круга</TM_Permit_DarkCoven_RelicOfTheCircle.label>
+  <TM_Permit_DarkCoven_RelicOfTheCircle.description>Выберите одну реликвию для тайной доставки: Сферу душ, Некротическую сферу или Кольцо злобы.</TM_Permit_DarkCoven_RelicOfTheCircle.description>
+  <TM_Permit_AssassinGuild_OperationSquad.label>нанять отряд Гильдии</TM_Permit_AssassinGuild_OperationSquad.label>
+  <TM_Permit_AssassinGuild_OperationSquad.description>Наймите трёх бойцов Гильдии на одну операцию. Они уйдут через сутки, при выходе с карты задания или после завершения контракта.</TM_Permit_AssassinGuild_OperationSquad.description>
+</LanguageData>

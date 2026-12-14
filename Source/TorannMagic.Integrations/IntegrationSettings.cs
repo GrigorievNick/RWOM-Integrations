@@ -6,7 +6,7 @@ namespace TorannMagic.Integrations
 {
     public enum SpellLabelMode { Original, SpellName, SpellNameAndId }
 
-    public class IntegrationSettings : ModSettings
+    public partial class IntegrationSettings : ModSettings
     {
         public static IntegrationSettings Current = new IntegrationSettings();
         public SpellLabelMode labelMode;
@@ -15,6 +15,7 @@ namespace TorannMagic.Integrations
 
         public override void ExposeData()
         {
+            ExposeWeaponCategories();
             Scribe_Values.Look(ref labelMode, "gizmoFinderLabelMode", SpellLabelMode.Original);
             Scribe_Values.Look(ref searchSpellNames, "gizmoFinderSearchSpellNames", true);
             Scribe_Values.Look(ref searchDefNames, "gizmoFinderSearchDefNames", true);
@@ -26,7 +27,10 @@ namespace TorannMagic.Integrations
     public class IntegrationMod : Mod
     {
         public IntegrationMod(ModContentPack content) : base(content)
-            => IntegrationSettings.Current = GetSettings<IntegrationSettings>();
+        {
+            LegacyNameAlias.Install(new HarmonyLib.Harmony("huginn.rwom.integrations.legacy-name"));
+            IntegrationSettings.Current = GetSettings<IntegrationSettings>();
+        }
 
         public override string SettingsCategory() => "RWoM Integrations";
 
@@ -34,6 +38,14 @@ namespace TorannMagic.Integrations
         {
             var list = new Listing_Standard();
             list.Begin(inRect);
+            list.Label("RWOMI_WeaponTitle".Translate());
+            list.GapLine();
+            list.Label("RWOMI_WeaponSettingsDescription".Translate());
+            list.Gap();
+            var openWeapons = list.GetRect(36f);
+            if (Widgets.ButtonText(openWeapons, "RWOMI_WeaponOpen".Translate())) Window_WeaponSpecialization.Open();
+            TooltipHandler.TipRegion(openWeapons, "RWOMI_WeaponOpenTip".Translate());
+            list.Gap(20f);
             list.Label("Gizmo Finder");
             list.GapLine();
             if (!GizmoFinderAdapter.Available())
@@ -45,18 +57,22 @@ namespace TorannMagic.Integrations
             var settings = IntegrationSettings.Current;
             list.Label("RWOMI_FinderDescription".Translate());
             list.Gap();
-            if (list.ButtonText("RWOMI_FinderLabel".Translate() + ": " + LabelFor(settings.labelMode)))
+            var finderLabel = list.GetRect(32f);
+            if (Widgets.ButtonText(finderLabel, "RWOMI_FinderLabel".Translate() + ": " + LabelFor(settings.labelMode)))
             {
                 var options = new List<FloatMenuOption>();
                 foreach (SpellLabelMode mode in new[] { SpellLabelMode.Original, SpellLabelMode.SpellName, SpellLabelMode.SpellNameAndId })
                 {
                     var selected = mode;
-                    options.Add(new FloatMenuOption(LabelFor(mode), () => settings.labelMode = selected));
+                    options.Add(new FloatMenuOption(LabelFor(mode), () => settings.labelMode = selected)
+                    { tooltip = new TipSignal("RWOMI_FinderLabelTip".Translate()) });
                 }
                 Find.WindowStack.Add(new FloatMenu(options));
             }
-            list.CheckboxLabeled("RWOMI_FinderSpellNames".Translate(), ref settings.searchSpellNames);
-            list.CheckboxLabeled("RWOMI_FinderDefNames".Translate(), ref settings.searchDefNames);
+            TooltipHandler.TipRegion(finderLabel, "RWOMI_FinderLabelTip".Translate());
+            list.Gap(4f);
+            list.CheckboxLabeled("RWOMI_FinderSpellNames".Translate(), ref settings.searchSpellNames, "RWOMI_FinderSpellNamesTip".Translate());
+            list.CheckboxLabeled("RWOMI_FinderDefNames".Translate(), ref settings.searchDefNames, "RWOMI_FinderDefNamesTip".Translate());
             list.Gap();
             list.Label("RWOMI_FinderSearchNote".Translate());
             list.End();

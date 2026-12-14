@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RWoM_Presence_Arcane.state>Колония магии · {date}</RWoM_Presence_Arcane.state>
+  <RWoM_Presence_Forge.state>Арканная ковка освоена · {date}</RWoM_Presence_Forge.state>
+  <RWoM_Presence_Portals.state>Колония с магией порталов · {date}</RWoM_Presence_Portals.state>
+</LanguageData>

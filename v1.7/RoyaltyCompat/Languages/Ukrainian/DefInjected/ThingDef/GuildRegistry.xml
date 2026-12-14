@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_GuildRegistry.label>реєстр контрактів Гільдії</TM_Royalty_GuildRegistry.label>
+  <TM_Royalty_GuildRegistry.description>Книга обліку імен, виплат і незакритих контрактів. Гільдія вбивць чекає на оригінал.</TM_Royalty_GuildRegistry.description>
+  <TM_Royalty_CovenRegistrySafe.label>опечатаний кам'яний сейф</TM_Royalty_CovenRegistrySafe.label>
+  <TM_Royalty_CovenRegistrySafe.description>Сейф Ковену, в якому зберігаються викрадені папери. Відкрийте сейф неушкодженим, щоб дістати вміст. Руйнування сейфа знищить сторінки всередині.</TM_Royalty_CovenRegistrySafe.description>
+</LanguageData>

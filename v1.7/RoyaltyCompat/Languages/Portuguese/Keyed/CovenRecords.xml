@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_RecordsCollapse>Os selos protetores entrarão em combustão dentro de seis horas. Retire todos os registos originais deste mapa antes disso.</TM_Royalty_RecordsCollapse>
+  <TM_Royalty_RecordsCollapseLabel>Os selos do arquivo estão a ruir</TM_Royalty_RecordsCollapseLabel>
+  <TM_Royalty_RecordsDelivered>Registos do arquivo entregues: {0}/{1}.</TM_Royalty_RecordsDelivered>
+</LanguageData>

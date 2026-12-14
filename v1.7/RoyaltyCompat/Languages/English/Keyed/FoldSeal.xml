@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_FoldRestoreSeal>Restore ward seal</TM_Royalty_FoldRestoreSeal>
+  <TM_Royalty_FoldSealNeedsOffering>requires a reachable seal and a stack of {0} raw magicyte</TM_Royalty_FoldSealNeedsOffering>
+  <TM_Royalty_FoldSealRestored>The ward seal is restored.</TM_Royalty_FoldSealRestored>
+  <TM_Royalty_FoldSealDamaged>The ward seal is damaged.</TM_Royalty_FoldSealDamaged>
+</LanguageData>

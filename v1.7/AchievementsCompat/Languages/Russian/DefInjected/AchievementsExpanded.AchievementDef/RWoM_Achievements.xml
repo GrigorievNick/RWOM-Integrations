@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LanguageData>
+  <TM_Achievement_dedication.label>Избранный путь</TM_Achievement_dedication.label>
+  <TM_Achievement_dedication.description>Получите основу первого класса игровым путём в новой системе прогрессии.</TM_Achievement_dedication.description>
+  <TM_Achievement_mastery.label>Мастер своего дела</TM_Achievement_mastery.label>
+  <TM_Achievement_mastery.description>Завершите обучение класса и перейдите от адепта к мастеру.</TM_Achievement_mastery.description>
+  <TM_Achievement_ascension.label>За пределами мастерства</TM_Achievement_ascension.label>
+  <TM_Achievement_ascension.description>Завершите вознесение класса после достижения мастерства.</TM_Achievement_ascension.description>
+  <TM_Achievement_hybrid.label>Два искусства, один путь</TM_Achievement_hybrid.label>
+  <TM_Achievement_hybrid.description>Достигните мастерства на пути Странника — Воина-Мага.</TM_Achievement_hybrid.description>
+  <TM_Achievement_rebirth.label>За пределами смертной жизни</TM_Achievement_rebirth.label>
+  <TM_Achievement_rebirth.description>Завершите оплаченный ритуал перерождения Духа для своей колонии.</TM_Achievement_rebirth.description>
+  <TM_Achievement_ship.label>Магические горизонты</TM_Achievement_ship.label>
+  <TM_Achievement_ship.description>Отправьте в полёт корабль колонии с магическим гравдвигателем.</TM_Achievement_ship.description>
+</LanguageData>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RWOMI_WeaponTitle>Supersoldado: especializaciones de armas</RWOMI_WeaponTitle>
+  <RWOMI_WeaponSettingsDescription>Elige la compatibilidad de especialización para armas a distancia individuales y compara mejoras basadas en sus definiciones. No se requiere ningún mod de armas ni Gizmo Finder.</RWOMI_WeaponSettingsDescription>
+  <RWOMI_WeaponOpen>Compatibilidad de armas y simulador de mejoras</RWOMI_WeaponOpen>
+  <RWOMI_WeaponOpenTip>Abre el catálogo de armas con búsqueda, los ajustes manuales de categoría y el simulador de mejoras de solo lectura. Los cambios de categoría se guardan al instante en los ajustes del mod; no modifican archivos XML ni otorgan habilidades.</RWOMI_WeaponOpenTip>
+  <RWOMI_WeaponWindowDescription>Elige un arma a la izquierda. Las categorías forzadas se guardan de inmediato; la elección de escuela, Poder y ataque es solo una simulación.</RWOMI_WeaponWindowDescription>
+  <RWOMI_WeaponCloseTip>Cierra esta ventana. Los cambios reales de categoría ya se han guardado; las opciones de simulación no modifican personajes ni objetos.</RWOMI_WeaponCloseTip>
+  <RWOMI_WeaponSearch>Buscar armas</RWOMI_WeaponSearch>
+  <RWOMI_WeaponSearchTip>Busca por nombre traducido del arma, defName interno, nombre del mod o ID del paquete. Combínalo con el filtro de mod inferior.</RWOMI_WeaponSearchTip>
+  <RWOMI_WeaponAllMods>Todos los mods</RWOMI_WeaponAllMods>
+  <RWOMI_WeaponMod>Mod</RWOMI_WeaponMod>
+  <RWOMI_WeaponModTip>Limita el catálogo a un único mod de origen. «Todos los mods» quita este filtro sin borrar la búsqueda.</RWOMI_WeaponModTip>
+  <RWOMI_WeaponCount>Armas encontradas: {0}</RWOMI_WeaponCount>
+  <RWOMI_WeaponListTip>Desplázate por las armas a distancia coincidentes. Selecciona una para ver su categoría y su previsión.</RWOMI_WeaponListTip>
+  <RWOMI_WeaponNoResults>No hay armas coincidentes. Borra la búsqueda o elige «Todos los mods».</RWOMI_WeaponNoResults>
+  <RWOMI_WeaponSelectTip>Selecciona esta definición. No se crea ni equipa ningún objeto.</RWOMI_WeaponSelectTip>
+  <RWOMI_WeaponNoSelection>Selecciona un arma a distancia de la lista. Si la lista está vacía, borra la búsqueda o el filtro de mod.</RWOMI_WeaponNoSelection>
+  <RWOMI_WeaponDetailsTip>Desplázate para ver los ajustes de categoría, los controles de simulación, todas las filas comparativas y las limitaciones de la previsión.</RWOMI_WeaponDetailsTip>
+  <RWOMI_WeaponMultiplayerLocked>Sesión multijugador: los cambios de categoría y los restablecimientos están bloqueados; la consulta y la simulación siguen disponibles. Todos los jugadores deben usar las mismas categorías forzadas antes de iniciar. Estos ajustes no se sincronizan automáticamente.</RWOMI_WeaponMultiplayerLocked>
+  <RWOMI_WeaponMultiplayerNote>Multijugador: configura categorías forzadas idénticas en todos los jugadores antes de iniciar una sesión. Estos ajustes no se sincronizan automáticamente; la edición de categorías se bloquea durante la partida.</RWOMI_WeaponMultiplayerNote>
+  <RWOMI_WeaponCategory>Categoría de especialización</RWOMI_WeaponCategory>
+  <RWOMI_WeaponRecognized>Escuelas compatibles actualmente: {0}</RWOMI_WeaponRecognized>
+  <RWOMI_WeaponUnrecognized>ninguna</RWOMI_WeaponUnrecognized>
+  <RWOMI_WeaponCategoryTip>Cambia únicamente la compatibilidad de especialización de esta arma y se guarda al instante. «Automático» usa las reglas existentes de nombre/XML/comodines; una categoría explícita es exclusiva. «Desactivado» deja el arma disponible, pero excluye estas bonificaciones de especialización. No se otorga ninguna escuela ni rango de Poder.</RWOMI_WeaponCategoryTip>
+  <RWOMI_WeaponCategory_Auto>Automático (reglas actuales)</RWOMI_WeaponCategory_Auto>
+  <RWOMI_WeaponCategory_Disabled>Desactivado</RWOMI_WeaponCategory_Disabled>
+  <RWOMI_WeaponCategory_Pistol>Pistola</RWOMI_WeaponCategory_Pistol>
+  <RWOMI_WeaponCategory_Rifle>Rifle</RWOMI_WeaponCategory_Rifle>
+  <RWOMI_WeaponCategory_Shotgun>Escopeta</RWOMI_WeaponCategory_Shotgun>
+  <RWOMI_WeaponCategoryTip_Auto>Elimina este ajuste manual y usa las reglas existentes de nombre del arma, categoría XML y comodines. Esto no otorga ninguna especialización.</RWOMI_WeaponCategoryTip_Auto>
+  <RWOMI_WeaponCategoryTip_Disabled>Excluye esta arma de la compatibilidad con las especializaciones en pistolas, rifles y escopetas. El objeto en sí no se desactiva ni se elimina.</RWOMI_WeaponCategoryTip_Disabled>
+  <RWOMI_WeaponCategoryTip_Pistol>Trata esta arma exclusivamente como una pistola a efectos de especialización, con prioridad sobre las reglas actuales de nombre/XML.</RWOMI_WeaponCategoryTip_Pistol>
+  <RWOMI_WeaponCategoryTip_Rifle>Trata esta arma exclusivamente como un rifle a efectos de especialización, con prioridad sobre las reglas actuales de nombre/XML.</RWOMI_WeaponCategoryTip_Rifle>
+  <RWOMI_WeaponCategoryTip_Shotgun>Trata esta arma exclusivamente como una escopeta a efectos de especialización, con prioridad sobre las reglas actuales de nombre/XML.</RWOMI_WeaponCategoryTip_Shotgun>
+  <RWOMI_WeaponResetSelected>Restablecer arma seleccionada a Automático</RWOMI_WeaponResetSelected>
+  <RWOMI_WeaponResetSelectedTip>Elimina solo el ajuste manual del arma seleccionada y guarda al instante. Se restaura la detección predeterminada.</RWOMI_WeaponResetSelectedTip>
+  <RWOMI_WeaponResetAll>Restablecer todas las categorías forzadas…</RWOMI_WeaponResetAll>
+  <RWOMI_WeaponResetAllTip>Pide confirmación y luego elimina todas las categorías forzadas de armas guardadas, incluidas las de mods ausentes actualmente. Las opciones de búsqueda y simulación no son ajustes.</RWOMI_WeaponResetAllTip>
+  <RWOMI_WeaponResetAllConfirm>¿Restablecer TODAS las categorías forzadas de especialización de armas a Automático? Esto incluye las armas ocultas por los filtros y las entradas de mods ausentes. Se restaurará la detección predeterminada. No se cambiarán habilidades ni rangos.</RWOMI_WeaponResetAllConfirm>
+  <RWOMI_WeaponSimulator>Simulador de mejoras</RWOMI_WeaponSimulator>
+  <RWOMI_WeaponSchool>Escuela simulada</RWOMI_WeaponSchool>
+  <RWOMI_WeaponSchoolTip>Elige la escuela únicamente para esta previsión. Un portador real sigue necesitando tener aprendida la especialización correspondiente y su rango de Poder. Esto no enseña ni cambia la escuela de un personaje.</RWOMI_WeaponSchoolTip>
+  <RWOMI_WeaponSchool_TM_PistolSpec>Especialización en pistolas</RWOMI_WeaponSchool_TM_PistolSpec>
+  <RWOMI_WeaponSchool_TM_RifleSpec>Especialización en rifles</RWOMI_WeaponSchool_TM_RifleSpec>
+  <RWOMI_WeaponSchool_TM_ShotgunSpec>Especialización en escopetas</RWOMI_WeaponSchool_TM_ShotgunSpec>
+  <RWOMI_WeaponPower>Poder simulado: {0} / {1}</RWOMI_WeaponPower>
+  <RWOMI_WeaponPowerTip>Desliza desde cero hasta el rango máximo real de Poder de la escuela seleccionada. En cero no hay mejora. Esto es una previsión; no modifica ningún personaje ni rango aprendido.</RWOMI_WeaponPowerTip>
+  <RWOMI_WeaponNoVerb>Sin definición de ataque a distancia</RWOMI_WeaponNoVerb>
+  <RWOMI_WeaponVerbName>Ataque {0}: {1}</RWOMI_WeaponVerbName>
+  <RWOMI_WeaponVerbTip>Selecciona qué definición de ataque a distancia aporta la previsión. Los números de ataque conservan sus índices originales en la definición. Solo se compara un ataque a la vez; no se simula ningún disparo.</RWOMI_WeaponVerbTip>
+  <RWOMI_WeaponReason_None>No hay previsión de mejora compatible para esta selección.</RWOMI_WeaponReason_None>
+  <RWOMI_WeaponReason_Disabled>La compatibilidad de especialización de esta arma está Desactivada. Estas bonificaciones de especialización no se aplican; los valores no cambian.</RWOMI_WeaponReason_Disabled>
+  <RWOMI_WeaponReason_Mismatch>Esta arma no coincide con la escuela simulada según las reglas de categoría actuales. Los valores no cambian.</RWOMI_WeaponReason_Mismatch>
+  <RWOMI_WeaponReason_RankZero>El Poder es cero. No hay mejora; los valores no cambian.</RWOMI_WeaponReason_RankZero>
+  <RWOMI_WeaponReason_Unsupported>Previsión no disponible para mecánicas de ataque personalizadas o no compatibles. Un guion significa desconocido, no bonificación nula: las bonificaciones reales a estadísticas en partida aún pueden aplicarse. Comprueba el comportamiento del mod del arma jugando.</RWOMI_WeaponReason_Unsupported>
+  <RWOMI_WeaponReason_Eligible>Compatible con la escuela simulada. Los valores mejorados suponen que un portador real ha aprendido esta especialización en el rango de Poder seleccionado; los ajustes no la otorgan.</RWOMI_WeaponReason_Eligible>
+  <RWOMI_WeaponParameter>Parámetro</RWOMI_WeaponParameter>
+  <RWOMI_WeaponBaseline>Base</RWOMI_WeaponBaseline>
+  <RWOMI_WeaponEnhanced>Mejorado</RWOMI_WeaponEnhanced>
+  <RWOMI_WeaponDelta>Cambio</RWOMI_WeaponDelta>
+  <RWOMI_WeaponStat_Damage>Multiplicador de daño (×)</RWOMI_WeaponStat_Damage>
+  <RWOMI_WeaponStat_Cooldown>Enfriamiento (s; menor es mejor)</RWOMI_WeaponStat_Cooldown>
+  <RWOMI_WeaponStat_Touch>Precisión a quemarropa (%)</RWOMI_WeaponStat_Touch>
+  <RWOMI_WeaponStat_Short>Precisión a corta distancia (%)</RWOMI_WeaponStat_Short>
+  <RWOMI_WeaponStat_Medium>Precisión a media distancia (%)</RWOMI_WeaponStat_Medium>
+  <RWOMI_WeaponStat_Long>Precisión a larga distancia (%)</RWOMI_WeaponStat_Long>
+  <RWOMI_WeaponStat_Range>Alcance (casillas)</RWOMI_WeaponStat_Range>
+  <RWOMI_WeaponStat_Warmup>Preparación (s; menor es mejor)</RWOMI_WeaponStat_Warmup>
+  <RWOMI_WeaponStat_Burst>Disparos por ráfaga</RWOMI_WeaponStat_Burst>
+  <RWOMI_WeaponStat_Interval>Intervalo de ráfaga (ticks; menor es mejor)</RWOMI_WeaponStat_Interval>
+  <RWOMI_WeaponLowerBetter>Menor es mejor. Un cambio negativo supone una demora más corta.</RWOMI_WeaponLowerBetter>
+  <RWOMI_WeaponHigherBetter>Valores más altos significan más cantidad de este parámetro. El resultado real en combate depende del arma y de la situación.</RWOMI_WeaponHigherBetter>
+  <RWOMI_WeaponComparisonTip>Valor base de la definición / mejora con la fórmula compartida / mejorado menos base. Los valores mostrados están redondeados; el cálculo utiliza los valores subyacentes. Las previsiones personalizadas desconocidas muestran guiones, no la ausencia de bonificación.</RWOMI_WeaponComparisonTip>
+  <RWOMI_WeaponUnitsNote>Tiempo: segundos para preparación/enfriamiento, ticks para el intervalo de ráfaga (60 ticks = 1 s). Alcance: casillas. Cambios de precisión: puntos porcentuales (pp). El daño es un multiplicador, no el daño del proyectil.</RWOMI_WeaponUnitsNote>
+  <RWOMI_WeaponUnit_PercentagePoints> pp</RWOMI_WeaponUnit_PercentagePoints>
+  <RWOMI_WeaponUnit_Percent>%</RWOMI_WeaponUnit_Percent>
+  <RWOMI_WeaponUnit_Multiplier>×</RWOMI_WeaponUnit_Multiplier>
+  <RWOMI_WeaponRoundedBurst>El cambio calculado en la ráfaga se redondea al mismo número entero de disparos en este rango.</RWOMI_WeaponRoundedBurst>
+  <RWOMI_WeaponRoundedInterval>El cambio calculado en el intervalo de ráfaga se redondea al mismo número entero de ticks en este rango.</RWOMI_WeaponRoundedInterval>
+  <RWOMI_WeaponForecast>Previsión basada únicamente en la definición, no en el daño de combate de un personaje concreto. Utiliza la misma fórmula de mejora que la especialización real sin crear ni disparar un arma. La calidad, el material, los efectos del personaje u objetivo, otros modificadores y mecánicas personalizadas de terceros no están garantizados en esta comparación. La simulación no modifica ningún personaje, objeto, recurso, estado aleatorio ni datos guardados.</RWOMI_WeaponForecast>
+  <RWOMI_FinderLabelTip>Elige cómo se muestran los botones de hechizos existentes de RWoM. Sus nombres originales siguen pudiendo buscarse; no se otorga ninguna habilidad.</RWOMI_FinderLabelTip>
+  <RWOMI_FinderSpellNamesTip>Permite que Gizmo Finder encuentre el nombre traducido del hechizo además del nombre original o mostrado del botón.</RWOMI_FinderSpellNamesTip>
+  <RWOMI_FinderDefNamesTip>Permite que Gizmo Finder encuentre el defName interno del hechizo, útil para identificar definiciones y mods.</RWOMI_FinderDefNamesTip>
+</LanguageData>

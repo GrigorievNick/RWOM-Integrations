@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_RecordsCollapse>6時間後に防護術式が暴走して炎上します。それまでにすべての原本記録をこのマップから搬出してください。</TM_Royalty_RecordsCollapse>
+  <TM_Royalty_RecordsCollapseLabel>書庫の防護術式が崩壊中</TM_Royalty_RecordsCollapseLabel>
+  <TM_Royalty_RecordsDelivered>納入済みの書庫記録: {0}/{1}。</TM_Royalty_RecordsDelivered>
+</LanguageData>

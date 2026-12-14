@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_CrossingAssault>A Guilda de Assassinos alcançou a margem leste. Seus atacantes tentarão cruzar a ponte e destruir o estandarte.</TM_Royalty_CrossingAssault>
+  <TM_Royalty_CrossingAssaultLabel>A Guilda ataca a travessia</TM_Royalty_CrossingAssaultLabel>
+  <TM_Royalty_CrossingProgress>Tempo mantido: {0} de 4 horas.</TM_Royalty_CrossingProgress>
+  <TM_Royalty_CrossingReached>Mantenha a margem oeste ao redor do estandarte. Apenas o tempo com um colono de pé perto do estandarte conta para as quatro horas.</TM_Royalty_CrossingReached>
+  <TM_Royalty_CrossingReachedLabel>A travessia da Ordem</TM_Royalty_CrossingReachedLabel>
+  <TM_Royalty_CrossingRelief>A travessia resistiu. O destacamento de reforço da Ordem de Guerreiros agora guarda a ponte.</TM_Royalty_CrossingRelief>
+  <TM_Royalty_CrossingReliefLabel>Reforços da Ordem na travessia</TM_Royalty_CrossingReliefLabel>
+  <TM_Royalty_CrossingSecured>travessia garantida pela Ordem</TM_Royalty_CrossingSecured>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_ArchiveArrived>O Conclave entregou o armário de arquivo. A primeira onda do Coven é esperada em cerca de quatro horas. Mantenha o armário intacto e repila ambas as ondas.</TM_Royalty_ArchiveArrived>
+  <TM_Royalty_ArchiveArrivedLabel>O arquivo do Conclave chegou</TM_Royalty_ArchiveArrivedLabel>
+  <TM_Royalty_ArchiveAssault>A onda {0} de {1} chegou. Os magos do Coven estão tentando destruir o armário de arquivo do Conclave.</TM_Royalty_ArchiveAssault>
+  <TM_Royalty_ArchiveAssaultLabel>Ataque do Coven ao arquivo</TM_Royalty_ArchiveAssaultLabel>
+</LanguageData>

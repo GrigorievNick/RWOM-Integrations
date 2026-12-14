@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_FoldSurveyStudy>Записать руны</TM_Royalty_FoldSurveyStudy>
+  <TM_Royalty_FoldSurveyResearcherOnly>снять показания может только {0}</TM_Royalty_FoldSurveyResearcherOnly>
+  <TM_Royalty_FoldSurveyNeedsEscort>нужны доступ к метке и способный идти сопровождающий на этой карте</TM_Royalty_FoldSurveyNeedsEscort>
+  <TM_Royalty_FoldSurveyRecorded>{0} завершает запись рун. Сопроводите исследователя в колонию, принявшую заказ.</TM_Royalty_FoldSurveyRecorded>
+</LanguageData>

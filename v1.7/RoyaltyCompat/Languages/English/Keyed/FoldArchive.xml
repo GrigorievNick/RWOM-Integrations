@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_ArchiveArrivedLabel>The Fold archive has arrived</TM_Royalty_ArchiveArrivedLabel>
+  <TM_Royalty_ArchiveArrived>The Fold delivered its archive cabinet. The first Coven wave is expected in about four hours. Keep the cabinet intact and repel both waves.</TM_Royalty_ArchiveArrived>
+  <TM_Royalty_ArchiveAssaultLabel>Coven archive assault</TM_Royalty_ArchiveAssaultLabel>
+  <TM_Royalty_ArchiveAssault>Wave {0} of {1} has arrived. The Coven are trying to destroy the Fold archive cabinet.</TM_Royalty_ArchiveAssault>
+</LanguageData>

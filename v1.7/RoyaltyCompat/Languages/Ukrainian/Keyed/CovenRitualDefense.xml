@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_CovenCircleAssault>Налітники Гільдії знайшли місце обряду. Збережіть життя ритуалістові та зупиніть нападників.</TM_Royalty_CovenCircleAssault>
+  <TM_Royalty_CovenCircleAssaultLabel>Гільдія атакує таємний обряд</TM_Royalty_CovenCircleAssaultLabel>
+  <TM_Royalty_CovenPerformRitual>Провести таємний обряд</TM_Royalty_CovenPerformRitual>
+  <TM_Royalty_CovenRitualCompleted>Таємний обряд завершено. Утримуйте коло, доки не відіб'єте напад Гільдії.</TM_Royalty_CovenRitualCompleted>
+  <TM_Royalty_CovenRitualNeedsGuard>потрібні {0}, доступне коло та боєздатний захисник</TM_Royalty_CovenRitualNeedsGuard>
+</LanguageData>

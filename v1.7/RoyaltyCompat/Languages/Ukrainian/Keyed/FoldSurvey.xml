@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_FoldSurveyNeedsEscort>потрібні доступний дороговказ і боєздатний супровідник на цій карті</TM_Royalty_FoldSurveyNeedsEscort>
+  <TM_Royalty_FoldSurveyRecorded>{0} записав(-ла) руни. Супроводьте дослідника назад до колонії, яка прийняла контракт.</TM_Royalty_FoldSurveyRecorded>
+  <TM_Royalty_FoldSurveyResearcherOnly>зняти показники може лише {0}</TM_Royalty_FoldSurveyResearcherOnly>
+  <TM_Royalty_FoldSurveyStudy>Записати руни</TM_Royalty_FoldSurveyStudy>
+</LanguageData>

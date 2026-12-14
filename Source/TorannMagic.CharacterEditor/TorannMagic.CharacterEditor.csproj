@@ -6,11 +6,13 @@
     <DefaultItemExcludes>$(DefaultItemExcludes);obj/**;bin/**</DefaultItemExcludes>
     <GameDir Condition="'$(GameDir)' == ''">C:/Program Files (x86)/Steam/steamapps/common/RimWorld</GameDir>
     <HarmonyDir Condition="'$(HarmonyDir)' == ''">C:/Program Files (x86)/Steam/steamapps/workshop/content/294100/2009463077/1.7/Assemblies</HarmonyDir>
+    <JecsDir Condition="'$(JecsDir)' == ''">C:/Program Files (x86)/Steam/steamapps/workshop/content/294100/3312959701/1.7/Assemblies</JecsDir>
     <!-- No compile-time Character Editor reference: the adapter talks to
-         CEditor.API through reflection only, so CE UI updates cannot break
-         the build. The assembly is required at runtime only. -->
+         TraitTool through guarded reflection. The runtime checks the exact
+         method signatures before installing the optional bridge. -->
   </PropertyGroup>
   <ItemGroup>
+    <Reference Include="AbilityUser"><HintPath>$(JecsDir)/AbilityUser.dll</HintPath><Private>false</Private></Reference>
     <Reference Include="0Harmony"><HintPath>$(HarmonyDir)/0Harmony.dll</HintPath><Private>false</Private></Reference>
     <Reference Include="TorannMagic"><HintPath>$(ModAssemblyPath)</HintPath><Private>false</Private></Reference>
     <Reference Include="Assembly-CSharp"><HintPath>$(GameDir)/Assembly-CSharp.dll</HintPath><Private>false</Private></Reference>

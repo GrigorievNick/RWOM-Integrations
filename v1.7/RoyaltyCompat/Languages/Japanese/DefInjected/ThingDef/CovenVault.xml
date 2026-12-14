@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_CovenVaultRelic.label>押収された魔女団のプリズム</TM_Royalty_CovenVaultRelic.label>
+  <TM_Royalty_CovenVaultRelic.description>戦士騎士団に押収された本物のプリズムです。闇の魔女団がその返還を待っています。</TM_Royalty_CovenVaultRelic.description>
+  <TM_Royalty_OrderSealedVault.label>二重封印された騎士団の保管庫</TM_Royalty_OrderSealedVault.label>
+  <TM_Royalty_OrderSealedVault.description>2つの封印で閉ざされた保管庫です。プリズムを取り出す前に保管庫本体や封印を破壊すると、内部のプリズムも砕け散ってしまいます。</TM_Royalty_OrderSealedVault.description>
+  <TM_Royalty_OrderVaultSeal.label>騎士団の保管庫封印</TM_Royalty_OrderVaultSeal.label>
+  <TM_Royalty_OrderVaultSeal.description>野戦保管庫に接続された2つの防護封印のうちの1つです。入植者に命じて安全に解除させてください。</TM_Royalty_OrderVaultSeal.description>
+</LanguageData>

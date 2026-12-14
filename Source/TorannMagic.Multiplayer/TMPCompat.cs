@@ -141,10 +141,20 @@ namespace TorannMagic
             }
             try
             {
-                mpSharedCrossRefsRegister.Invoke(null, new object[] { obj });
+                object target = null;
+                if (!mpSharedCrossRefsRegister.IsStatic)
+                {
+                    target = mpSharedCrossRefsGetter?.Invoke(null, null);
+                    if (target == null)
+                    {
+                        return;
+                    }
+                }
+                mpSharedCrossRefsRegister.Invoke(target, new object[] { obj });
             }
-            catch (Exception)
+            catch (Exception ex)
             {
+                Log.WarningOnce("[TMPCompat] SharedCrossRefs.RegisterLoaded failed: " + ex.Message, 84729104);
             }
         }
 
@@ -174,17 +184,24 @@ namespace TorannMagic
         private static void PatchJobVerbRegistration()
         {
             InitSharedCrossRefsHook();
-            if (mpSharedCrossRefsRegister == null)
+            if (mpSharedCrossRefsRegister == null || (!mpSharedCrossRefsRegister.IsStatic && mpSharedCrossRefsGetter == null))
             {
                 return;
             }
-            var harmony = new Harmony("rimworld.torann.tmagic");
+            var tryTakeOrderedJob = AccessTools.Method(typeof(Pawn_JobTracker), nameof(Pawn_JobTracker.TryTakeOrderedJob));
+            var initVerb = AccessTools.Method(AccessTools.TypeByName("AbilityUser.PawnAbility"), "InitVerb");
+            if (tryTakeOrderedJob == null || initVerb == null)
+            {
+                Log.Warning("[TMPCompat] Required job/verb methods not found; verb sync hook disabled.");
+                return;
+            }
+            var harmony = new Harmony("huginn.rwom.integrations.multiplayer");
             // MUST be a prefix: registration has to happen before MP's DoSync serializes
             // the job — as a postfix it ran after the sync and the verb reference went
             // out unresolved.
-            harmony.Patch(AccessTools.Method(typeof(Pawn_JobTracker), nameof(Pawn_JobTracker.TryTakeOrderedJob)),
+            harmony.Patch(tryTakeOrderedJob,
                 prefix: new HarmonyMethod(typeof(TMPCompatAdapter), nameof(TryTakeOrderedJob_VerbRegister_Prefix)));
-            harmony.Patch(AccessTools.Method(AccessTools.TypeByName("AbilityUser.PawnAbility"), "InitVerb"),
+            harmony.Patch(initVerb,
                 postfix: new HarmonyMethod(typeof(TMPCompatAdapter), nameof(InitVerb_Register_Postfix)));
         }
 
@@ -349,11 +366,15 @@ namespace TorannMagic
                 }
                 int powerIndex = sync.Read<int>();
                 Pawn pawn = sync.Read<Pawn>();
-                var comps = pawn.GetCompAbilityUsers().ToList();
-                if (compIndex < comps.Count)
+                if (pawn == null || powerIndex < 0)
                 {
-                    var powers = comps[compIndex].AbilityData.AllPowers;
-                    if (powerIndex < powers.Count)
+                    return;
+                }
+                var comps = pawn.GetCompAbilityUsers().ToList();
+                if (compIndex >= 0 && compIndex < comps.Count)
+                {
+                    var powers = comps[compIndex]?.AbilityData?.AllPowers;
+                    if (powers != null && powerIndex < powers.Count)
                     {
                         ability = powers[powerIndex];
                     }
@@ -394,6 +415,52 @@ namespace TorannMagic
 
             MP.RegisterSyncMethod(typeof(TM_Action), nameof(TM_Action.RemoveSymbiosisCommand));
             MP.RegisterSyncMethod(typeof(TM_Action), nameof(TM_Action.PromoteWanderer));
+            MP.RegisterSyncMethod(typeof(ClassProgression.PlayerClassConversion), nameof(ClassProgression.PlayerClassConversion.Confirm));
+            MP.RegisterSyncMethod(typeof(ClassProgression.ProgressionCommands), nameof(ClassProgression.ProgressionCommands.BuyAttribute));
+            MP.RegisterSyncMethod(typeof(ClassProgression.ProgressionCommands), nameof(ClassProgression.ProgressionCommands.BuySkill));
+            MP.RegisterSyncMethod(typeof(ClassProgression.ProgressionCommands), nameof(ClassProgression.ProgressionCommands.RequestRespec));
+            MP.RegisterSyncMethod(typeof(ClassProgression.ProgressionCommands), nameof(ClassProgression.ProgressionCommands.CancelRespec));
+            MP.RegisterSyncMethod(typeof(ClassProgression.SpiritPsyfocusRecovery), nameof(ClassProgression.SpiritPsyfocusRecovery.TryUse));
+
+            MP.RegisterSyncMethod(typeof(ColonyAtlas.GameComponent_ColonyAtlas), nameof(ColonyAtlas.GameComponent_ColonyAtlas.AdvanceNodeSynced));
+            MP.RegisterSyncMethod(typeof(ColonyAtlas.GameComponent_ColonyAtlas), nameof(ColonyAtlas.GameComponent_ColonyAtlas.UnlockPathSynced));
+
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.UpgradeMagicSkill));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.LearnMagicPower));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.LevelUpMagicPower));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.BuyMagicStat));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.UpgradeMightSkill));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.LearnMightPower));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.LevelUpMightPower));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.BuyMightStat));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.ChooseNoviceSpell));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.AdvanceCustomClassStage));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.RequestTomeEncounter));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.RespecSkillPoints));
+
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.SetBardCadence));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.BardConcert));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.BardFinale));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.SetPriestWardMode));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.PriestDismissWard));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.PriestDismissAllWards));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.PriestBestowWard));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.PriestPrayerOfRelief));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.EmpathSymbioticSurge));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.EmpathSeverSymbiosis));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.EmpathCalmBreak));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.EmpathShareBurden));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.EmpathKindlePassion));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.SetEnchanterRuneMode));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.EnchanterDispelStone));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.EnchanterDispelPawnRune));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.EnchanterUnbindBench));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.EnchanterBindArtifice));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.CommanderFocusFire));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.ApothecaryBrewInfusion));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.TuneWeatherFront));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.DismissWeatherFront));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.SetActiveVisualAspect));
         }
 
         #endregion
@@ -404,7 +471,35 @@ namespace TorannMagic
         {
             MP.RegisterSyncMethod(typeof(Golems.Building_TMGolemBase), nameof(Golems.Building_TMGolemBase.ToggleHoldFire));
             MP.RegisterSyncMethod(typeof(Golems.Building_TMGolemBase), nameof(Golems.Building_TMGolemBase.ToggleGlow));
+            MP.RegisterSyncMethod(typeof(Golems.Building_TMGolemBase), nameof(Golems.Building_TMGolemBase.ToggleActivation));
+            MP.RegisterSyncMethod(typeof(Golems.Building_TMGolemBase), nameof(Golems.Building_TMGolemBase.SetForceAttackTarget));
+            MP.RegisterSyncMethod(typeof(Golems.Building_TMGolemBase), nameof(Golems.Building_TMGolemBase.AdjustTargetTemperature));
+            MP.RegisterSyncMethod(typeof(Golems.Building_TMGolemBase), nameof(Golems.Building_TMGolemBase.ResetTargetTemperature));
             MP.RegisterSyncMethod(typeof(Golems.TMPawnGolem), nameof(Golems.TMPawnGolem.ToggleRangedAttacks));
+            MP.RegisterSyncMethod(typeof(Golems.TMPawnGolem), nameof(Golems.TMPawnGolem.RequestDeactivate));
+            MP.RegisterSyncMethod(typeof(Golems.TMPawnGolem), nameof(Golems.TMPawnGolem.SetRestPosition));
+            MP.RegisterSyncMethod(typeof(Golems.GolemUtility), nameof(Golems.GolemUtility.AssignMaster));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.GolemToggleActiveState));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.GolemSetUpgradeEnabled));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.GolemOrderComponentOnTable));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.GolemQueueUpgrade));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.GolemOrderAllAndQueueUpgrade));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.OrderArcaneImplanterJob));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.PortalDispatchJob));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.ToggleLichMortalGuise));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.BottleBloodReserve));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.FireSoldierPistolVolley));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.ActivateSoldierDoctrine));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.ActivateShadowUmbralEclipse));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.AwakenDualShadow));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.PerformMulticlassCircleRitual));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.InvokeSoloDemon));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.PhylacteryBind));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.PhylacteryRefuel));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.ExecuteCircleMegaproject));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.RechargeSpellStaff));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.BloodMageConvertHemogen));
+            MP.RegisterSyncMethod(typeof(TM_SyncedCommands), nameof(TM_SyncedCommands.HarmonizeManaPsyfocus));
         }
 
         #endregion

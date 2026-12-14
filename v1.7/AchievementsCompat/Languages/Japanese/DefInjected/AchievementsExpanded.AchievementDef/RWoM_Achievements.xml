@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Achievement_dedication.label>選びし道</TM_Achievement_dedication.label>
+  <TM_Achievement_dedication.description>新クラス進行システムにおいて、ゲームプレイを通じて初めてクラスの基礎段階へ入門する。</TM_Achievement_dedication.description>
+  <TM_Achievement_mastery.label>道の極致</TM_Achievement_mastery.label>
+  <TM_Achievement_mastery.description>クラスの修練を完遂し、熟達段階から達人段階へと到達する。</TM_Achievement_mastery.description>
+  <TM_Achievement_ascension.label>達人の境地を超えて</TM_Achievement_ascension.label>
+  <TM_Achievement_ascension.description>達人段階に到達した後、クラスの昇華を成し遂げる。</TM_Achievement_ascension.description>
+  <TM_Achievement_hybrid.label>二つの技、一つの道</TM_Achievement_hybrid.label>
+  <TM_Achievement_hybrid.description>ウォリアーメイジのワンダラーの道で達人段階に到達する。</TM_Achievement_hybrid.description>
+  <TM_Achievement_rebirth.label>定命の殻を超えて</TM_Achievement_rebirth.label>
+  <TM_Achievement_rebirth.description>自コロニーで代償を支払う霊への転生の儀式を完遂する。</TM_Achievement_rebirth.description>
+  <TM_Achievement_ship.label>魔導の地平線</TM_Achievement_ship.label>
+  <TM_Achievement_ship.description>魔導グラヴエンジンを動力とするプレイヤー所有のグラヴシップを発進させる。</TM_Achievement_ship.description>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_FoldRestoreSeal>Відновити охоронну печатку</TM_Royalty_FoldRestoreSeal>
+  <TM_Royalty_FoldSealDamaged>Охоронну печатку пошкоджено.</TM_Royalty_FoldSealDamaged>
+  <TM_Royalty_FoldSealNeedsOffering>потрібні доступна печатка та купка з {0} необробленого магіциту</TM_Royalty_FoldSealNeedsOffering>
+  <TM_Royalty_FoldSealRestored>Охоронну печатку відновлено.</TM_Royalty_FoldSealRestored>
+</LanguageData>

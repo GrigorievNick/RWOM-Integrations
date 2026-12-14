@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_RecordsCollapse>防护结界将在六小时后起火焚毁。请在此之前将所有档案原件带离当前地图。</TM_Royalty_RecordsCollapse>
+  <TM_Royalty_RecordsCollapseLabel>档案馆结界正在崩解</TM_Royalty_RecordsCollapseLabel>
+  <TM_Royalty_RecordsDelivered>已交付档案原件：{0}/{1}。</TM_Royalty_RecordsDelivered>
+</LanguageData>

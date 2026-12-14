@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_DarkCovenRitualSupplies.questNameRules.rulesStrings>
+    <li>questName->Реагенты для Круга</li>
+  </TM_Royalty_DarkCovenRitualSupplies.questNameRules.rulesStrings>
+  <TM_Royalty_DarkCovenRitualSupplies.questDescriptionRules.rulesStrings>
+    <li>questDescription->Злым волшебникам нужно 60 единиц необработанного магицита для ритуала. Если вы возьмёте заказ, у поселения сядет шаттл без опознавательных знаков. Загрузите магицит и отправьте шаттл в течение двух дней. Принять заказ от имени колонии может только тот, кто принёс присягу Кругу.</li>
+  </TM_Royalty_DarkCovenRitualSupplies.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderWoundedEvacuation.questNameRules.rulesStrings>
+    <li>questName->Эвакуация для Ордена</li>
+  </TM_Royalty_OrderWoundedEvacuation.questNameRules.rulesStrings>
+  <TM_Royalty_OrderWoundedEvacuation.questDescriptionRules.rulesStrings>
+    <li>questDescription->Орден воинов просит эвакуировать раненого новобранца, отставшего от патруля. Новобранец доберётся до вашего поселения пешком. Вы можете помочь бойцу с раной, прежде чем отправить его домой на шаттле Ордена в течение двух дней.</li>
+  </TM_Royalty_OrderWoundedEvacuation.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldStolenArtifact.questNameRules.rulesStrings>
+    <li>questName->Украденная сфера Сгиба</li>
+  </TM_Royalty_FoldStolenArtifact.questNameRules.rulesStrings>
+  <TM_Royalty_FoldStolenArtifact.questDescriptionRules.rulesStrings>
+    <li>questDescription->Злые волшебники украли Сферу вечности у Тайного Сгиба. Артефакт нашли в охраняемом лагере неподалёку. Заберите именно эту сферу и выгрузите её в колонии, принявшей заказ. Сгиб заберёт артефакт и выдаст выбранную награду. После принятия задания у вас будет двенадцать дней.</li>
+  </TM_Royalty_FoldStolenArtifact.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildCourier.questNameRules.rulesStrings>
+    <li>questName->Перехватить курьера Ковена</li>
+  </TM_Royalty_GuildCourier.questNameRules.rulesStrings>
+  <TM_Royalty_GuildCourier.questDescriptionRules.rulesStrings>
+    <li>questDescription->Гильдия убийц выследила курьера Злых волшебников. Его имя — [courierName]. Он везёт запечатанное донесение и остановился в охраняемом лагере. Заберите донесение и выгрузите его в своей колонии в течение восьми дней. Принять заказ может только тот, кто принёс присягу Гильдии.</li>
+  </TM_Royalty_GuildCourier.questDescriptionRules.rulesStrings>
+  <TM_Royalty_CovenClusterRelic.questNameRules.rulesStrings>
+    <li>questName->Сфера душ у кластера механоидов</li>
+  </TM_Royalty_CovenClusterRelic.questNameRules.rulesStrings>
+  <TM_Royalty_CovenClusterRelic.questDescriptionRules.rulesStrings>
+    <li>questDescription->Злые волшебники обнаружили Сферу душ рядом со спящим кластером механоидов. Заберите эту сферу и выгрузите её в колонии, принявшей контракт. На это даётся двенадцать дней. Принять заказ может только тот, кто принёс присягу Кругу.</li>
+  </TM_Royalty_CovenClusterRelic.questDescriptionRules.rulesStrings>
+  <TM_Royalty_ImperialStolenRelic.questNameRules.rulesStrings>
+    <li>questName->Украденная реликвия Империи</li>
+  </TM_Royalty_ImperialStolenRelic.questNameRules.rulesStrings>
+  <TM_Royalty_ImperialStolenRelic.questDescriptionRules.rulesStrings>
+    <li>questDescription->Имперский исследователь выяснил, что украденная Сфера убеждённости находится в лагере Злых волшебников. Заберите сферу и выгрузите её в колонии, принявшей заказ, в течение двенадцати дней.</li>
+  </TM_Royalty_ImperialStolenRelic.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldWitnessEvacuation.questNameRules.rulesStrings>
+    <li>questName->Свидетель Тайного Сгиба</li>
+  </TM_Royalty_FoldWitnessEvacuation.questNameRules.rulesStrings>
+  <TM_Royalty_FoldWitnessEvacuation.questDescriptionRules.rulesStrings>
+    <li>questDescription->[foldWitness] согласился дать показания Тайному Сгибу. Укройте свидетеля и отправьте его на шаттле Сгиба в течение двух дней. Если через восемь часов после принятия задания свидетель всё ещё ждёт эвакуации, Гильдия убийц нападёт на колонию. Принять заказ может Хранитель свитков или колонист с более высоким титулом.</li>
+  </TM_Royalty_FoldWitnessEvacuation.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderBanner.questNameRules.rulesStrings>
+    <li>questName->Потерянное знамя Ордена</li>
+  </TM_Royalty_OrderBanner.questNameRules.rulesStrings>
+  <TM_Royalty_OrderBanner.questDescriptionRules.rulesStrings>
+    <li>questDescription->Гильдия убийц захватила походное знамя Ордена воинов, разбив его патруль. Обезвредьте боеспособную охрану лагеря Гильдии и верните подлинное знамя в колонию, принявшую заказ. На это даётся двенадцать дней. Принять заказ может Щитоносец или колонист с более высоким титулом.</li>
+  </TM_Royalty_OrderBanner.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildRegistry.questNameRules.rulesStrings>
+    <li>questName->Похищенный реестр Гильдии</li>
+  </TM_Royalty_GuildRegistry.questNameRules.rulesStrings>
+  <TM_Royalty_GuildRegistry.questDescriptionRules.rulesStrings>
+    <li>questDescription->Ковен запер украденный реестр контрактов Гильдии в каменном сейфе. Вскройте сейф целым и выгрузите подлинник в колонии, принявшей заказ. При разрушении сейфа реестр пропадёт. Наблюдателю Гильдии или колонисту с более высоким титулом даётся двенадцать дней после принятия.</li>
+  </TM_Royalty_GuildRegistry.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildTarget.questNameRules.rulesStrings>
+    <li>questName->Цель под охраной Ковена</li>
+  </TM_Royalty_GuildTarget.questNameRules.rulesStrings>
+  <TM_Royalty_GuildTarget.questDescriptionRules.rulesStrings>
+    <li>questDescription->Гильдия назначила целью заклинателя Ковена по имени [guildTarget]. Устраните цель в указанном лагере. Стража может остаться в живых. Если цель скроется, заказ будет провален. Принять его может Ловчий Гильдии или колонист с более высоким титулом. Срок заказа восемь дней.</li>
+  </TM_Royalty_GuildTarget.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildDefector.questNameRules.rulesStrings><li>questName->Эвакуация перебежчика Ковена</li></TM_Royalty_GuildDefector.questNameRules.rulesStrings>
+  <TM_Royalty_GuildDefector.questDescriptionRules.rulesStrings><li>questDescription->[guildDefector] попытался покинуть Ковен и оказался в камере под охраной. Освободите перебежчика и доставьте живым в колонию, принявшую заказ. Там его заберёт Гильдия. Срок выполнения — десять дней. Принять заказ может Клинок Гильдии или обладатель более высокого титула.</li></TM_Royalty_GuildDefector.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildCargo.questNameRules.rulesStrings><li>questName->Подмена груза Ковена</li></TM_Royalty_GuildCargo.questNameRules.rulesStrings>
+  <TM_Royalty_GuildCargo.questDescriptionRules.rulesStrings><li>questDescription->Гильдия хочет подменить запечатанный груз Ковена. После принятия заберите муляж из капсулы и отвезите его на отмеченный склад. Нажмите правой кнопкой на целый ящик, чтобы оставить внутри муляж и забрать подлинный груз. Верните его в колонию, принявшую заказ. Требуется титул Тени Гильдии или выше. Срок выполнения — двенадцать дней.</li></TM_Royalty_GuildCargo.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildAgent.questNameRules.rulesStrings><li>questName->Спасение раскрытого агента</li></TM_Royalty_GuildAgent.questNameRules.rulesStrings>
+  <TM_Royalty_GuildAgent.questDescriptionRules.rulesStrings><li>questDescription->Охотники Ковена выследили раненого агента [guildAgent]. Отправьте экспедицию к убежищу в течение восьми дней. Через час после вашего прибытия появится отряд Ковена. Защитите агента, остановите преследователей и отправьте агента живым на шаттле Гильдии. Шаттл ждёт сутки и забирает только агента. Если увезти агента до посадки шаттла, заказ будет провален. Для принятия нужен титул Старшего Агента или выше.</li></TM_Royalty_GuildAgent.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldSeal.questNameRules.rulesStrings><li>questName->Повреждённая печать Сгиба</li></TM_Royalty_FoldSeal.questNameRules.rulesStrings>
+  <TM_Royalty_FoldSeal.questDescriptionRules.rulesStrings><li>questDescription->Тёмный Ковен повредил защитную печать Тайного Сгиба и всё ещё охраняет руины. Привезите стопку хотя бы из 15 ед. магицита и прикажите колонисту восстановить оригинальную печать на месте. Когда работа завершится, израсходуется 15 ед. магицита. Если печать разрушат, заказ будет провален. Для принятия нужен титул Стража Печатей или выше. Срок выполнения — десять дней.</li></TM_Royalty_FoldSeal.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldArchive.questNameRules.rulesStrings><li>questName->Защита архива Сгиба</li></TM_Royalty_FoldArchive.questNameRules.rulesStrings>
+  <TM_Royalty_FoldArchive.questDescriptionRules.rulesStrings><li>questDescription->Тайный Сгиб доставит опечатанный архивный шкаф на открытое место в колонии. Ковен пошлёт две волны, чтобы уничтожить архив. Первая прибудет примерно через четыре часа после принятия, вторая — ещё через четыре часа. Сохраните шкаф и отразите обе атаки. После этого Сгиб заберёт архив. Для принятия нужен титул Архивариуса Сгиба или выше. На защиту отведено двое суток.</li></TM_Royalty_FoldArchive.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldExpedition.questNameRules.rulesStrings><li>questName->Пропавшая экспедиция Сгиба</li></TM_Royalty_FoldExpedition.questNameRules.rulesStrings>
+  <TM_Royalty_FoldExpedition.questDescriptionRules.rulesStrings><li>questDescription->[foldExpeditionFirst] и [foldExpeditionSecond] не вернулись из экспедиции. Их лагерь захватили обезумевшие животные. Найдите обоих раненых и предложите им помощь, чтобы взять с собой. Доставьте обоих живыми в колонию, принявшую заказ. Для принятия нужен титул Магистра Сгиба или выше. Срок выполнения — восемь дней.</li></TM_Royalty_FoldExpedition.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldSurvey.questNameRules.rulesStrings><li>questName->Сопровождение исследователя Сгиба</li></TM_Royalty_FoldSurvey.questNameRules.rulesStrings>
+  <TM_Royalty_FoldSurvey.questDescriptionRules.rulesStrings><li>questDescription->[foldResearcher], исследователь Тайного Сгиба, временно присоединится к колонии. Возьмите исследователя и хотя бы одного способного идти колониста в отмеченные руины. Выберите исследователя, нажмите правой кнопкой на каменную метку и выберите «Записать руны». Пока идёт работа, сопровождающий должен оставаться на карте. Затем доставьте исследователя живым в колонию, принявшую заказ. Для принятия требуется титул Толкователя Рун или выше. У вас восемь дней.</li></TM_Royalty_FoldSurvey.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderWatchpost.questNameRules.rulesStrings><li>questName->Возвращение сторожевого поста Ордена</li></TM_Royalty_OrderWatchpost.questNameRules.rulesStrings>
+  <TM_Royalty_OrderWatchpost.questDescriptionRules.rulesStrings><li>questDescription->Гильдия убийц заняла сторожевой пост Ордена воинов. Остановите всю боеспособную охрану Гильдии и зажгите целую сигнальную жаровню. По сигналу на пост прибудет новый гарнизон. Разрушение жаровни провалит заказ. Для принятия нужен титул Клинка Ордена или выше. Срок выполнения — восемь дней.</li></TM_Royalty_OrderWatchpost.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderCrossing.questNameRules.rulesStrings><li>questName->Удержание переправы Ордена</li></TM_Royalty_OrderCrossing.questNameRules.rulesStrings>
+  <TM_Royalty_OrderCrossing.questDescriptionRules.rulesStrings><li>questDescription->Возьмите под охрану переправу Ордена воинов. Рядом со знаменем на западном берегу должен находиться хотя бы один боеспособный колонист в сумме четыре часа. Через час с восточного берега ударит Гильдия убийц. Сохраните знамя и мост, отразите штурм. Когда четыре часа пройдут и нападающие будут остановлены, Орден пришлёт подкрепление. Для принятия нужен титул Знаменосца или выше. Срок выполнения — восемь дней.</li></TM_Royalty_OrderCrossing.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderSmith.questNameRules.rulesStrings><li>questName->Сопровождение оружейника Ордена</li></TM_Royalty_OrderSmith.questNameRules.rulesStrings>
+  <TM_Royalty_OrderSmith.questDescriptionRules.rulesStrings><li>questDescription->Сопроводите оружейника [orderSmith] в отмеченную полевую кузницу Ордена. Выберите оружейника и нажмите правой кнопкой на кузницу, чтобы начать ковку. Пока идёт работа, на карте должен оставаться способный идти сопровождающий. В кузнице уже лежит заготовка из 25 ед. стали. Верните живого оружейника и выкованный им клинок в колонию, принявшую заказ. Для принятия нужен титул Ветерана Ордена или выше. У вас восемь дней.</li></TM_Royalty_OrderSmith.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderCaravanDefense.questNameRules.rulesStrings><li>questName->Защита каравана Ордена</li></TM_Royalty_OrderCaravanDefense.questNameRules.rulesStrings>
+  <TM_Royalty_OrderCaravanDefense.questDescriptionRules.rulesStrings><li>questDescription->Ордену воинов нужна охрана для интенданта [orderQuartermaster], вьючного животного [orderPackAnimal] и опечатанного груза. Возьмите обоих подопечных и груз в караван со способным идти колонистом и отправьтесь к отмеченному складу. По пути ждите засады Гильдии убийц. Отразите нападение, снова соберите караван и продолжайте путь. Доставьте обоих подопечных живыми вместе с оригинальным грузом. Для принятия нужен титул Капитана Ордена или выше. У вас восемь дней.</li></TM_Royalty_OrderCaravanDefense.questDescriptionRules.rulesStrings>
+  <TM_Royalty_CovenRitualDefense.questNameRules.rulesStrings><li>questName->Защита тайного обряда Ковена</li></TM_Royalty_CovenRitualDefense.questNameRules.rulesStrings>
+  <TM_Royalty_CovenRitualDefense.questDescriptionRules.rulesStrings><li>questDescription->Ковен тайно просит защитить ритуалиста [covenRitualist]. Отправьтесь к отмеченному кругу и прикажите ритуалисту провести тайный обряд. Когда обряд начнётся, нападёт Гильдия убийц. Сохраните ритуалиста и круг, завершите обряд и отразите нападение. Для принятия нужен титул Заклинателя Круга или выше. У вас восемь дней.</li></TM_Royalty_CovenRitualDefense.questDescriptionRules.rulesStrings>
+  <TM_Royalty_CovenVault.questNameRules.rulesStrings><li>questName->Двойная печать Ордена</li></TM_Royalty_CovenVault.questNameRules.rulesStrings>
+  <TM_Royalty_CovenVault.questDescriptionRules.rulesStrings><li>questDescription->Враждебный Орден воинов запер призму Ковена в полевом хранилище. Найдите две печати, прикажите колонистам снять обе, затем откройте хранилище и выгрузите подлинную призму в своей колонии. Разрушение хранилища или любой печати разобьёт призму, пока она внутри. Для принятия нужен титул Хранителя Запретной Печати или выше. У вас двенадцать дней.</li></TM_Royalty_CovenVault.questDescriptionRules.rulesStrings>
+  <TM_Royalty_CovenElementalReturn.questNameRules.rulesStrings><li>questName->Земляной элементаль в оковах</li></TM_Royalty_CovenElementalReturn.questNameRules.rulesStrings>
+  <TM_Royalty_CovenElementalReturn.questDescriptionRules.rulesStrings><li>questDescription->Гильдия убийц откачивает силу из земляного элементаля, похищенного у Ковена. Посетите охраняемый лагерь и прикажите колонисту снять оковы у поглотителя. При формировании обратного каравана возьмите освобождённого элементаля с собой. По прибытии в колонию его заберёт Ковен. Разрушение поглотителя до освобождения или гибель элементаля сорвёт заказ. Для принятия нужен титул Мастера Ритуалов или выше. У вас десять дней.</li></TM_Royalty_CovenElementalReturn.questDescriptionRules.rulesStrings>
+  <TM_Royalty_CovenRecords.questNameRules.rulesStrings><li>questName->Вывоз запрещённых записей</li></TM_Royalty_CovenRecords.questNameRules.rulesStrings>
+  <TM_Royalty_CovenRecords.questDescriptionRules.rulesStrings><li>questDescription->Защитные чары в архиве Ковена разрушаются. Заберите подлинные журнал ритуалов, схему врат и реестр имён. После прибытия у вас будет шесть часов, чтобы увезти их с карты архива. Выгрузите все три тома в своей колонии. Потеря любого подлинника сорвёт заказ. Для принятия нужен титул Верховного Магистра Круга. Договор действует двенадцать дней.</li></TM_Royalty_CovenRecords.questDescriptionRules.rulesStrings>
+</LanguageData>

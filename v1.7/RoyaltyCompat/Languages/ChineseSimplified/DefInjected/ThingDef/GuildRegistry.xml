@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_CovenRegistrySafe.description>存放失窃文书的秘社保险箱。请完好开启保险箱以取回内部文件；强行砸毁将毁掉箱内书页。</TM_Royalty_CovenRegistrySafe.description>
+  <TM_Royalty_CovenRegistrySafe.label>密封石质保险箱</TM_Royalty_CovenRegistrySafe.label>
+  <TM_Royalty_GuildRegistry.description>记载姓名、酬金与未结契约的账册。刺客公会正等待收回这份原件。</TM_Royalty_GuildRegistry.description>
+  <TM_Royalty_GuildRegistry.label>公会契约名册</TM_Royalty_GuildRegistry.label>
+</LanguageData>

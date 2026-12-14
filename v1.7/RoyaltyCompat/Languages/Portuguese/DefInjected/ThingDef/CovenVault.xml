@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_CovenVaultRelic.label>prisma confiscado do Coven</TM_Royalty_CovenVaultRelic.label>
+  <TM_Royalty_CovenVaultRelic.description>O prisma original confiscado pela Ordem de Guerreiros. O Coven Sombrio aguarda a sua devolução.</TM_Royalty_CovenVaultRelic.description>
+  <TM_Royalty_OrderSealedVault.label>cofre da Ordem com selo duplo</TM_Royalty_OrderSealedVault.label>
+  <TM_Royalty_OrderSealedVault.description>O cofre está fechado por dois selos. Danificar o cofre ou qualquer selo antes de retirar o prisma destruí-lo-á.</TM_Royalty_OrderSealedVault.description>
+  <TM_Royalty_OrderVaultSeal.label>selo do cofre da Ordem</TM_Royalty_OrderVaultSeal.label>
+  <TM_Royalty_OrderVaultSeal.description>Um dos dois selos protetores ligados ao cofre de campanha. Ordene a um colono que o desative em segurança.</TM_Royalty_OrderVaultSeal.description>
+</LanguageData>

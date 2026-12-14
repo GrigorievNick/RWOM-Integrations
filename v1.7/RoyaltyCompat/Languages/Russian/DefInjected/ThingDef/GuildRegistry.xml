@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_GuildRegistry.label>реестр контрактов Гильдии</TM_Royalty_GuildRegistry.label>
+  <TM_Royalty_GuildRegistry.description>Книга с именами, выплатами и незакрытыми контрактами. Гильдия убийц ждёт подлинник.</TM_Royalty_GuildRegistry.description>
+  <TM_Royalty_CovenRegistrySafe.label>запечатанный каменный сейф</TM_Royalty_CovenRegistrySafe.label>
+  <TM_Royalty_CovenRegistrySafe.description>В сейфе Ковена хранятся украденные бумаги. Вскройте сейф целым, чтобы достать бумаги. При разрушении сейфа бумаги пропадут.</TM_Royalty_CovenRegistrySafe.description>
+</LanguageData>

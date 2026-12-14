@@ -6,7 +6,7 @@
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
-  <modVersion>1.7.2.0</modVersion>
+  <modVersion>1.7.2.29</modVersion>
   <modDependencies>
     <li>
       <packageId>huginn.rwom.core</packageId>
@@ -20,6 +20,9 @@
     </li>
   </modDependencies>
   <loadAfter>
+    <li>CETeam.CombatExtended</li>
+    <li>equivalentexchange.rimisekai.creationssmithing</li>
+    <li>doug.nojobauthors</li>
     <li>b4ttl3m3ds.gizmofinder</li>
     <li>huginn.rwom.core</li>
     <li>Torann.ARimworldOfMagic</li>
@@ -39,10 +42,17 @@
          AbilityAI's types, so its assembly has to load first. -->
     <li>saintwacko.AbilityAI</li>
     <!-- Optional: only when present. The Character Editor compat assembly
-         patches the editor's StartEditor entry, so its assembly has to load
+         patches the editor's trait editing methods, so its assembly has to load
          first. -->
     <li>void.charactereditor</li>
+    <li>astryl.ModernCC</li>
+    <li>MRK.spellbook</li>
     <li>tanyavonhart.kindred</li>
+    <li>neko.discordpresence</li>
+    <li>Evyatar108.DistinctNeedBars</li>
+    <li>Evyatar108.DistinctNeedBarsAnimated</li>
+    <li>kikohi.jewelry</li>
+    <li>vanillaexpanded.achievements</li>
   </loadAfter>
   <loadBefore>
     <li>kazenokizu.rimthreaded</li>
@@ -51,7 +61,19 @@
   <description>Optional third-party compatibility for A RimWorld of Magic (Continued).
 
 INTEGRATIONS
-Each entry names the author or maintainer of the targeted version.
+Compatibility activates when the corresponding optional mod is installed.
+
+- Combat Extended: Engineer Weapon copies use CE ammunition and keep their own magazines across saves. Super Soldier firing skills, Sniper and Ranger techniques, projectile reflection, Odyssey shields, golem armor, and faction equipment use compatible CE mechanics. Tested on RimWorld 1.7 with Workshop item 3822862833. Requires the matching RWoM Content release.
+- Character Editor: class trait changes immediately update RWoM, including before landing. With beta progression enabled, selecting Mage, Warrior or Warrior-Mage creates that base progression branch. Classic class changes reset progression. Beta changes within the same magic/might branch retain XP and level while resetting upgrades; switching branches starts from zero. A compact RWoM panel below traits shows the selected pawn's class, progression stage, levels and learned-skill count. Open the detailed grimoire editor from this panel to edit classes, progression, spells, upgrades and resources with per-pawn drafts and tooltips.
+- Super Soldier weapon compatibility: search ranged weapons by name, internal ID or mod; assign Auto, Disabled, Pistol, Rifle or Shotgun without editing XML. Preview specialization Power using the same formulas as live enhancement, with before/after values and rounding explanations. Custom attack mechanics may be unknown; no abilities or ranks are granted. Overrides persist when a weapon mod is temporarily absent. Multiplayer category edits are locked during a session; peers must configure matching settings before starting.
+- Gizmo Finder: optional spell-name/internal-ID search aliases and configurable button captions. This does not restore missing abilities or fix the external mod's compact-grid clipping.
+- UI Rethemed - Inspector Tabs (Lazy Friday Studio): the Bio tab shows effective work skills and a separate hunting level for disembodied spirits.
+- UI Rethemed - Colonist Card (Lazy Friday Studio): the compact skill rows show effective work levels for disembodied spirits. Hover over a skill for the penalty or the separate hunting level.
+- Jewelry: diamonds, rubies and sapphires can replace jade in 44 RWoM recipes and provide the existing jade bonus for magic circles. Existing bills retain their material choices.
+- Vanilla Achievements Expanded: six RWoM milestones covering class dedication, mastery, ascension, Warrior-Mage mastery, Spirit rebirth and magical gravship departure. English and Russian text included.
+- Colony Manager Redux: correct magicyte mining estimates and mining-order ownership after loading. Supports ordinary magofuel production planning through refinery bills.
+- Smithing Framework: native refinement for craftable RWoM weapons and apparel, preserving spell components and enchantments. Charged-staff creation requires the source spell knowledge; refitting does not refill charges. Temporary technomancer copies are excluded. Tested with Smithing Framework 0.2.0 on RimWorld 1.7; its Workshop package is labelled 1.6.
+- No Job Authors: eligible mages can resume shared unfinished Arcane Forge work, respecting the provider's quality-item exclusions and normal work requirements.
 
 - Vanilla Gravship Expanded - Chapters 1 and 2 (Vanilla Expanded team): oxygen pipes, flight fuel, gravengine power and shield interception.
 - Vanilla Psycasts Expanded / Vanilla Expanded Framework (Vanilla Expanded team): prevents overlapping RWoM and external casts.
@@ -59,12 +81,14 @@ Each entry names the author or maintainer of the targeted version.
 - Humanoid Alien Races (erdelf): respects race and backstory trait restrictions.
 - Pawnmorpher (The Pawnmorpher Team): preserves RWoM progression components during race changes; this does not port Pawnmorpher itself to 1.7.
 - Giddy-Up 2 - Continued (Meme Goddess): mounting and dismounting hooks for RWoM abilities.
-- Simple Sidearms - Reworked (Dreadarm): preserves remembered weapons when RWoM abilities change equipment.
+- Simple Sidearms - Reworked (Dreadarm): preserves remembered weapons and preferences during RWoM equipment changes, temporary technomancer weapons and Faceless possession.
 - (1.7)Multiplayer-temp (RimWorld Multiplayer Team): ability and command synchronization, including owner-aware casts across maps.
-- ISEKAI DUNGEONS ADD-ON (Poupun): RWoM dungeon definitions; the external exact-name compatibility check still applies.
+- ISEKAI DUNGEONS ADD-ON (Poupun): RWoM dungeon definitions; legacy exact-name XML checks recognize the active A RimWorld of Magic (Continued) package without renaming it.
 - RimLogging / Logging Framework (RimWorks): optional structured diagnostics, with Verse.Log fallback.
 - RimThreaded - kazenokizu's 1.6/1.7 port: prepares Odyssey magic fields before worker dispatch to avoid overlapping tick-list preparation. This does not establish full multithreaded compatibility. Keep RimThreaded last.
 - Kindred (TanyaVonHart): allows mana and stamina on risen servants with the corresponding RWoM class; ordinary biological needs remain disabled.
+- Discord Presence (NekoNekoo): optional research-based status text for magic, arcane forging and portals; respects the host's private mode, mod-text settings and higher-priority alerts.
+- Distinct Need Bars / Animated (Evyatar108): styles for RWoM resources and potion dependencies, including custom mana/stamina/spirit drawing; optional smoothing and low-resource animation with native thresholds.
 - MedPod (sumghai): excludes Arcane Weakness from treatment.
 - Hellsing ARMS Ultimate (Baskerville): connects holy and decay damage effects.
 - Ability AI (SaintWacko): hands RWoM autocast ownership to Ability AI — colonist autocast, NPC casting, movement, summons and area spells are decided there, with rules for 250 spells; right-click a spell button for Ability AI's autocast menu. Without Ability AI the classic RWoM autocast is untouched.
@@ -73,13 +97,12 @@ RETAINED LEGACY HOOKS
 These preserve existing behavior; they are not a claim of full 1.7 support.
 
 - Prison Labor (Avius, Hazzer): retains prisoner-work checks for sentinels.
-- No Job Authors (Jellypowered): allows shared unfinished work at magic workstations.
 - Children, school and learning (Dylan): replaces inherited full classes with matching potential on birth.
 
 Targets are optional and are not bundled. Official RimWorld DLC support remains in RWoM Content.
 
-DEVELOPMENT PACKAGE
-Use matching RWoM Core, Content and Integrations builds. Do not combine with older RWoM releases that still contain these adapters. Final package and save-compatibility acceptance is in progress; this is not yet a public release.
+INSTALLATION
+Use the matching release set of RWoM Core, Content and Integrations. Do not combine with older RWoM releases that still contain these adapters. Optional compatibility is scoped to the behavior listed above, not every possible combination of mods. Discord Presence text is included; live Discord profile verification is deferred.
 
 Load after Core, Content and the installed optional targets. Read README.md for migration and rollback instructions.</description>
   <url>https://steamcommunity.com/sharedfiles/filedetails/?id=3833946677</url>

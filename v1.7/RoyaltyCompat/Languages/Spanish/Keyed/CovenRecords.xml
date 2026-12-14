@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_RecordsCollapse>Los sellos arderán en seis horas. Saca todos los registros originales de este mapa antes de ese plazo.</TM_Royalty_RecordsCollapse>
+  <TM_Royalty_RecordsCollapseLabel>Los sellos del archivo se están derrumbando</TM_Royalty_RecordsCollapseLabel>
+  <TM_Royalty_RecordsDelivered>Registros del archivo entregados: {0}/{1}.</TM_Royalty_RecordsDelivered>
+</LanguageData>

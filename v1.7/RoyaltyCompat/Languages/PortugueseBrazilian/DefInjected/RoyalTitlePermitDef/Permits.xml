@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Permit_ArcaneFold_MagicyteSupply.label>suprimento de magicita</TM_Permit_ArcaneFold_MagicyteSupply.label>
+  <TM_Permit_ArcaneFold_MagicyteSupply.description>Solicita uma remessa de 60 de magicita bruta.</TM_Permit_ArcaneFold_MagicyteSupply.description>
+  <TM_Permit_WarriorOrder_FieldSupplies.label>suprimentos de campanha</TM_Permit_WarriorOrder_FieldSupplies.label>
+  <TM_Permit_WarriorOrder_FieldSupplies.description>Solicita uma remessa de 12 refeições de sobrevivência e 6 doses de medicamentos.</TM_Permit_WarriorOrder_FieldSupplies.description>
+  <TM_Permit_DarkCoven_ReagentCache.label>suprimento de reagentes</TM_Permit_DarkCoven_ReagentCache.label>
+  <TM_Permit_DarkCoven_ReagentCache.description>Solicita uma cápsula com 40 de magicita bruta e 2 poções de mana.</TM_Permit_DarkCoven_ReagentCache.description>
+  <TM_Permit_AssassinGuild_EquipmentCache.label>suprimento de equipamento</TM_Permit_AssassinGuild_EquipmentCache.label>
+  <TM_Permit_AssassinGuild_EquipmentCache.description>Solicita uma cápsula com um lançador de fumaça, três doses de medicamentos e seis refeições de sobrevivência.</TM_Permit_AssassinGuild_EquipmentCache.description>
+  <TM_Permit_ArcaneFold_ScrollSelection.label>pergaminho do arquivo</TM_Permit_ArcaneFold_ScrollSelection.label>
+  <TM_Permit_ArcaneFold_ScrollSelection.description>Escolhe um pergaminho de conjuração dos arquivos: Curar, Lampejo ou Purificar.</TM_Permit_ArcaneFold_ScrollSelection.description>
+  <TM_Permit_WarriorOrder_Arsenal.label>arsenal da Ordem</TM_Permit_WarriorOrder_Arsenal.label>
+  <TM_Permit_WarriorOrder_Arsenal.description>Escolhe uma arma do arsenal da Ordem: uma lança de marfim, uma presa de elefante ou um arco de marfim.</TM_Permit_WarriorOrder_Arsenal.description>
+  <TM_Permit_DarkCoven_ForbiddenScroll.label>pergaminho proibido</TM_Permit_DarkCoven_ForbiddenScroll.label>
+  <TM_Permit_DarkCoven_ForbiddenScroll.description>Solicita a entrega discreta do pergaminho de necromante Consumir Cadáveres em Massa.</TM_Permit_DarkCoven_ForbiddenScroll.description>
+  <TM_Permit_AssassinGuild_Intelligence.label>inteligência do alvo</TM_Permit_AssassinGuild_Intelligence.label>
+  <TM_Permit_AssassinGuild_Intelligence.description>Pede à Guilda um relatório sobre os guardas em um local de contrato ativo.</TM_Permit_AssassinGuild_Intelligence.description>
+  <TM_Permit_ArcaneFold_FieldHealer.label>chamar curandeiro de campo</TM_Permit_ArcaneFold_FieldHealer.label>
+  <TM_Permit_ArcaneFold_FieldHealer.description>Solicita um curandeiro de campo por nave por três dias. Ele pode tratar colonos e realizar cirurgias médicas. Providencie para que embarque na nave de retorno.</TM_Permit_ArcaneFold_FieldHealer.description>
+  <TM_Permit_WarriorOrder_DefenseSquad.label>chamar defensores da Ordem</TM_Permit_WarriorOrder_DefenseSquad.label>
+  <TM_Permit_WarriorOrder_DefenseSquad.description>Chama três cavaleiros da Ordem de Guerreiros para defender a colônia.</TM_Permit_WarriorOrder_DefenseSquad.description>
+  <TM_Permit_DarkCoven_BoundElemental.label>vincular um elemental da terra</TM_Permit_DarkCoven_BoundElemental.label>
+  <TM_Permit_DarkCoven_BoundElemental.description>Invoca o selo do Círculo para chamar um elemental da terra menor. Ele protege a colônia de quem o invocou por doze horas.</TM_Permit_DarkCoven_BoundElemental.description>
+  <TM_Permit_AssassinGuild_FieldScout.label>chamar batedor da Guilda</TM_Permit_AssassinGuild_FieldScout.label>
+  <TM_Permit_AssassinGuild_FieldScout.description>Chama um batedor enquanto estiver em um local de contrato ativo da Guilda. Você pode orientá-lo para explorar ou lutar por até um dia, até ele deixar o local ou até o contrato terminar.</TM_Permit_AssassinGuild_FieldScout.description>
+  <TM_Permit_ArcaneFold_ArchiveMarket.label>abrir mercado do arquivo</TM_Permit_ArcaneFold_ArchiveMarket.label>
+  <TM_Permit_ArcaneFold_ArchiveMarket.description>Solicita acesso ao catálogo orbital restrito do Conclave. O comerciante oferece tomos raros, pergaminhos e magicita. Pague pelas mercadorias em prata usando o sistema normal de comércio orbital.</TM_Permit_ArcaneFold_ArchiveMarket.description>
+  <TM_Permit_WarriorOrder_CaravanEscort.label>solicitar escolta de caravana</TM_Permit_WarriorOrder_CaravanEscort.label>
+  <TM_Permit_WarriorOrder_CaravanEscort.description>Pede a dois cavaleiros que acompanhem sua caravana até o destino atual por até sete dias. Eles lutam ao seu lado se a caravana for atacada e partem ao chegar ao destino ou se você mudar a rota.</TM_Permit_WarriorOrder_CaravanEscort.description>
+  <TM_Permit_DarkCoven_Ritualist.label>chamar ritualista do Coven</TM_Permit_DarkCoven_Ritualist.label>
+  <TM_Permit_DarkCoven_Ritualist.description>Solicita um conjurador armado do Coven enquanto estiver no mapa de um contrato ativo do Coven. O ritualista junta-se à expedição por um dia ou até você deixar o local ou concluir o contrato.</TM_Permit_DarkCoven_Ritualist.description>
+  <TM_Permit_AssassinGuild_Extraction.label>chamar nave de extração</TM_Permit_AssassinGuild_Extraction.label>
+  <TM_Permit_AssassinGuild_Extraction.description>Chama uma nave sem identificação para o mapa de um contrato ativo da Guilda. Embarque sua expedição e escolha um destino usando os controles normais de lançamento.</TM_Permit_AssassinGuild_Extraction.description>
+  <TM_Permit_ArcaneFold_MasterTome.label>encomendar um tomo de mestre</TM_Permit_ArcaneFold_MasterTome.label>
+  <TM_Permit_ArcaneFold_MasterTome.description>Escolhe um tomo de mestre do arquivo restrito: Arcanista, Cronomante ou Encantador.</TM_Permit_ArcaneFold_MasterTome.description>
+  <TM_Permit_WarriorOrder_MarshalArmory.label>encomendar equipamento da Ordem</TM_Permit_WarriorOrder_MarshalArmory.label>
+  <TM_Permit_WarriorOrder_MarshalArmory.description>Escolhe uma peça do arsenal do grão-marechal: um sabre de trumbo, um arco de trumbo ou uma armadura real.</TM_Permit_WarriorOrder_MarshalArmory.description>
+  <TM_Permit_DarkCoven_RelicOfTheCircle.label>reivindicar uma relíquia do Círculo</TM_Permit_DarkCoven_RelicOfTheCircle.label>
+  <TM_Permit_DarkCoven_RelicOfTheCircle.description>Escolhe uma relíquia para entrega discreta: um Orbe das Almas, um Orbe Necrótico ou o Anel da Malícia.</TM_Permit_DarkCoven_RelicOfTheCircle.description>
+  <TM_Permit_AssassinGuild_OperationSquad.label>contratar um esquadrão da Guilda</TM_Permit_AssassinGuild_OperationSquad.label>
+  <TM_Permit_AssassinGuild_OperationSquad.description>Contrata um perseguidor, um arcanista e uma lâmina arcana da Guilda para a operação atual. Eles se retiram após um dia, quando o grupo deixa o local ou quando o contrato termina.</TM_Permit_AssassinGuild_OperationSquad.description>
+</LanguageData>

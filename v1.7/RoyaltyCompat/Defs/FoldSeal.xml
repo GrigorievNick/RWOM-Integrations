@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_Royalty_FoldSeal</defName>
+    <label>arcane ward seal</label>
+    <description>A sandstone circle etched with the wards of the Arcane Fold. Raw magicyte can reactivate the damaged wards.</description>
+    <thingClass>TorannMagic.Royalty.Building_FoldSeal</thingClass>
+    <graphicData>
+      <texPath>Items/small_circle</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3,3)</drawSize>
+      <color>(0.52, 0.48, 0.44)</color>
+    </graphicData>
+    <altitudeLayer>FloorEmplacement</altitudeLayer>
+    <drawerType>RealtimeOnly</drawerType>
+    <size>(1,1)</size>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>180</MaxHitPoints><Flammability>0</Flammability></statBases>
+    <building><deconstructible>false</deconstructible><ai_chillDestination>false</ai_chillDestination></building>
+  </ThingDef>
+  <JobDef>
+    <defName>TM_Royalty_FoldRestoreSeal</defName>
+    <driverClass>TorannMagic.Royalty.JobDriver_RestoreFoldSeal</driverClass>
+    <reportString>restoring the ward seal.</reportString>
+  </JobDef>
+  <SitePartDef>
+    <defName>TM_Royalty_FoldSealRuins</defName>
+    <label>ruins of the Fold seal</label>
+    <description>A damaged ward seal stands in ruins guarded by the Dark Coven.</description>
+    <siteTexture>World/WorldObjects/Sites/GenericSite</siteTexture>
+    <gravShipsCanLandOn>true</gravShipsCanLandOn>
+  </SitePartDef>
+  <GenStepDef>
+    <defName>TM_Royalty_FoldSealRuins</defName>
+    <linkWithSite>TM_Royalty_FoldSealRuins</linkWithSite>
+    <order>1600</order>
+    <genStep Class="TorannMagic.Royalty.GenStep_FoldSealRuins"><count>1</count><nearMapCenter>true</nearMapCenter></genStep>
+  </GenStepDef>
+</Defs>

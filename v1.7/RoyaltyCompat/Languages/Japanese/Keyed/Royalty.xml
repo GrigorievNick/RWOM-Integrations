@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_ArchiveMarketOpen>現在の書庫トレーダーと通信する</TM_Royalty_ArchiveMarketOpen>
+  <TM_Royalty_ArchiveMarketRestricted>この市場を利用できるのは、秘術結社の書庫特権を持つ入植者のみです。</TM_Royalty_ArchiveMarketRestricted>
+  <TM_Royalty_CacheNoLandingSpot>要請者の近くに補給物資を投下できる開けた屋外スペースがありません。</TM_Royalty_CacheNoLandingSpot>
+  <TM_Royalty_ElementalArrived>円環に束縛されたエレメンタルが12時間の間コロニーを防衛します。</TM_Royalty_ElementalArrived>
+  <TM_Royalty_ElementalNoRoom>要請者の近くにエレメンタルを召喚するスペースがありません。</TM_Royalty_ElementalNoRoom>
+  <TM_Royalty_EscortDeparted>騎士団によるキャラバン護衛が終了しました。</TM_Royalty_EscortDeparted>
+  <TM_Royalty_EscortJoined>騎士団の騎士2名がキャラバンに合流しました。</TM_Royalty_EscortJoined>
+  <TM_Royalty_EscortNeedsRoute>移動ルートが設定された護衛未同行のキャラバンであり、かつ騎士団と敵対していない必要があります。</TM_Royalty_EscortNeedsRoute>
+  <TM_Royalty_ExtractionDispatched>ギルドが標識のないシャトルを派遣しました。</TM_Royalty_ExtractionDispatched>
+  <TM_Royalty_ExtractionNoContract>ギルドによる回収は、惑星地表にある進行中のギルド契約地点でのみ要請できます。</TM_Royalty_ExtractionNoContract>
+  <TM_Royalty_ExtractionNoLanding>要請者の近くにシャトルが着陸できる適切な場所が見つかりません。</TM_Royalty_ExtractionNoLanding>
+  <TM_Royalty_FieldSpecialistNoContract>この派閥の進行中の契約地点におり、他の現地専門家が同行していない状態である必要があります。</TM_Royalty_FieldSpecialistNoContract>
+  <TM_Royalty_GuildSquadArrivedText>ギルドの戦闘員3名が作戦に合流しました。1日経過するか、現地を離れるか、契約が完了すると撤収します。</TM_Royalty_GuildSquadArrivedText>
+  <TM_Royalty_GuildSquadArrivedTitle>ギルド部隊が現場に到着</TM_Royalty_GuildSquadArrivedTitle>
+  <TM_Royalty_GuildSquadWithdrew>ギルド部隊が撤収しました。</TM_Royalty_GuildSquadWithdrew>
+  <TM_Royalty_IntelligenceCount>現地の戦闘可能な防衛戦力: {0}。確認された兵種: {1}。</TM_Royalty_IntelligenceCount>
+  <TM_Royalty_IntelligenceEstimate>推定防衛戦力: 脅威ポイント{0}。予想される防衛部隊: {1}。</TM_Royalty_IntelligenceEstimate>
+  <TM_Royalty_IntelligenceNoTarget>偵察可能な現場を持つ進行中のギルド契約がありません。</TM_Royalty_IntelligenceNoTarget>
+  <TM_Royalty_IntelligenceReport>目標: {0}\n防衛派閥: {1}\n\n{2}</TM_Royalty_IntelligenceReport>
+  <TM_Royalty_IntelligenceTitle>ギルド諜報報告書</TM_Royalty_IntelligenceTitle>
+  <TM_Royalty_OathAmbushDesc>{RIVAL_name}が密会を察知しました。使節を守り、襲撃者を撃退または無力化してください。使節の安全が確保されれば宣誓を続行できます。</TM_Royalty_OathAmbushDesc>
+  <TM_Royalty_OathAmbushTitle>密会地点での待ち伏せ</TM_Royalty_OathAmbushTitle>
+  <TM_Royalty_OathChoiceDesc>{FACTION_name}の使節が、入植者1名の宣誓を受け入れる準備を整えています。称号はその入植者個人に授与されます。その派閥とコロニー全体の関係は別途扱われます。</TM_Royalty_OathChoiceDesc>
+  <TM_Royalty_OathChoiceTitle>奉仕の宣誓</TM_Royalty_OathChoiceTitle>
+  <TM_Royalty_OathDecline>宣誓せずに立ち去る</TM_Royalty_OathDecline>
+  <TM_Royalty_OathFailed>秘密の会合は宣誓が行われないまま終了しました。</TM_Royalty_OathFailed>
+  <TM_Royalty_OathInvitationDesc>{FACTION_name}から非公開の会合に関する案内が残されました。入植者の誰かに宣誓させて最初の称号を得たい場合は、6日以内にキャラバンを派遣してください。密会場所は漏洩している可能性があります。</TM_Royalty_OathInvitationDesc>
+  <TM_Royalty_OathInvitationTitle>秘密の招待状</TM_Royalty_OathInvitationTitle>
+  <TM_Royalty_OathSwear>{PAWN_labelShort}に宣誓させる</TM_Royalty_OathSwear>
+  <TM_Royalty_OathVisit>秘密の密会に赴く</TM_Royalty_OathVisit>
+  <TM_Royalty_OrderBannerCampSecured>ギルドの野営地を制圧しました。これで軍旗を騎士団へ返還できます。</TM_Royalty_OrderBannerCampSecured>
+  <TM_Royalty_RitualistArrivedText>魔女団の儀式術師が遠征隊に合流しました。1日経過するか、現場を離れるか、契約が完了すると撤収します。</TM_Royalty_RitualistArrivedText>
+  <TM_Royalty_RitualistArrivedTitle>魔女団の儀式術師が現場に到着</TM_Royalty_RitualistArrivedTitle>
+  <TM_Royalty_RitualistWithdrew>魔女団の儀式術師が撤収しました。</TM_Royalty_RitualistWithdrew>
+  <TM_Royalty_ScoutArrivedText>ギルドの斥候が遠征隊に合流しました。1日経過するか、現場を離れるか、契約が完了すると撤収します。</TM_Royalty_ScoutArrivedText>
+  <TM_Royalty_ScoutArrivedTitle>ギルドの斥候が現場に到着</TM_Royalty_ScoutArrivedTitle>
+  <TM_Royalty_ScoutWithdrew>ギルドの斥候が撤収しました。</TM_Royalty_ScoutWithdrew>
+</LanguageData>

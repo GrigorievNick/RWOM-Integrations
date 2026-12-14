@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_DarkCovenRitualSupplies.questNameRules.rulesStrings>
+    <li>questName-&gt;Reactivos para el Círculo</li>
+  </TM_Royalty_DarkCovenRitualSupplies.questNameRules.rulesStrings>
+  <TM_Royalty_DarkCovenRitualSupplies.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;El Aquelarre Oscuro necesita 60 de magicita sin refinar para un ritual. Si aceptas el contrato, una lanzadera sin distintivos aterrizará en tu asentamiento. Carga la magicita y envíala en un plazo de dos días. Solo un miembro juramentado del Círculo puede firmar en nombre de la colonia.</li>
+  </TM_Royalty_DarkCovenRitualSupplies.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderWoundedEvacuation.questNameRules.rulesStrings>
+    <li>questName-&gt;Evacuación para la Orden</li>
+  </TM_Royalty_OrderWoundedEvacuation.questNameRules.rulesStrings>
+  <TM_Royalty_OrderWoundedEvacuation.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;La Orden de Guerreros te pide evacuar a un recluta herido que quedó separado de su patrulla. El recluta llegará a pie a tu colonia. Puedes tratar su herida antes de enviarlo a casa en la lanzadera de la Orden en un plazo de dos días.</li>
+  </TM_Royalty_OrderWoundedEvacuation.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldStolenArtifact.questNameRules.rulesStrings>
+    <li>questName-&gt;El orbe robado del Pliegue</li>
+  </TM_Royalty_FoldStolenArtifact.questNameRules.rulesStrings>
+  <TM_Royalty_FoldStolenArtifact.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;El Aquelarre Oscuro robó un Orbe del eterno al Pliegue Arcano. El Pliegue localizó el artefacto en un campamento vigilado cercano. Trae ese orbe de vuelta y descárgalo en la colonia que aceptó el contrato. El Pliegue lo recogerá y cumplirá con la recompensa elegida. Tienes doce días tras aceptar.</li>
+  </TM_Royalty_FoldStolenArtifact.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildCourier.questNameRules.rulesStrings>
+    <li>questName-&gt;Interceptar al mensajero del Aquelarre</li>
+  </TM_Royalty_GuildCourier.questNameRules.rulesStrings>
+  <TM_Royalty_GuildCourier.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;El Gremio de Asesinos ha localizado a [courierName], un mensajero del Aquelarre Oscuro que lleva un despacho sellado. El mensajero se ha detenido en un campamento vigilado. Trae el despacho a tu colonia y descárgalo en un plazo de ocho días. Un miembro juramentado del Gremio debe aceptar el contrato.</li>
+  </TM_Royalty_GuildCourier.questDescriptionRules.rulesStrings>
+  <TM_Royalty_CovenClusterRelic.questNameRules.rulesStrings>
+    <li>questName-&gt;El orbe de almas en el clúster mecanoide</li>
+  </TM_Royalty_CovenClusterRelic.questNameRules.rulesStrings>
+  <TM_Royalty_CovenClusterRelic.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;El Aquelarre Oscuro ha encontrado un Orbe de almas cerca de un clúster mecanoide latente. Recupera ese orbe, regresa a la colonia que aceptó el contrato y descárgalo allí en un plazo de doce días. Solo un miembro juramentado del Círculo puede aceptar.</li>
+  </TM_Royalty_CovenClusterRelic.questDescriptionRules.rulesStrings>
+  <TM_Royalty_ImperialStolenRelic.questNameRules.rulesStrings>
+    <li>questName-&gt;La reliquia robada del Imperio</li>
+  </TM_Royalty_ImperialStolenRelic.questNameRules.rulesStrings>
+  <TM_Royalty_ImperialStolenRelic.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Un investigador imperial ha rastreado un Orbe de convicción robado hasta un campamento del Aquelarre Oscuro. Recupera el orbe y descárgalo en la colonia que aceptó el encargo en un plazo de doce días.</li>
+  </TM_Royalty_ImperialStolenRelic.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldWitnessEvacuation.questNameRules.rulesStrings>
+    <li>questName-&gt;Un testigo para el Pliegue</li>
+  </TM_Royalty_FoldWitnessEvacuation.questNameRules.rulesStrings>
+  <TM_Royalty_FoldWitnessEvacuation.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[foldWitness] ha accedido a testificar para el Pliegue Arcano. Da refugio al testigo y evacúalo a bordo de la lanzadera del Pliegue en un plazo de dos días. El Gremio de Asesinos asaltará tu colonia ocho horas después de aceptar si el testigo aún espera. Debe aceptar un Custodio de Pergaminos o superior.</li>
+  </TM_Royalty_FoldWitnessEvacuation.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderBanner.questNameRules.rulesStrings>
+    <li>questName-&gt;El estandarte perdido de la Orden</li>
+  </TM_Royalty_OrderBanner.questNameRules.rulesStrings>
+  <TM_Royalty_OrderBanner.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;El Gremio de Asesinos tomó un estandarte de campaña de la Orden de Guerreros tras dispersar a su patrulla. Despeja el campamento del Gremio de guardias aptos para el combate y trae el estandarte original a la colonia que aceptó el contrato en un plazo de doce días. Debe aceptar un Portaescudos o superior.</li>
+  </TM_Royalty_OrderBanner.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildRegistry.questNameRules.rulesStrings>
+    <li>questName-&gt;El registro robado del Gremio</li>
+  </TM_Royalty_GuildRegistry.questNameRules.rulesStrings>
+  <TM_Royalty_GuildRegistry.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;El Aquelarre Oscuro ha encerrado en una caja fuerte de piedra un registro de contratos robado al Gremio. Abre la caja fuerte intacta y lleva el registro original a la colonia que acepte el contrato. Romper la caja fuerte destruirá el registro. Tienes doce días una vez que un Vigía del Gremio o superior acepte el contrato.</li>
+  </TM_Royalty_GuildRegistry.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildTarget.questNameRules.rulesStrings>
+    <li>questName-&gt;Un objetivo bajo protección del Aquelarre</li>
+  </TM_Royalty_GuildTarget.questNameRules.rulesStrings>
+  <TM_Royalty_GuildTarget.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;El Gremio ha señalado a [guildTarget], un invocador del Aquelarre Oscuro. Elimina al objetivo indicado en el campamento marcado. Sus guardias pueden sobrevivir, pero el contrato fracasará si el objetivo escapa. Puede aceptarlo un Cazador del Gremio o superior. El contrato dura ocho días.</li>
+  </TM_Royalty_GuildTarget.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildDefector.questNameRules.rulesStrings>
+    <li>questName-&gt;Extraer al desertor del Aquelarre</li>
+  </TM_Royalty_GuildDefector.questNameRules.rulesStrings>
+  <TM_Royalty_GuildDefector.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[guildDefector] intentó abandonar el Aquelarre Oscuro y permanece retenido en una celda vigilada. Libera al desertor y escóltalo con vida hasta la colonia que acepte este contrato. El Gremio lo pondrá bajo custodia allí. Una Hoja del Gremio o superior dispone de diez días para completar la extracción.</li>
+  </TM_Royalty_GuildDefector.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildCargo.questNameRules.rulesStrings>
+    <li>questName-&gt;Un cargamento encubierto</li>
+  </TM_Royalty_GuildCargo.questNameRules.rulesStrings>
+  <TM_Royalty_GuildCargo.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;El Gremio quiere sustituir un cargamento sellado del Aquelarre por una réplica. Tras aceptar, recoge la réplica de una cápsula de carga y llévala al depósito marcado. Haz clic derecho en la caja intacta para cambiar el cargamento, dejar la réplica dentro y traer el original a la colonia que acepte el contrato. Debe aceptar una Sombra del Gremio o superior. Tienes doce días.</li>
+  </TM_Royalty_GuildCargo.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildAgent.questNameRules.rulesStrings>
+    <li>questName-&gt;Un agente del Gremio descubierto</li>
+  </TM_Royalty_GuildAgent.questNameRules.rulesStrings>
+  <TM_Royalty_GuildAgent.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Los cazadores del Aquelarre rastrearon al agente herido [guildAgent] hasta un refugio. Lleva una expedición en un plazo de ocho días. Los cazadores llegarán una hora después de que alcances el refugio. Protege al agente hasta detener a los cazadores y luego envíalo con vida en la lanzadera del Gremio. La lanzadera espera un día y solo transporta al agente. Sacar al agente antes de que llegue la lanzadera hace fracasar el contrato. Debe aceptar un Agente Veterano o superior.</li>
+  </TM_Royalty_GuildAgent.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldSeal.questNameRules.rulesStrings>
+    <li>questName-&gt;El sello roto del Pliegue</li>
+  </TM_Royalty_FoldSeal.questNameRules.rulesStrings>
+  <TM_Royalty_FoldSeal.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;El Aquelarre Oscuro ha dañado un sello protector del Pliegue Arcano y aún vigila las ruinas. Lleva una pila de al menos 15 de magicita sin refinar y ordena a un colono restaurar el sello original en el lugar. Completar la restauración consume 15 de magicita. Si el sello es destruido, el contrato fracasa. Debe aceptar un Celador de Sellos o superior, y la restauración debe completarse en diez días.</li>
+  </TM_Royalty_FoldSeal.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldArchive.questNameRules.rulesStrings>
+    <li>questName-&gt;Defender el archivo del Pliegue</li>
+  </TM_Royalty_FoldArchive.questNameRules.rulesStrings>
+  <TM_Royalty_FoldArchive.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;El Pliegue Arcano entregará un armario de archivo sellado en un lugar despejado de la colonia. El Aquelarre Oscuro enviará dos oleadas para destruirlo: la primera unas cuatro horas después de aceptar y la segunda unas cuatro horas más tarde. Mantén el armario intacto hasta repeler ambas oleadas. El Pliegue recogerá el archivo entonces. Debe aceptar un Archivero del Pliegue o superior, y la defensa debe completarse en dos días.</li>
+  </TM_Royalty_FoldArchive.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldExpedition.questNameRules.rulesStrings>
+    <li>questName-&gt;La expedición desaparecida del Pliegue</li>
+  </TM_Royalty_FoldExpedition.questNameRules.rulesStrings>
+  <TM_Royalty_FoldExpedition.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[foldExpeditionFirst] y [foldExpeditionSecond] nunca regresaron de su expedición. Una manada de animales cazahombres ha invadido el campamento. Encuentra a ambos investigadores heridos y ofréceles ayuda para sumarlos a tu expedición. Lleva a ambos con vida a la colonia que acepte este contrato. Debe aceptar un Magíster del Pliegue o superior. Tienes ocho días.</li>
+  </TM_Royalty_FoldExpedition.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldSurvey.questNameRules.rulesStrings>
+    <li>questName-&gt;Escoltar al investigador del Pliegue</li>
+  </TM_Royalty_FoldSurvey.questNameRules.rulesStrings>
+  <TM_Royalty_FoldSurvey.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[foldResearcher], investigador del Pliegue Arcano, se unirá temporalmente a tu colonia para esta misión. Lleva al investigador y al menos a un colono apto a las ruinas marcadas. Con el investigador seleccionado, haz clic derecho en el marcador de piedra y elige «Registrar las runas». Mantén un escolta en el mapa durante el estudio y luego devuelve al investigador con vida a la colonia que aceptó el contrato. Debe aceptar un Lector de Runas o superior. Tienes ocho días.</li>
+  </TM_Royalty_FoldSurvey.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderWatchpost.questNameRules.rulesStrings>
+    <li>questName-&gt;Recuperar el puesto de vigilancia de la Orden</li>
+  </TM_Royalty_OrderWatchpost.questNameRules.rulesStrings>
+  <TM_Royalty_OrderWatchpost.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;El Gremio de Asesinos ha tomado un puesto de vigilancia de la Orden de Guerreros. Detén allí a todos los guardias del Gremio aptos para el combate y luego enciende el brasero de señales intacto para que la guarnición de relevo tome el mando. Destruir el brasero hace fracasar el contrato. Debe aceptar una Espada de la Orden o superior. Tienes ocho días.</li>
+  </TM_Royalty_OrderWatchpost.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderCrossing.questNameRules.rulesStrings>
+    <li>questName-&gt;Mantener el paso de la Orden</li>
+  </TM_Royalty_OrderCrossing.questNameRules.rulesStrings>
+  <TM_Royalty_OrderCrossing.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Releva la guardia en un paso de la Orden de Guerreros. Mantén al menos a un colono apto cerca del estandarte occidental durante cuatro horas en total. Tras la primera hora, espera un asalto del Gremio desde la orilla oriental. Mantén intactos el estandarte y el puente y repele el asalto. La Orden enviará refuerzos una vez cumplidas las cuatro horas y detenidos los atacantes. Debe aceptar un Abanderado o superior. Tienes ocho días.</li>
+  </TM_Royalty_OrderCrossing.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderSmith.questNameRules.rulesStrings>
+    <li>questName-&gt;Escoltar al armero de la Orden</li>
+  </TM_Royalty_OrderSmith.questNameRules.rulesStrings>
+  <TM_Royalty_OrderSmith.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Escolta a [orderSmith] hasta la herrería de campaña marcada de la Orden. Selecciona al armero y haz clic derecho en la fragua para forjar la hoja encargada. Un colono apto debe permanecer con el armero mientras la fragua esté en uso. La fragua ya contiene las 25 unidades de acero reservadas. Devuelve tanto al armero con vida como la hoja original a la colonia que aceptó el encargo. Debe aceptar un Veterano de la Orden o superior. Tienes ocho días.</li>
+  </TM_Royalty_OrderSmith.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderCaravanDefense.questNameRules.rulesStrings>
+    <li>questName-&gt;Defender la caravana de suministros de la Orden</li>
+  </TM_Royalty_OrderCaravanDefense.questNameRules.rulesStrings>
+  <TM_Royalty_OrderCaravanDefense.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;La Orden de Guerreros necesita escolta armada para el intendente [orderQuartermaster], el animal de carga [orderPackAnimal] y una caja sellada. Reúne a los tres en una caravana con un colono apto y viaja al depósito marcado de la Orden. Espera una emboscada del Gremio de Asesinos en el camino. Repélela y vuelve a formar la caravana antes de reanudar el viaje. Entrega a ambos protegidos con vida junto con la caja original. Debe aceptar un Capitán de la Orden o superior. Tienes ocho días.</li>
+  </TM_Royalty_OrderCaravanDefense.questDescriptionRules.rulesStrings>
+  <TM_Royalty_CovenRitualDefense.questNameRules.rulesStrings>
+    <li>questName-&gt;Un rito oculto amenazado</li>
+  </TM_Royalty_CovenRitualDefense.questNameRules.rulesStrings>
+  <TM_Royalty_CovenRitualDefense.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;El Aquelarre solicita en secreto protección para [covenRitualist]. Visita el círculo marcado y ordena al ritualista realizar el rito oculto. El Gremio de Asesinos atacará en cuanto comience el rito. Mantén a salvo al ritualista y el círculo intacto, y repele a los atacantes. Debe aceptar un Conjurador del Círculo o superior. Tienes ocho días.</li>
+  </TM_Royalty_CovenRitualDefense.questDescriptionRules.rulesStrings>
+  <TM_Royalty_CovenVault.questNameRules.rulesStrings>
+    <li>questName-&gt;El doble sello de la Orden</li>
+  </TM_Royalty_CovenVault.questNameRules.rulesStrings>
+  <TM_Royalty_CovenVault.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;La hostil Orden de Guerreros encerró un prisma del Aquelarre en su cámara de campaña. Encuentra los dos sellos y ordena a tus colonos liberar ambos; después abre la cámara y descarga el prisma original en el mapa de tu colonia. Destruir la cámara o cualquiera de los sellos mientras el prisma esté dentro lo hará añicos. Debe aceptar un Custodio del Sello Prohibido o superior. Tienes doce días.</li>
+  </TM_Royalty_CovenVault.questDescriptionRules.rulesStrings>
+  <TM_Royalty_CovenElementalReturn.questNameRules.rulesStrings>
+    <li>questName-&gt;El elemental de tierra encadenado</li>
+  </TM_Royalty_CovenElementalReturn.questNameRules.rulesStrings>
+  <TM_Royalty_CovenElementalReturn.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;El Gremio de Asesinos está drenando poder de un elemental de tierra arrebatado al Aquelarre Oscuro. Visita el campamento vigilado y ordena a un colono liberar al elemental en el sifón. Lleva contigo al elemental liberado al volver a formar tu caravana y regresa a tu asentamiento. El Aquelarre lo reclamará al llegar. Romper el sifón antes de liberarlo o perder al elemental hará fracasar el contrato. Debe aceptar un Maestro de Rituales o superior. Tienes diez días.</li>
+  </TM_Royalty_CovenElementalReturn.questDescriptionRules.rulesStrings>
+  <TM_Royalty_CovenRecords.questNameRules.rulesStrings>
+    <li>questName-&gt;Evacuar el archivo prohibido</li>
+  </TM_Royalty_CovenRecords.questNameRules.rulesStrings>
+  <TM_Royalty_CovenRecords.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;El Aquelarre Oscuro está abandonando un archivo después de que sus sellos protectores comenzaran a derrumbarse. Recupera los originales del libro de rituales, el diagrama del portal y el registro de nombres. Tienes seis horas para sacarlos del mapa del archivo una vez que llegues. Descarga los tres volúmenes en tu asentamiento para completar el contrato. Perder cualquier original anula el acuerdo. Debe aceptar un Alto Magíster del Círculo. El contrato dura doce días.</li>
+  </TM_Royalty_CovenRecords.questDescriptionRules.rulesStrings>
+</LanguageData>

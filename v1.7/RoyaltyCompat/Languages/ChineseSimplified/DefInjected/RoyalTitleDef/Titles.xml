@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Title_ArcaneFold_1.label>初修者</TM_Title_ArcaneFold_1.label>
+  <TM_Title_ArcaneFold_10.label>秘盟执政官</TM_Title_ArcaneFold_10.label>
+  <TM_Title_ArcaneFold_2.label>秘盟门徒</TM_Title_ArcaneFold_2.label>
+  <TM_Title_ArcaneFold_3.label>守卷人</TM_Title_ArcaneFold_3.label>
+  <TM_Title_ArcaneFold_4.label>秘盟典籍官</TM_Title_ArcaneFold_4.label>
+  <TM_Title_ArcaneFold_5.label>识符者</TM_Title_ArcaneFold_5.label>
+  <TM_Title_ArcaneFold_6.label>护印守卫</TM_Title_ArcaneFold_6.label>
+  <TM_Title_ArcaneFold_7.label>秘盟导师</TM_Title_ArcaneFold_7.label>
+  <TM_Title_ArcaneFold_8.label>秘盟守护者</TM_Title_ArcaneFold_8.label>
+  <TM_Title_ArcaneFold_9.label>高阶导师</TM_Title_ArcaneFold_9.label>
+  <TM_Title_AssassinGuild_1.label>线人</TM_Title_AssassinGuild_1.label>
+  <TM_Title_AssassinGuild_10.label>首席之刃</TM_Title_AssassinGuild_10.label>
+  <TM_Title_AssassinGuild_2.label>联络人</TM_Title_AssassinGuild_2.label>
+  <TM_Title_AssassinGuild_3.label>守望者</TM_Title_AssassinGuild_3.label>
+  <TM_Title_AssassinGuild_4.label>猎手</TM_Title_AssassinGuild_4.label>
+  <TM_Title_AssassinGuild_5.label>公会利刃</TM_Title_AssassinGuild_5.label>
+  <TM_Title_AssassinGuild_6.label>公会暗影</TM_Title_AssassinGuild_6.label>
+  <TM_Title_AssassinGuild_7.label>资深密探</TM_Title_AssassinGuild_7.label>
+  <TM_Title_AssassinGuild_8.label>契约大师</TM_Title_AssassinGuild_8.label>
+  <TM_Title_AssassinGuild_9.label>名录执掌者</TM_Title_AssassinGuild_9.label>
+  <TM_Title_DarkCoven_1.label>秘环求道者</TM_Title_DarkCoven_1.label>
+  <TM_Title_DarkCoven_10.label>秘环至高导师</TM_Title_DarkCoven_10.label>
+  <TM_Title_DarkCoven_2.label>秘环侍僧</TM_Title_DarkCoven_2.label>
+  <TM_Title_DarkCoven_3.label>解印师</TM_Title_DarkCoven_3.label>
+  <TM_Title_DarkCoven_4.label>秘环施法者</TM_Title_DarkCoven_4.label>
+  <TM_Title_DarkCoven_5.label>秘环召唤师</TM_Title_DarkCoven_5.label>
+  <TM_Title_DarkCoven_6.label>禁印守护者</TM_Title_DarkCoven_6.label>
+  <TM_Title_DarkCoven_7.label>秘环魔导师</TM_Title_DarkCoven_7.label>
+  <TM_Title_DarkCoven_8.label>仪式宗师</TM_Title_DarkCoven_8.label>
+  <TM_Title_DarkCoven_9.label>秘环大法师</TM_Title_DarkCoven_9.label>
+  <TM_Title_WarriorOrder_1.label>新兵</TM_Title_WarriorOrder_1.label>
+  <TM_Title_WarriorOrder_10.label>大元帅</TM_Title_WarriorOrder_10.label>
+  <TM_Title_WarriorOrder_2.label>侍从</TM_Title_WarriorOrder_2.label>
+  <TM_Title_WarriorOrder_3.label>持盾卫士</TM_Title_WarriorOrder_3.label>
+  <TM_Title_WarriorOrder_4.label>教团之刃</TM_Title_WarriorOrder_4.label>
+  <TM_Title_WarriorOrder_5.label>教团老兵</TM_Title_WarriorOrder_5.label>
+  <TM_Title_WarriorOrder_6.label>旗手</TM_Title_WarriorOrder_6.label>
+  <TM_Title_WarriorOrder_7.label>教团队长</TM_Title_WarriorOrder_7.label>
+  <TM_Title_WarriorOrder_8.label>教团统领</TM_Title_WarriorOrder_8.label>
+  <TM_Title_WarriorOrder_9.label>教团元帅</TM_Title_WarriorOrder_9.label>
+</LanguageData>

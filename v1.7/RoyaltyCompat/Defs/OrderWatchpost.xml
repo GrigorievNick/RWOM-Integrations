@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_Royalty_OrderWatchpostBeacon</defName>
+    <label>Order signal brazier</label>
+    <description>The Order uses this brazier to signal that the watchpost is secure. Light it to call the replacement garrison once the Guild guards have been stopped.</description>
+    <thingClass>TorannMagic.Royalty.Building_OrderWatchpostBeacon</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Misc/Brazier</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(1.4,1.4)</drawSize>
+    </graphicData>
+    <drawerType>RealtimeOnly</drawerType>
+    <size>(1,1)</size>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.4</fillPercent>
+    <rotatable>false</rotatable>
+    <statBases><MaxHitPoints>190</MaxHitPoints><Flammability>0</Flammability></statBases>
+    <building><deconstructible>false</deconstructible><ai_chillDestination>false</ai_chillDestination></building>
+    <comps>
+      <li Class="CompProperties_Glower"><glowRadius>12</glowRadius><glowColor>(255,179,105,0)</glowColor></li>
+    </comps>
+  </ThingDef>
+  <JobDef>
+    <defName>TM_Royalty_LightWatchpost</defName>
+    <driverClass>TorannMagic.Royalty.JobDriver_LightOrderWatchpost</driverClass>
+    <reportString>lighting the Order signal brazier.</reportString>
+  </JobDef>
+  <SitePartDef>
+    <defName>TM_Royalty_OrderWatchpostSite</defName>
+    <label>occupied Order watchpost</label>
+    <description>The Assassin Guild is occupying a Warrior Order watchpost.</description>
+    <siteTexture>World/WorldObjects/Sites/GenericSite</siteTexture>
+    <gravShipsCanLandOn>true</gravShipsCanLandOn>
+  </SitePartDef>
+  <GenStepDef>
+    <defName>TM_Royalty_OrderWatchpostSite</defName>
+    <linkWithSite>TM_Royalty_OrderWatchpostSite</linkWithSite>
+    <order>1600</order>
+    <genStep Class="TorannMagic.Royalty.GenStep_OrderWatchpost"><count>1</count><nearMapCenter>true</nearMapCenter></genStep>
+  </GenStepDef>
+</Defs>

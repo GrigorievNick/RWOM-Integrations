@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+<TM_Royalty_CovenRitualLedger.label>журнал ритуалов</TM_Royalty_CovenRitualLedger.label>
+  <TM_Royalty_CovenRitualLedger.description>Подлинный журнал архива с датами и затратами запретных обрядов.</TM_Royalty_CovenRitualLedger.description>
+  <TM_Royalty_CovenGateDiagram.label>схема врат</TM_Royalty_CovenGateDiagram.label>
+  <TM_Royalty_CovenGateDiagram.description>Подлинные чертежи печати на вратах между мирами.</TM_Royalty_CovenGateDiagram.description>
+  <TM_Royalty_CovenNames.label>реестр имён</TM_Royalty_CovenNames.label>
+  <TM_Royalty_CovenNames.description>Подлинный рукописный реестр людей, связанных запретными обрядами архива.</TM_Royalty_CovenNames.description>
+</LanguageData>

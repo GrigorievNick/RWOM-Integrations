@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_MCE_Blocked>Bloqueado</TM_MCE_Blocked>
+  <TM_MCE_ClearClass>Limpar Classe</TM_MCE_ClearClass>
+  <TM_MCE_FilterAll>Todas</TM_MCE_FilterAll>
+  <TM_MCE_FilterMagic>Magia</TM_MCE_FilterMagic>
+  <TM_MCE_FilterMight>Vigor</TM_MCE_FilterMight>
+  <TM_MCE_ManaAllergyWarn>Alergia a Mana ativa: as classes mágicas estão bloqueadas</TM_MCE_ManaAllergyWarn>
+  <TM_MCE_ModeBeta>Progressão beta</TM_MCE_ModeBeta>
+  <TM_MCE_ModeClassic>Modo clássico</TM_MCE_ModeClassic>
+  <TM_MCE_OpenWiki>Enciclopédia do Grimório</TM_MCE_OpenWiki>
+  <TM_MCE_QuickClassHeader>Atribuição Rápida de Classe (suporta Anular/Refazer)</TM_MCE_QuickClassHeader>
+  <TM_MCE_SummaryHeader>A RimWorld of Magic</TM_MCE_SummaryHeader>
+  <TM_MCE_TagHybrid>Híbrida</TM_MCE_TagHybrid>
+  <TM_MCE_TagVocation>Vocação</TM_MCE_TagVocation>
+</LanguageData>

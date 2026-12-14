@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RWOMI_WeaponTitle>Super Soldier: weapon specializations</RWOMI_WeaponTitle>
+  <RWOMI_WeaponSettingsDescription>Choose specialization compatibility for individual ranged weapons and compare definition-based enhancements. No weapon mod or Gizmo Finder is required.</RWOMI_WeaponSettingsDescription>
+  <RWOMI_WeaponOpen>Weapon compatibility and enhancement simulator</RWOMI_WeaponOpen>
+  <RWOMI_WeaponOpenTip>Open the searchable weapon catalog, category overrides and read-only enhancement simulator. Category edits save immediately to mod settings; they do not edit XML or grant skills.</RWOMI_WeaponOpenTip>
+  <RWOMI_WeaponWindowDescription>Choose a weapon on the left. Category overrides save immediately; school, Power and attack selection are simulation only.</RWOMI_WeaponWindowDescription>
+  <RWOMI_WeaponCloseTip>Close this window. Actual category changes have already been saved; simulation choices do not change pawns or items.</RWOMI_WeaponCloseTip>
+  <RWOMI_WeaponSearch>Search weapons</RWOMI_WeaponSearch>
+  <RWOMI_WeaponSearchTip>Search by translated weapon name, internal defName, mod name or package ID. Combine with the mod filter below.</RWOMI_WeaponSearchTip>
+  <RWOMI_WeaponAllMods>All mods</RWOMI_WeaponAllMods>
+  <RWOMI_WeaponMod>Mod</RWOMI_WeaponMod>
+  <RWOMI_WeaponModTip>Limit the catalog to one originating mod. All mods removes this filter without clearing your search.</RWOMI_WeaponModTip>
+  <RWOMI_WeaponCount>Weapons found: {0}</RWOMI_WeaponCount>
+  <RWOMI_WeaponListTip>Scroll through the matching ranged weapons. Select one to view its category and forecast.</RWOMI_WeaponListTip>
+  <RWOMI_WeaponNoResults>No matching weapons. Clear the search or choose All mods.</RWOMI_WeaponNoResults>
+  <RWOMI_WeaponSelectTip>Select this definition. No item is created or equipped.</RWOMI_WeaponSelectTip>
+  <RWOMI_WeaponNoSelection>Select a ranged weapon from the list. If the list is empty, clear the search or mod filter.</RWOMI_WeaponNoSelection>
+  <RWOMI_WeaponDetailsTip>Scroll to see category settings, simulation controls, all comparison rows and forecast limitations.</RWOMI_WeaponDetailsTip>
+  <RWOMI_WeaponMultiplayerLocked>Multiplayer session: category and reset edits are locked; browsing and simulation remain available. All peers must use the same overrides before starting. These settings are not automatically synchronized.</RWOMI_WeaponMultiplayerLocked>
+  <RWOMI_WeaponMultiplayerNote>Multiplayer: set identical overrides on all peers before starting a session. These settings are not automatically synchronized; category edits are locked during a session.</RWOMI_WeaponMultiplayerNote>
+  <RWOMI_WeaponCategory>Specialization category</RWOMI_WeaponCategory>
+  <RWOMI_WeaponRecognized>Currently compatible schools: {0}</RWOMI_WeaponRecognized>
+  <RWOMI_WeaponUnrecognized>none</RWOMI_WeaponUnrecognized>
+  <RWOMI_WeaponCategoryTip>Changes only this weapon's specialization compatibility and saves immediately. Auto uses the existing name/XML/wildcard rules; an explicit category is exclusive. Disabled leaves the weapon available but excludes these specialization bonuses. No school or Power rank is granted.</RWOMI_WeaponCategoryTip>
+  <RWOMI_WeaponCategory_Auto>Auto (existing rules)</RWOMI_WeaponCategory_Auto>
+  <RWOMI_WeaponCategory_Disabled>Disabled</RWOMI_WeaponCategory_Disabled>
+  <RWOMI_WeaponCategory_Pistol>Pistol</RWOMI_WeaponCategory_Pistol>
+  <RWOMI_WeaponCategory_Rifle>Rifle</RWOMI_WeaponCategory_Rifle>
+  <RWOMI_WeaponCategory_Shotgun>Shotgun</RWOMI_WeaponCategory_Shotgun>
+  <RWOMI_WeaponCategoryTip_Auto>Remove this override and use the existing weapon-name, XML category and wildcard rules. This does not grant a specialization.</RWOMI_WeaponCategoryTip_Auto>
+  <RWOMI_WeaponCategoryTip_Disabled>Exclude this weapon from pistol, rifle and shotgun specialization compatibility. The item itself is not disabled or removed.</RWOMI_WeaponCategoryTip_Disabled>
+  <RWOMI_WeaponCategoryTip_Pistol>Treat this weapon exclusively as a pistol for specialization compatibility, ahead of existing name/XML rules.</RWOMI_WeaponCategoryTip_Pistol>
+  <RWOMI_WeaponCategoryTip_Rifle>Treat this weapon exclusively as a rifle for specialization compatibility, ahead of existing name/XML rules.</RWOMI_WeaponCategoryTip_Rifle>
+  <RWOMI_WeaponCategoryTip_Shotgun>Treat this weapon exclusively as a shotgun for specialization compatibility, ahead of existing name/XML rules.</RWOMI_WeaponCategoryTip_Shotgun>
+  <RWOMI_WeaponResetSelected>Reset selected weapon to Auto</RWOMI_WeaponResetSelected>
+  <RWOMI_WeaponResetSelectedTip>Remove only the selected weapon's override and save immediately. Existing default matching is restored.</RWOMI_WeaponResetSelectedTip>
+  <RWOMI_WeaponResetAll>Reset all weapon overrides…</RWOMI_WeaponResetAll>
+  <RWOMI_WeaponResetAllTip>Ask for confirmation, then remove every saved weapon override, including entries from currently absent mods. Search and simulation choices are not settings.</RWOMI_WeaponResetAllTip>
+  <RWOMI_WeaponResetAllConfirm>Reset ALL weapon specialization overrides to Auto? This includes weapons hidden by the filters and entries from currently absent mods. Existing default matching will be restored. No skills or ranks will be changed.</RWOMI_WeaponResetAllConfirm>
+  <RWOMI_WeaponSimulator>Enhancement simulator</RWOMI_WeaponSimulator>
+  <RWOMI_WeaponSchool>Simulated school</RWOMI_WeaponSchool>
+  <RWOMI_WeaponSchoolTip>Choose the school for this forecast only. A real wielder still needs the matching learned specialization and its Power rank. This does not teach or switch a pawn's school.</RWOMI_WeaponSchoolTip>
+  <RWOMI_WeaponSchool_TM_PistolSpec>Pistol specialization</RWOMI_WeaponSchool_TM_PistolSpec>
+  <RWOMI_WeaponSchool_TM_RifleSpec>Rifle specialization</RWOMI_WeaponSchool_TM_RifleSpec>
+  <RWOMI_WeaponSchool_TM_ShotgunSpec>Shotgun specialization</RWOMI_WeaponSchool_TM_ShotgunSpec>
+  <RWOMI_WeaponPower>Simulated Power: {0} / {1}</RWOMI_WeaponPower>
+  <RWOMI_WeaponPowerTip>Slide from zero to the selected school's actual maximum Power rank. Zero has no enhancement. This is a forecast, not a change to a pawn or learned rank.</RWOMI_WeaponPowerTip>
+  <RWOMI_WeaponNoVerb>No ranged attack definition</RWOMI_WeaponNoVerb>
+  <RWOMI_WeaponVerbName>Attack {0}: {1}</RWOMI_WeaponVerbName>
+  <RWOMI_WeaponVerbTip>Select which ranged attack definition supplies the forecast. Attack numbers retain their original definition indices. Only one attack is compared at a time; no firing is simulated.</RWOMI_WeaponVerbTip>
+  <RWOMI_WeaponReason_None>No supported enhancement forecast is available for this selection.</RWOMI_WeaponReason_None>
+  <RWOMI_WeaponReason_Disabled>This weapon's specialization compatibility is Disabled. These specialization bonuses do not apply; values stay unchanged.</RWOMI_WeaponReason_Disabled>
+  <RWOMI_WeaponReason_Mismatch>This weapon does not match the simulated school under the current category rules. Values stay unchanged.</RWOMI_WeaponReason_Mismatch>
+  <RWOMI_WeaponReason_RankZero>Power is zero. There is no enhancement; values stay unchanged.</RWOMI_WeaponReason_RankZero>
+  <RWOMI_WeaponReason_Unsupported>Forecast unavailable for custom or unsupported attack mechanics. A dash means unknown, not zero bonus: actual live stat bonuses may still apply. Check the weapon mod's behavior in play.</RWOMI_WeaponReason_Unsupported>
+  <RWOMI_WeaponReason_Eligible>Compatible with the simulated school. Enhanced values assume a real wielder has this matching specialization learned at the selected Power rank; settings do not grant it.</RWOMI_WeaponReason_Eligible>
+  <RWOMI_WeaponParameter>Parameter</RWOMI_WeaponParameter>
+  <RWOMI_WeaponBaseline>Baseline</RWOMI_WeaponBaseline>
+  <RWOMI_WeaponEnhanced>Enhanced</RWOMI_WeaponEnhanced>
+  <RWOMI_WeaponDelta>Change</RWOMI_WeaponDelta>
+  <RWOMI_WeaponStat_Damage>Damage multiplier (×)</RWOMI_WeaponStat_Damage>
+  <RWOMI_WeaponStat_Cooldown>Cooldown (s; lower is better)</RWOMI_WeaponStat_Cooldown>
+  <RWOMI_WeaponStat_Touch>Touch accuracy (%)</RWOMI_WeaponStat_Touch>
+  <RWOMI_WeaponStat_Short>Short accuracy (%)</RWOMI_WeaponStat_Short>
+  <RWOMI_WeaponStat_Medium>Medium accuracy (%)</RWOMI_WeaponStat_Medium>
+  <RWOMI_WeaponStat_Long>Long accuracy (%)</RWOMI_WeaponStat_Long>
+  <RWOMI_WeaponStat_Range>Range (cells)</RWOMI_WeaponStat_Range>
+  <RWOMI_WeaponStat_Warmup>Warmup (s; lower is better)</RWOMI_WeaponStat_Warmup>
+  <RWOMI_WeaponStat_Burst>Shots per burst</RWOMI_WeaponStat_Burst>
+  <RWOMI_WeaponStat_Interval>Burst interval (ticks; lower is better)</RWOMI_WeaponStat_Interval>
+  <RWOMI_WeaponLowerBetter>Lower is better. A negative change is a shorter delay.</RWOMI_WeaponLowerBetter>
+  <RWOMI_WeaponHigherBetter>Higher values mean more of this parameter. Actual combat results depend on the weapon and situation.</RWOMI_WeaponHigherBetter>
+  <RWOMI_WeaponComparisonTip>Definition baseline / shared-formula enhancement / enhanced minus baseline. Display values are rounded; the calculation uses the underlying values. Unknown custom forecasts show dashes, not proof that a bonus is absent.</RWOMI_WeaponComparisonTip>
+  <RWOMI_WeaponUnitsNote>Time: seconds for warmup/cooldown, ticks for burst interval (60 ticks = 1 s). Range: cells. Accuracy changes: percentage points (pp). Damage is a multiplier, not projectile damage.</RWOMI_WeaponUnitsNote>
+  <RWOMI_WeaponUnit_PercentagePoints> pp</RWOMI_WeaponUnit_PercentagePoints>
+  <RWOMI_WeaponUnit_Percent>%</RWOMI_WeaponUnit_Percent>
+  <RWOMI_WeaponUnit_Multiplier>×</RWOMI_WeaponUnit_Multiplier>
+  <RWOMI_WeaponRoundedBurst>The calculated burst change rounds to the same whole number of shots at this rank.</RWOMI_WeaponRoundedBurst>
+  <RWOMI_WeaponRoundedInterval>The calculated burst-interval change rounds to the same whole number of ticks at this rank.</RWOMI_WeaponRoundedInterval>
+  <RWOMI_WeaponForecast>Definition-only forecast, not a particular pawn's combat damage. It uses the same enhancement formula as live specialization, without creating or firing a weapon. Quality, material, pawn/target effects, other modifiers and third-party custom mechanics are not guaranteed by this comparison. No pawn, item, resource, random state or save data is changed by simulation.</RWOMI_WeaponForecast>
+  <RWOMI_FinderLabelTip>Choose how existing RWoM spell buttons are displayed. Their original names remain searchable; no ability is granted.</RWOMI_FinderLabelTip>
+  <RWOMI_FinderSpellNamesTip>Allow Gizmo Finder to match the spell's translated name in addition to the original/displayed button name.</RWOMI_FinderSpellNamesTip>
+  <RWOMI_FinderDefNamesTip>Allow Gizmo Finder to match the spell's internal defName, useful for identifying definitions and mods.</RWOMI_FinderDefNamesTip>
+</LanguageData>

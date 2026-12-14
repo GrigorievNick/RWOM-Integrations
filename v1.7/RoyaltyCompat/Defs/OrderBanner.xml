@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_Royalty_OrderFieldBanner</defName>
+    <label>Order field banner</label>
+    <description>The field banner of a Warrior Order patrol. The Order wants the original returned.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <graphicData>
+      <texPath>UI/Designators/Claim</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <color>(0.85, 0.67, 0.28)</color>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <statBases>
+      <MarketValue>0</MarketValue>
+      <Mass>1.2</Mass>
+      <Flammability>1</Flammability>
+    </statBases>
+  </ThingDef>
+</Defs>

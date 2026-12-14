@@ -22,19 +22,21 @@ namespace TorannMagic.Integrations
 
         private sealed class PreparationReceipt
         {
-            internal readonly Game Game;
-            internal readonly TickManager Manager;
+            internal readonly System.WeakReference<Game> Game;
+            internal readonly System.WeakReference<TickManager> Manager;
             internal readonly int Tick;
 
             internal PreparationReceipt(Game game, TickManager manager, int tick)
             {
-                Game = game;
-                Manager = manager;
+                Game = new System.WeakReference<Game>(game);
+                Manager = new System.WeakReference<TickManager>(manager);
                 Tick = tick;
             }
 
             internal bool Matches(Game game, TickManager manager, int tick) =>
-                ReferenceEquals(Game, game) && ReferenceEquals(Manager, manager) && Tick == tick;
+                Tick == tick
+                && Game.TryGetTarget(out var cachedGame) && ReferenceEquals(cachedGame, game)
+                && Manager.TryGetTarget(out var cachedManager) && ReferenceEquals(cachedManager, manager);
         }
 
         private static MethodBase TargetMethod()

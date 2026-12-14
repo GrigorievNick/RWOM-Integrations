@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_OrderFieldForge.description>配有预留钢坯的专用定制锻炉。带教团指定的铸剑师来此即可锻造。</TM_Royalty_OrderFieldForge.description>
+  <TM_Royalty_OrderFieldForge.label>教团野战锻炉</TM_Royalty_OrderFieldForge.label>
+  <TM_Royalty_OrderForgedBlade.description>由战士教团委托新铸的刀刃。须与铸剑师本人一同送交查验。</TM_Royalty_OrderForgedBlade.description>
+  <TM_Royalty_OrderForgedBlade.label>教团定制刀刃</TM_Royalty_OrderForgedBlade.label>
+</LanguageData>

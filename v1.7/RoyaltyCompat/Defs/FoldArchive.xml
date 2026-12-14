@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_Royalty_FoldArchiveCache</defName>
+    <label>Fold archive cabinet</label>
+    <description>A sealed cabinet containing the Arcane Fold's records. Guard it until the Fold can collect it after the Coven attacks.</description>
+    <thingClass>Building</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Furniture/Bookcase/BookcaseSmall</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(2,2)</drawSize>
+      <color>(0.60,0.76,0.84)</color>
+    </graphicData>
+    <size>(1,1)</size>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.4</fillPercent>
+    <statBases><MaxHitPoints>280</MaxHitPoints><Flammability>0.25</Flammability></statBases>
+    <building>
+      <deconstructible>false</deconstructible>
+      <ai_chillDestination>false</ai_chillDestination>
+    </building>
+  </ThingDef>
+  <DutyDef>
+    <defName>TM_Royalty_AssaultArchive</defName>
+    <alwaysShowWeapon>true</alwaysShowWeapon>
+    <thinkNode Class="ThinkNode_Priority">
+      <subNodes>
+        <li Class="TorannMagic.Royalty.JobGiver_AssaultEnvoy" />
+        <li Class="JobGiver_AIFightEnemies">
+          <targetAcquireRadius>20</targetAcquireRadius>
+          <targetKeepRadius>23</targetKeepRadius>
+        </li>
+      </subNodes>
+    </thinkNode>
+  </DutyDef>
+</Defs>

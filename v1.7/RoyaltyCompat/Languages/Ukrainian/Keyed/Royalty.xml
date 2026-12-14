@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_ArchiveMarketOpen>Зв'язатися з поточним торговцем архіву</TM_Royalty_ArchiveMarketOpen>
+  <TM_Royalty_ArchiveMarketRestricted>Користуватися цим ринком може лише колоніст із привілеєм архіву Згину.</TM_Royalty_ArchiveMarketRestricted>
+  <TM_Royalty_CacheNoLandingSpot>Поблизу персонажа, який викликає доставку, немає відкритого місця просто неба для схованки.</TM_Royalty_CacheNoLandingSpot>
+  <TM_Royalty_ElementalArrived>Зв'язаний елементаль Кола захищатиме колонію протягом дванадцяти годин.</TM_Royalty_ElementalArrived>
+  <TM_Royalty_ElementalNoRoom>Поблизу заклинача немає вільного місця для призову елементаля.</TM_Royalty_ElementalNoRoom>
+  <TM_Royalty_EscortDeparted>Супровід каравану лицарями Ордену завершено.</TM_Royalty_EscortDeparted>
+  <TM_Royalty_EscortJoined>До каравану приєдналися двоє лицарів Ордену.</TM_Royalty_EscortJoined>
+  <TM_Royalty_EscortNeedsRoute>Ордену потрібен караван з активним маршрутом, неворожа колонія та відсутність іншого супроводу.</TM_Royalty_EscortNeedsRoute>
+  <TM_Royalty_ExtractionDispatched>Гільдія вислала шатл без розпізнавальних знаків.</TM_Royalty_ExtractionDispatched>
+  <TM_Royalty_ExtractionNoContract>Гільдія може евакуювати вас із місця чинного контракту Гільдії на поверхні планети.</TM_Royalty_ExtractionNoContract>
+  <TM_Royalty_ExtractionNoLanding>Поблизу персонажа, який викликає транспорт, не знайдено придатного майданчика для посадки шатла.</TM_Royalty_ExtractionNoLanding>
+  <TM_Royalty_FieldSpecialistNoContract>Ви маєте перебувати на місці чинного контракту цієї фракції без іншого фахівця на завданні.</TM_Royalty_FieldSpecialistNoContract>
+  <TM_Royalty_GuildSquadArrivedText>Троє бійців Гільдії приєдналися до операції. Вони відійдуть за добу, після виходу з локації або коли контракт завершиться.</TM_Royalty_GuildSquadArrivedText>
+  <TM_Royalty_GuildSquadArrivedTitle>Загін Гільдії на місці</TM_Royalty_GuildSquadArrivedTitle>
+  <TM_Royalty_GuildSquadWithdrew>Загін Гільдії завершив участь в операції.</TM_Royalty_GuildSquadWithdrew>
+  <TM_Royalty_IntelligenceCount>Боєздатних оборонців на місці: {0}. Помічені ролі: {1}.</TM_Royalty_IntelligenceCount>
+  <TM_Royalty_IntelligenceEstimate>Орієнтовна сила оборони: {0} очок загрози. Імовірні оборонці: {1}.</TM_Royalty_IntelligenceEstimate>
+  <TM_Royalty_IntelligenceNoTarget>Жоден чинний контракт Гільдії не має локації для розвідки.</TM_Royalty_IntelligenceNoTarget>
+  <TM_Royalty_IntelligenceReport>Ціль: {0}\nФракція оборонців: {1}\n\n{2}</TM_Royalty_IntelligenceReport>
+  <TM_Royalty_IntelligenceTitle>Розвідувальне донесення Гільдії</TM_Royalty_IntelligenceTitle>
+  <TM_Royalty_OathAmbushDesc>Фракція «{RIVAL_name}» викрила зустріч. Захистіть посланця та відженіть або знешкодьте нападників. Коли посланець буде в безпеці, можна буде скласти присягу.</TM_Royalty_OathAmbushDesc>
+  <TM_Royalty_OathAmbushTitle>Засідка на місці зустрічі</TM_Royalty_OathAmbushTitle>
+  <TM_Royalty_OathChoiceDesc>Посланець фракції «{FACTION_name}» готовий прийняти присягу одного колоніста. Титул належатиме особисто цьому колоністові. Відносини колонії з фракцією враховуються окремо.</TM_Royalty_OathChoiceDesc>
+  <TM_Royalty_OathChoiceTitle>Присяга на службу</TM_Royalty_OathChoiceTitle>
+  <TM_Royalty_OathDecline>Піти без присяги</TM_Royalty_OathDecline>
+  <TM_Royalty_OathFailed>Таємна зустріч завершилася без присяги.</TM_Royalty_OathFailed>
+  <TM_Royalty_OathInvitationDesc>Фракція «{FACTION_name}» залишила вказівки щодо приватної зустрічі. Відправте караван протягом шести днів, якщо хтось із ваших колоністів бажає скласти присягу та здобути перший титул. Місце зустрічі могло бути викрите.</TM_Royalty_OathInvitationDesc>
+  <TM_Royalty_OathInvitationTitle>Таємне запрошення</TM_Royalty_OathInvitationTitle>
+  <TM_Royalty_OathSwear>Нехай {PAWN_labelShort} складе присягу</TM_Royalty_OathSwear>
+  <TM_Royalty_OathVisit>Прибути на таємну зустріч</TM_Royalty_OathVisit>
+  <TM_Royalty_OrderBannerCampSecured>Табір Гільдії зачищено. Тепер стяг можна повернути Ордену.</TM_Royalty_OrderBannerCampSecured>
+  <TM_Royalty_RitualistArrivedText>Ритуаліст Ковену приєднався до вашої вилазки. Він відійде за добу, після виходу з локації або коли контракт завершиться.</TM_Royalty_RitualistArrivedText>
+  <TM_Royalty_RitualistArrivedTitle>Ритуаліст Ковену на місці</TM_Royalty_RitualistArrivedTitle>
+  <TM_Royalty_RitualistWithdrew>Ритуаліст Ковену покинув вилазку.</TM_Royalty_RitualistWithdrew>
+  <TM_Royalty_ScoutArrivedText>Розвідник Гільдії приєднався до вилазки. Він відійде за добу, після виходу з локації або коли контракт завершиться.</TM_Royalty_ScoutArrivedText>
+  <TM_Royalty_ScoutArrivedTitle>Розвідник Гільдії на місці</TM_Royalty_ScoutArrivedTitle>
+  <TM_Royalty_ScoutWithdrew>Розвідник Гільдії покинув вилазку.</TM_Royalty_ScoutWithdrew>
+</LanguageData>

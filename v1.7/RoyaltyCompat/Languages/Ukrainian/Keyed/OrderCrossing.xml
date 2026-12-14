@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_CrossingAssault>Гільдія вбивць дісталася східного берега. Її налітники спробують перейти міст і знищити стяг.</TM_Royalty_CrossingAssault>
+  <TM_Royalty_CrossingAssaultLabel>Гільдія атакує переправу</TM_Royalty_CrossingAssaultLabel>
+  <TM_Royalty_CrossingProgress>Час утримання: {0} із 4 год.</TM_Royalty_CrossingProgress>
+  <TM_Royalty_CrossingReached>Утримуйте західний берег біля стяга. До чотирьох годин зараховується лише час, коли поруч зі стягом стоїть боєздатний колоніст.</TM_Royalty_CrossingReached>
+  <TM_Royalty_CrossingReachedLabel>Переправа Ордену</TM_Royalty_CrossingReachedLabel>
+  <TM_Royalty_CrossingRelief>Переправу втримано. Тепер міст охороняє загін підкріплення Ордену воїнів.</TM_Royalty_CrossingRelief>
+  <TM_Royalty_CrossingReliefLabel>Підкріплення Ордену на переправі</TM_Royalty_CrossingReliefLabel>
+  <TM_Royalty_CrossingSecured>переправу взято під охорону Ордену</TM_Royalty_CrossingSecured>
+</LanguageData>

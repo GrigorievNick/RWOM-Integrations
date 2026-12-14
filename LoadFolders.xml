@@ -2,11 +2,19 @@
 <loadFolders>
   <v1.7>
     <li>v1.7</li>
+    <li IfModActive="ludeon.rimworld.royalty">v1.7/RoyaltyCompat</li>
     <li IfModActive="vanillaexpanded.gravship">v1.7/VGECompat</li>
     <li IfModActive="zetrith.multiplayer,rwmt.multiplayer">v1.7/MultiplayerCompat</li>
     <li IfModActive="Poupun.IsekaiDungeonsAddon">v1.7/IsekaiCompat</li>
     <li IfModActive="saintwacko.AbilityAI">v1.7/AbilityAICompat</li>
     <li IfModActive="void.charactereditor">v1.7/CECompat</li>
+    <li IfModActive="astryl.ModernCC">v1.7/ModernCCCompat</li>
+    <li IfModActive="CETeam.CombatExtended">v1.7/CombatExtendedCompat</li>
     <li IfModActive="tanyavonhart.kindred">v1.7/KindredCompat</li>
+    <li IfModActive="neko.discordpresence">v1.7/DiscordPresenceCompat</li>
+    <li IfModActive="Evyatar108.DistinctNeedBars">v1.7/NeedBarsCompat</li>
+    <li IfModActive="Evyatar108.DistinctNeedBarsAnimated">v1.7/NeedBarsAnimatedCompat</li>
+    <li IfModActive="kikohi.jewelry">v1.7/JewelryCompat</li>
+    <li IfModActive="vanillaexpanded.achievements">v1.7/AchievementsCompat</li>
   </v1.7>
 </loadFolders>

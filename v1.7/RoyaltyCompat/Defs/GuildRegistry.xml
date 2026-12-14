@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_Royalty_GuildRegistry</defName>
+    <label>Guild contract registry</label>
+    <description>A ledger of names, payments and unresolved contracts. The Assassin Guild is waiting for the original.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <graphicData><texPath>Books/arcane</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <statBases><MarketValue>0</MarketValue><Mass>0.6</Mass><Flammability>1</Flammability></statBases>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_Royalty_CovenRegistrySafe</defName>
+    <label>sealed stone safe</label>
+    <description>A Coven safe protecting stolen papers. Open the safe intact to recover its contents. Breaking it destroys the pages inside.</description>
+    <thingClass>TorannMagic.Royalty.Building_CovenRegistrySafe</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Misc/Sarcophagus</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1.5,2)</drawSize>
+      <color>(0.52, 0.46, 0.59)</color>
+    </graphicData>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.5</fillPercent>
+    <statBases><MaxHitPoints>150</MaxHitPoints><Flammability>0</Flammability></statBases>
+    <building>
+      <deconstructible>false</deconstructible>
+      <ai_chillDestination>false</ai_chillDestination>
+      <preventDeteriorationInside>true</preventDeteriorationInside>
+    </building>
+  </ThingDef>
+  <SitePartDef>
+    <defName>TM_Royalty_CovenRegistryCache</defName>
+    <label>sealed Coven archive</label>
+    <description>A Coven safe at this camp holds a stolen Assassin Guild ledger.</description>
+    <siteTexture>World/WorldObjects/Sites/GenericSite</siteTexture>
+    <gravShipsCanLandOn>true</gravShipsCanLandOn>
+  </SitePartDef>
+  <GenStepDef>
+    <defName>TM_Royalty_CovenRegistryCache</defName>
+    <linkWithSite>TM_Royalty_CovenRegistryCache</linkWithSite>
+    <order>1600</order>
+    <genStep Class="TorannMagic.Royalty.GenStep_CovenRegistryCache"><count>1</count><nearMapCenter>true</nearMapCenter></genStep>
+  </GenStepDef>
+</Defs>

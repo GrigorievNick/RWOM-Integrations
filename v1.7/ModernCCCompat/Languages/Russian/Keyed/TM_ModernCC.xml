@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_MCE_SummaryHeader>A RimWorld of Magic</TM_MCE_SummaryHeader>
+  <TM_MCE_ModeBeta>Бета-прогрессия</TM_MCE_ModeBeta>
+  <TM_MCE_ModeClassic>Классический режим</TM_MCE_ModeClassic>
+  <TM_MCE_ManaAllergyWarn>Активна аллергия на ману: магические классы заблокированы</TM_MCE_ManaAllergyWarn>
+  <TM_MCE_OpenWiki>Энциклопедия</TM_MCE_OpenWiki>
+  <TM_MCE_ClearClass>Сбросить класс</TM_MCE_ClearClass>
+  <TM_MCE_QuickClassHeader>Быстрый выбор класса (поддерживает Отмену / Повтор)</TM_MCE_QuickClassHeader>
+  <TM_MCE_FilterAll>Все</TM_MCE_FilterAll>
+  <TM_MCE_FilterMagic>Магия</TM_MCE_FilterMagic>
+  <TM_MCE_FilterMight>Сила</TM_MCE_FilterMight>
+  <TM_MCE_TagVocation>Призвание</TM_MCE_TagVocation>
+  <TM_MCE_TagHybrid>Гибрид</TM_MCE_TagHybrid>
+  <TM_MCE_Blocked>Заблокировано</TM_MCE_Blocked>
+</LanguageData>

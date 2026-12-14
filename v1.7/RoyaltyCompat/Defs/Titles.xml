@@ -1,0 +1,350 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RoyalTitleDef Name="TM_RWoMTitle" Abstract="True">
+    <awardWorkerClass>RoyalTitleAwardWorker_Instant</awardWorkerClass>
+    <awardThought>GainedTitle</awardThought>
+    <lostThought>LostTitle</lostThought>
+    <allowDignifiedMeditationFocus>false</allowDignifiedMeditationFocus>
+    <changeHeirQuestPoints>1000</changeHeirQuestPoints>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_ArcaneFold_1</defName>
+    <label>initiate</label>
+    <tags><li>Seers_Royalty</li></tags>
+    <seniority>0</seniority>
+    <favorCost>3</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_ArcaneFold_2</defName>
+    <label>adept of the fold</label>
+    <tags><li>Seers_Royalty</li></tags>
+    <seniority>100</seniority>
+    <favorCost>5</favorCost>
+    <permitPointsAwarded>1</permitPointsAwarded>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_ArcaneFold_3</defName>
+    <label>scroll keeper</label>
+    <tags><li>Seers_Royalty</li></tags>
+    <seniority>200</seniority>
+    <favorCost>7</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_ArcaneFold_4</defName>
+    <label>archivist of the fold</label>
+    <tags><li>Seers_Royalty</li></tags>
+    <seniority>300</seniority>
+    <favorCost>9</favorCost>
+    <permitPointsAwarded>1</permitPointsAwarded>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_ArcaneFold_5</defName>
+    <label>rune reader</label>
+    <tags><li>Seers_Royalty</li></tags>
+    <seniority>400</seniority>
+    <favorCost>11</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_ArcaneFold_6</defName>
+    <label>seal warden</label>
+    <tags><li>Seers_Royalty</li></tags>
+    <seniority>500</seniority>
+    <permitPointsAwarded>1</permitPointsAwarded>
+    <favorCost>13</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_ArcaneFold_7</defName>
+    <label>magister of the fold</label>
+    <tags><li>Seers_Royalty</li></tags>
+    <seniority>600</seniority>
+    <favorCost>15</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_ArcaneFold_8</defName>
+    <label>guardian of the fold</label>
+    <tags><li>Seers_Royalty</li></tags>
+    <seniority>700</seniority>
+    <permitPointsAwarded>1</permitPointsAwarded>
+    <favorCost>17</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_ArcaneFold_9</defName>
+    <label>high magister</label>
+    <tags><li>Seers_Royalty</li></tags>
+    <seniority>800</seniority>
+    <favorCost>19</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_ArcaneFold_10</defName>
+    <label>archon of the fold</label>
+    <tags><li>Seers_Royalty</li></tags>
+    <seniority>900</seniority>
+    <favorCost>22</favorCost>
+    <permitPointsAwarded>1</permitPointsAwarded>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_WarriorOrder_1</defName>
+    <label>recruit</label>
+    <tags><li>TM_WarriorOrder_Royalty</li></tags>
+    <seniority>0</seniority>
+    <favorCost>3</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_WarriorOrder_2</defName>
+    <label>squire</label>
+    <tags><li>TM_WarriorOrder_Royalty</li></tags>
+    <seniority>100</seniority>
+    <favorCost>5</favorCost>
+    <permitPointsAwarded>1</permitPointsAwarded>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_WarriorOrder_3</defName>
+    <label>shieldbearer</label>
+    <tags><li>TM_WarriorOrder_Royalty</li></tags>
+    <seniority>200</seniority>
+    <favorCost>7</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_WarriorOrder_4</defName>
+    <label>blade of the order</label>
+    <tags><li>TM_WarriorOrder_Royalty</li></tags>
+    <seniority>300</seniority>
+    <permitPointsAwarded>1</permitPointsAwarded>
+    <favorCost>9</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_WarriorOrder_5</defName>
+    <label>veteran of the order</label>
+    <tags><li>TM_WarriorOrder_Royalty</li></tags>
+    <seniority>400</seniority>
+    <favorCost>11</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_WarriorOrder_6</defName>
+    <label>standard bearer</label>
+    <tags><li>TM_WarriorOrder_Royalty</li></tags>
+    <seniority>500</seniority>
+    <permitPointsAwarded>1</permitPointsAwarded>
+    <favorCost>13</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_WarriorOrder_7</defName>
+    <label>captain of the order</label>
+    <tags><li>TM_WarriorOrder_Royalty</li></tags>
+    <seniority>600</seniority>
+    <favorCost>15</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_WarriorOrder_8</defName>
+    <label>commander of the order</label>
+    <tags><li>TM_WarriorOrder_Royalty</li></tags>
+    <seniority>700</seniority>
+    <permitPointsAwarded>1</permitPointsAwarded>
+    <favorCost>17</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_WarriorOrder_9</defName>
+    <label>marshal of the order</label>
+    <tags><li>TM_WarriorOrder_Royalty</li></tags>
+    <seniority>800</seniority>
+    <favorCost>19</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_WarriorOrder_10</defName>
+    <label>grand marshal</label>
+    <tags><li>TM_WarriorOrder_Royalty</li></tags>
+    <seniority>900</seniority>
+    <favorCost>22</favorCost>
+    <permitPointsAwarded>1</permitPointsAwarded>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_DarkCoven_1</defName>
+    <label>seeker of the circle</label>
+    <tags><li>TM_DarkCoven_Royalty</li></tags>
+    <seniority>0</seniority>
+    <favorCost>3</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_DarkCoven_2</defName>
+    <label>acolyte of the circle</label>
+    <tags><li>TM_DarkCoven_Royalty</li></tags>
+    <seniority>100</seniority>
+    <favorCost>5</favorCost>
+    <permitPointsAwarded>1</permitPointsAwarded>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_DarkCoven_3</defName>
+    <label>seal reader</label>
+    <tags><li>TM_DarkCoven_Royalty</li></tags>
+    <seniority>200</seniority>
+    <favorCost>7</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_DarkCoven_4</defName>
+    <label>caster of the circle</label>
+    <tags><li>TM_DarkCoven_Royalty</li></tags>
+    <seniority>300</seniority>
+    <permitPointsAwarded>1</permitPointsAwarded>
+    <favorCost>9</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_DarkCoven_5</defName>
+    <label>summoner of the circle</label>
+    <tags><li>TM_DarkCoven_Royalty</li></tags>
+    <seniority>400</seniority>
+    <favorCost>11</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_DarkCoven_6</defName>
+    <label>forbidden seal keeper</label>
+    <tags><li>TM_DarkCoven_Royalty</li></tags>
+    <seniority>500</seniority>
+    <permitPointsAwarded>1</permitPointsAwarded>
+    <favorCost>13</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_DarkCoven_7</defName>
+    <label>magister of the circle</label>
+    <tags><li>TM_DarkCoven_Royalty</li></tags>
+    <seniority>600</seniority>
+    <favorCost>15</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_DarkCoven_8</defName>
+    <label>ritual master</label>
+    <tags><li>TM_DarkCoven_Royalty</li></tags>
+    <seniority>700</seniority>
+    <permitPointsAwarded>1</permitPointsAwarded>
+    <favorCost>17</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_DarkCoven_9</defName>
+    <label>archmage of the circle</label>
+    <tags><li>TM_DarkCoven_Royalty</li></tags>
+    <seniority>800</seniority>
+    <favorCost>19</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_DarkCoven_10</defName>
+    <label>high magister of the circle</label>
+    <tags><li>TM_DarkCoven_Royalty</li></tags>
+    <seniority>900</seniority>
+    <favorCost>22</favorCost>
+    <permitPointsAwarded>1</permitPointsAwarded>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_AssassinGuild_1</defName>
+    <label>informant</label>
+    <tags><li>TM_AssassinGuild_Royalty</li></tags>
+    <seniority>0</seniority>
+    <favorCost>3</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_AssassinGuild_2</defName>
+    <label>contact</label>
+    <tags><li>TM_AssassinGuild_Royalty</li></tags>
+    <seniority>100</seniority>
+    <favorCost>5</favorCost>
+    <permitPointsAwarded>1</permitPointsAwarded>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_AssassinGuild_3</defName>
+    <label>watcher</label>
+    <tags><li>TM_AssassinGuild_Royalty</li></tags>
+    <seniority>200</seniority>
+    <favorCost>7</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_AssassinGuild_4</defName>
+    <label>hunter</label>
+    <tags><li>TM_AssassinGuild_Royalty</li></tags>
+    <seniority>300</seniority>
+    <permitPointsAwarded>1</permitPointsAwarded>
+    <favorCost>9</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_AssassinGuild_5</defName>
+    <label>guild blade</label>
+    <tags><li>TM_AssassinGuild_Royalty</li></tags>
+    <seniority>400</seniority>
+    <favorCost>11</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_AssassinGuild_6</defName>
+    <label>guild shadow</label>
+    <tags><li>TM_AssassinGuild_Royalty</li></tags>
+    <seniority>500</seniority>
+    <permitPointsAwarded>1</permitPointsAwarded>
+    <favorCost>13</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_AssassinGuild_7</defName>
+    <label>senior agent</label>
+    <tags><li>TM_AssassinGuild_Royalty</li></tags>
+    <seniority>600</seniority>
+    <favorCost>15</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_AssassinGuild_8</defName>
+    <label>contract master</label>
+    <tags><li>TM_AssassinGuild_Royalty</li></tags>
+    <seniority>700</seniority>
+    <permitPointsAwarded>1</permitPointsAwarded>
+    <favorCost>17</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_AssassinGuild_9</defName>
+    <label>keeper of names</label>
+    <tags><li>TM_AssassinGuild_Royalty</li></tags>
+    <seniority>800</seniority>
+    <favorCost>19</favorCost>
+  </RoyalTitleDef>
+
+  <RoyalTitleDef ParentName="TM_RWoMTitle">
+    <defName>TM_Title_AssassinGuild_10</defName>
+    <label>first blade</label>
+    <tags><li>TM_AssassinGuild_Royalty</li></tags>
+    <seniority>900</seniority>
+    <favorCost>22</favorCost>
+    <permitPointsAwarded>1</permitPointsAwarded>
+  </RoyalTitleDef>
+</Defs>

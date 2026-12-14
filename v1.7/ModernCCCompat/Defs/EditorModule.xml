@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <MCE.EditorModuleDef>
+    <defName>RWoM_MagicTab</defName>
+    <label>magic</label>
+    <description>A RimWorld of Magic class, progression, grimoire editor and encyclopedia integration.</description>
+    <workerClass>TorannMagic.Integrations.ModernCCCompat.Module_RWoM</workerClass>
+    <order>107</order>
+    <requiresPackageId>Torann.ARimworldOfMagic</requiresPackageId>
+  </MCE.EditorModuleDef>
+</Defs>

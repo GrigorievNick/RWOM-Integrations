@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_CovenCircleAssault>Los asaltantes del Gremio han descubierto el ritual. Mantén con vida al ritualista y detén a los atacantes.</TM_Royalty_CovenCircleAssault>
+  <TM_Royalty_CovenCircleAssaultLabel>El Gremio ataca el rito oculto</TM_Royalty_CovenCircleAssaultLabel>
+  <TM_Royalty_CovenPerformRitual>Realizar el rito oculto</TM_Royalty_CovenPerformRitual>
+  <TM_Royalty_CovenRitualCompleted>El rito oculto se ha completado. Mantén el círculo hasta repeler el ataque del Gremio.</TM_Royalty_CovenRitualCompleted>
+  <TM_Royalty_CovenRitualNeedsGuard>requiere {0}, un círculo accesible y un defensor apto</TM_Royalty_CovenRitualNeedsGuard>
+</LanguageData>

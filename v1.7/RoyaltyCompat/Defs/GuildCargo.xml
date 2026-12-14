@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_Royalty_CovenCargo</defName>
+    <label>Coven shipment</label>
+    <description>The original sealed shipment the Guild wants delivered.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <graphicData><texPath>Books/arcane</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <statBases><MarketValue>0</MarketValue><Mass>1.8</Mass><Flammability>1</Flammability></statBases>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_Royalty_CargoDecoy</defName>
+    <label>Guild replacement shipment</label>
+    <description>A replica of the Coven shipment prepared for a specific Assassin Guild contract. Bring it to the marked depot to replace the original.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <graphicData><texPath>Books/arcane</texPath><graphicClass>Graphic_Single</graphicClass><color>(0.63, 0.58, 0.44)</color></graphicData>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <statBases><MarketValue>0</MarketValue><Mass>1.8</Mass><Flammability>1</Flammability></statBases>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_Royalty_CovenCargoCrate</defName>
+    <label>sealed Coven shipping crate</label>
+    <description>A sealed crate at the Coven depot. The Guild's replacement lets a colonist remove the shipment and leave the replacement inside. Breaking the crate destroys its contents.</description>
+    <thingClass>TorannMagic.Royalty.Building_CovenCargoCrate</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Ruins/AncientHermeticCrate</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <color>(0.63, 0.55, 0.67)</color>
+    </graphicData>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.4</fillPercent>
+    <statBases><MaxHitPoints>150</MaxHitPoints><Flammability>0</Flammability></statBases>
+    <building>
+      <deconstructible>false</deconstructible>
+      <ai_chillDestination>false</ai_chillDestination>
+      <preventDeteriorationInside>true</preventDeteriorationInside>
+    </building>
+  </ThingDef>
+  <JobDef>
+    <defName>TM_Royalty_SwapCargo</defName>
+    <driverClass>TorannMagic.Royalty.JobDriver_SwapGuildCargo</driverClass>
+    <reportString>swapping the Coven shipment.</reportString>
+  </JobDef>
+  <SitePartDef>
+    <defName>TM_Royalty_CovenCargoDepot</defName>
+    <label>Coven shipping depot</label>
+    <description>A guarded staging point for Coven shipments.</description>
+    <siteTexture>World/WorldObjects/Sites/GenericSite</siteTexture>
+    <gravShipsCanLandOn>true</gravShipsCanLandOn>
+  </SitePartDef>
+  <GenStepDef>
+    <defName>TM_Royalty_CovenCargoDepot</defName>
+    <linkWithSite>TM_Royalty_CovenCargoDepot</linkWithSite>
+    <order>1600</order>
+    <genStep Class="TorannMagic.Royalty.GenStep_CovenCargoDepot"><count>1</count><nearMapCenter>true</nearMapCenter></genStep>
+  </GenStepDef>
+</Defs>

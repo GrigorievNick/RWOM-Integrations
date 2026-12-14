@@ -18,14 +18,33 @@ namespace TorannMagic.Integrations
         private static TMAbilityDef Spell(Command command) =>
             (command as Command_PawnAbility)?.pawnAbility?.Def as TMAbilityDef;
 
+        private static MethodInfo ResolveRWoMDelegate(Command command)
+        {
+            MethodInfo m = (command as Command_Action)?.action?.Method
+                ?? (command as Command_Toggle)?.toggleAction?.Method
+                ?? (command as Command_Target)?.action?.Method;
+            return m?.DeclaringType?.Assembly == typeof(TMAbilityDef).Assembly ? m : null;
+        }
+
         public static bool MatchesExtra(Command command, QuickSearchFilter filter, IntegrationSettings settings)
         {
-            var spell = Spell(command);
-            if (spell == null || filter == null || settings == null) return false;
-            // Preserve the original caption as an alias when the user changes display mode.
+            if (command == null || filter == null || settings == null) return false;
+            if (command is Command_PawnAbility)
+            {
+                var spell = Spell(command);
+                if (spell == null) return false;
+                // Preserve the original caption as an alias when the user changes display mode.
+                return (!string.IsNullOrEmpty(command.defaultLabel) && filter.Matches(command.defaultLabel))
+                    || (settings.searchSpellNames && !string.IsNullOrEmpty(spell.label) && filter.Matches(spell.LabelCap))
+                    || (settings.searchDefNames && !string.IsNullOrEmpty(spell.defName) && filter.Matches(spell.defName));
+            }
+
+            var rwomMethod = ResolveRWoMDelegate(command);
+            if (rwomMethod == null) return false;
+            string ownerName = rwomMethod.DeclaringType?.Name;
             return (!string.IsNullOrEmpty(command.defaultLabel) && filter.Matches(command.defaultLabel))
-                || (settings.searchSpellNames && !string.IsNullOrEmpty(spell.label) && filter.Matches(spell.LabelCap))
-                || (settings.searchDefNames && !string.IsNullOrEmpty(spell.defName) && filter.Matches(spell.defName));
+                || (settings.searchSpellNames && !string.IsNullOrEmpty(command.defaultDesc) && filter.Matches(command.defaultDesc))
+                || (settings.searchDefNames && !string.IsNullOrEmpty(ownerName) && filter.Matches(ownerName));
         }
 
         public static string DisplayLabel(Command command, string original, IntegrationSettings settings)

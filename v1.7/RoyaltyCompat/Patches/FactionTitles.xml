@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/FactionDef[defName='Seers']</xpath>
+    <value>
+      <royalTitleTags><li>Seers_Royalty</li></royalTitleTags>
+      <royalTitleInheritanceWorkerClass>RoyalTitleInheritanceWorker</royalTitleInheritanceWorkerClass>
+      <royalTitleInheritanceRelations><li>Child</li></royalTitleInheritanceRelations>
+      <royalFavorLabel>recognition</royalFavorLabel>
+      <royalFavorIconPath>UI/Icons/RoyalFavor</royalFavorIconPath>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/FactionDef[defName='TM_WarriorOrder']</xpath>
+    <value>
+      <royalTitleTags><li>TM_WarriorOrder_Royalty</li></royalTitleTags>
+      <royalTitleInheritanceWorkerClass>RoyalTitleInheritanceWorker</royalTitleInheritanceWorkerClass>
+      <royalTitleInheritanceRelations><li>Child</li></royalTitleInheritanceRelations>
+      <royalFavorLabel>merit</royalFavorLabel>
+      <royalFavorIconPath>UI/Icons/RoyalFavor</royalFavorIconPath>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/FactionDef[defName='TM_DarkCoven']</xpath>
+    <value>
+      <royalTitleTags><li>TM_DarkCoven_Royalty</li></royalTitleTags>
+      <royalTitleInheritanceWorkerClass>RoyalTitleInheritanceWorker</royalTitleInheritanceWorkerClass>
+      <royalTitleInheritanceRelations><li>Child</li></royalTitleInheritanceRelations>
+      <royalFavorLabel>favor of the Coven</royalFavorLabel>
+      <royalFavorIconPath>UI/Icons/RoyalFavor</royalFavorIconPath>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/FactionDef[defName='TM_AssassinGuild']</xpath>
+    <value>
+      <royalTitleTags><li>TM_AssassinGuild_Royalty</li></royalTitleTags>
+      <royalTitleInheritanceWorkerClass>RoyalTitleInheritanceWorker</royalTitleInheritanceWorkerClass>
+      <royalTitleInheritanceRelations><li>Child</li></royalTitleInheritanceRelations>
+      <royalFavorLabel>guild trust</royalFavorLabel>
+      <royalFavorIconPath>UI/Icons/RoyalFavor</royalFavorIconPath>
+    </value>
+  </Operation>
+</Patch>

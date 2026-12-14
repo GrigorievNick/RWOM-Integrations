@@ -1,0 +1,7 @@
+<LanguageData>
+  <TM_Royalty_CovenPerformRitual>Провести тайный обряд</TM_Royalty_CovenPerformRitual>
+  <TM_Royalty_CovenRitualNeedsGuard>нужны {0}, доступный круг и боеспособный защитник</TM_Royalty_CovenRitualNeedsGuard>
+  <TM_Royalty_CovenCircleAssaultLabel>Гильдия атакует место тайного обряда</TM_Royalty_CovenCircleAssaultLabel>
+  <TM_Royalty_CovenCircleAssault>Бойцы Гильдии обнаружили место обряда. Защитите ритуалиста и остановите нападающих.</TM_Royalty_CovenCircleAssault>
+  <TM_Royalty_CovenRitualCompleted>Тайный обряд завершён. Удерживайте круг, пока не отразите нападение Гильдии.</TM_Royalty_CovenRitualCompleted>
+</LanguageData>

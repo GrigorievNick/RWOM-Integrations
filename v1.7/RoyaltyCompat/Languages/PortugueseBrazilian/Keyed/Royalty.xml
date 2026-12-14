@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_ArchiveMarketOpen>Contatar o comerciante atual do arquivo</TM_Royalty_ArchiveMarketOpen>
+  <TM_Royalty_ArchiveMarketRestricted>Apenas um colono com o privilégio de arquivo do Conclave pode usar este mercado.</TM_Royalty_ArchiveMarketRestricted>
+  <TM_Royalty_CacheNoLandingSpot>Não há nenhum local externo livre para a cápsula perto de quem fez o chamado.</TM_Royalty_CacheNoLandingSpot>
+  <TM_Royalty_ElementalArrived>O elemental vinculado do Círculo defenderá a colônia por doze horas.</TM_Royalty_ElementalArrived>
+  <TM_Royalty_ElementalNoRoom>Não há espaço para invocar o elemental perto de quem fez o chamado.</TM_Royalty_ElementalNoRoom>
+  <TM_Royalty_EscortDeparted>A escolta de caravana da Ordem terminou.</TM_Royalty_EscortDeparted>
+  <TM_Royalty_EscortJoined>Dois cavaleiros da Ordem juntaram-se à caravana.</TM_Royalty_EscortJoined>
+  <TM_Royalty_EscortNeedsRoute>A Ordem exige uma caravana com rota ativa, uma colônia não hostil e nenhuma escolta já vinculada.</TM_Royalty_EscortNeedsRoute>
+  <TM_Royalty_ExtractionDispatched>A Guilda enviou uma nave de transporte sem identificação.</TM_Royalty_ExtractionDispatched>
+  <TM_Royalty_ExtractionNoContract>A Guilda só pode extraí-lo de um local de contrato ativo da Guilda na superfície do planeta.</TM_Royalty_ExtractionNoContract>
+  <TM_Royalty_ExtractionNoLanding>Nenhum local adequado para pouso da nave foi encontrado perto de quem fez o chamado.</TM_Royalty_ExtractionNoLanding>
+  <TM_Royalty_FieldSpecialistNoContract>Você precisa estar em um local de contrato ativo desta facção sem outro especialista em serviço.</TM_Royalty_FieldSpecialistNoContract>
+  <TM_Royalty_GuildSquadArrivedText>Três combatentes da Guilda juntaram-se à operação. Eles se retirarão após um dia, ao deixar o local ou quando o contrato terminar.</TM_Royalty_GuildSquadArrivedText>
+  <TM_Royalty_GuildSquadArrivedTitle>Esquadrão da Guilda no local</TM_Royalty_GuildSquadArrivedTitle>
+  <TM_Royalty_GuildSquadWithdrew>O esquadrão da Guilda retirou-se.</TM_Royalty_GuildSquadWithdrew>
+  <TM_Royalty_IntelligenceCount>Defensores ativos no local: {0}. Funções observadas: {1}.</TM_Royalty_IntelligenceCount>
+  <TM_Royalty_IntelligenceEstimate>Força defensiva estimada: {0} pontos de ameaça. Defensores prováveis: {1}.</TM_Royalty_IntelligenceEstimate>
+  <TM_Royalty_IntelligenceNoTarget>Nenhum contrato ativo da Guilda possui um local para reconhecimento.</TM_Royalty_IntelligenceNoTarget>
+  <TM_Royalty_IntelligenceReport>Alvo: {0}\nFacção defensora: {1}\n\n{2}</TM_Royalty_IntelligenceReport>
+  <TM_Royalty_IntelligenceTitle>Relatório de inteligência da Guilda</TM_Royalty_IntelligenceTitle>
+  <TM_Royalty_OathAmbushDesc>{RIVAL_name} descobriu o encontro. Proteja o emissário e expulse ou neutralize os atacantes. O juramento poderá prosseguir assim que o emissário estiver seguro.</TM_Royalty_OathAmbushDesc>
+  <TM_Royalty_OathAmbushTitle>Emboscada no ponto de encontro</TM_Royalty_OathAmbushTitle>
+  <TM_Royalty_OathChoiceDesc>O emissário de {FACTION_name} está pronto para ouvir o juramento de um colono. O título pertencerá a esse colono. A reputação da colônia com a facção é uma questão à parte.</TM_Royalty_OathChoiceDesc>
+  <TM_Royalty_OathChoiceTitle>Um juramento de serviço</TM_Royalty_OathChoiceTitle>
+  <TM_Royalty_OathDecline>Partir sem prestar juramento</TM_Royalty_OathDecline>
+  <TM_Royalty_OathFailed>O encontro secreto terminou sem juramento.</TM_Royalty_OathFailed>
+  <TM_Royalty_OathInvitationDesc>{FACTION_name} deixou instruções para um encontro privado. Envie uma caravana em até seis dias se um dos seus colonos desejar prestar juramento e obter o primeiro título. O ponto de encontro pode ter sido comprometido.</TM_Royalty_OathInvitationDesc>
+  <TM_Royalty_OathInvitationTitle>Convite secreto</TM_Royalty_OathInvitationTitle>
+  <TM_Royalty_OathSwear>Permitir que {PAWN_labelShort} preste o juramento</TM_Royalty_OathSwear>
+  <TM_Royalty_OathVisit>Comparecer ao encontro secreto</TM_Royalty_OathVisit>
+  <TM_Royalty_OrderBannerCampSecured>O acampamento da Guilda foi limpo. Agora você pode devolver o estandarte à Ordem.</TM_Royalty_OrderBannerCampSecured>
+  <TM_Royalty_RitualistArrivedText>O ritualista do Coven juntou-se à sua expedição. Ele se retirará após um dia, ao deixar o local ou quando o contrato terminar.</TM_Royalty_RitualistArrivedText>
+  <TM_Royalty_RitualistArrivedTitle>Ritualista do Coven no local</TM_Royalty_RitualistArrivedTitle>
+  <TM_Royalty_RitualistWithdrew>O ritualista do Coven retirou-se.</TM_Royalty_RitualistWithdrew>
+  <TM_Royalty_ScoutArrivedText>O batedor da Guilda juntou-se à expedição. Ele se retirará após um dia, ao deixar o local ou quando o contrato terminar.</TM_Royalty_ScoutArrivedText>
+  <TM_Royalty_ScoutArrivedTitle>Batedor da Guilda no local</TM_Royalty_ScoutArrivedTitle>
+  <TM_Royalty_ScoutWithdrew>O batedor da Guilda retirou-se.</TM_Royalty_ScoutWithdrew>
+</LanguageData>

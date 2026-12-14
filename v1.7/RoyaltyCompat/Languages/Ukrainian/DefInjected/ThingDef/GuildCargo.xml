@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_CovenCargo.label>вантаж Ковену</TM_Royalty_CovenCargo.label>
+  <TM_Royalty_CovenCargo.description>Оригінальний опечатаний вантаж, доставку якого замовила Гільдія.</TM_Royalty_CovenCargo.description>
+  <TM_Royalty_CargoDecoy.label>муляж вантажу від Гільдії</TM_Royalty_CargoDecoy.label>
+  <TM_Royalty_CargoDecoy.description>Копія вантажу Ковену, підготовлена для конкретного контракту Гільдії вбивць. Доставте її на позначений склад, щоб підмінити оригінал.</TM_Royalty_CargoDecoy.description>
+  <TM_Royalty_CovenCargoCrate.label>опечатаний вантажний ящик Ковену</TM_Royalty_CovenCargoCrate.label>
+  <TM_Royalty_CovenCargoCrate.description>Опечатаний ящик на складі Ковену. Муляж Гільдії дає змогу колоністові забрати вантаж і залишити копію всередині. Руйнування ящика знищить його вміст.</TM_Royalty_CovenCargoCrate.description>
+</LanguageData>

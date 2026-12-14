@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_FoldRestoreSeal>修复防护封印</TM_Royalty_FoldRestoreSeal>
+  <TM_Royalty_FoldSealDamaged>防护封印已受损。</TM_Royalty_FoldSealDamaged>
+  <TM_Royalty_FoldSealNeedsOffering>需要可到达的封印以及一堆 {0} 个粗糙的魔法原石</TM_Royalty_FoldSealNeedsOffering>
+  <TM_Royalty_FoldSealRestored>防护封印已修复。</TM_Royalty_FoldSealRestored>
+</LanguageData>

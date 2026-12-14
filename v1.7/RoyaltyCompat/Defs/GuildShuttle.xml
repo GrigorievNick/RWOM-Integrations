@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ShuttleBase">
+    <defName>TM_Royalty_GuildShuttle</defName>
+    <label>unmarked shuttle</label>
+    <description>A shuttle with no faction markings. The Assassin Guild keeps it ready to extract an expedition from a contract site.</description>
+  </ThingDef>
+</Defs>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_CovenCircleAssault>ギルドの襲撃部隊が儀式の場所を突き止めました。儀式術師を生かし続け、襲撃者を食い止めてください。</TM_Royalty_CovenCircleAssault>
+  <TM_Royalty_CovenCircleAssaultLabel>ギルドが秘匿儀式を襲撃</TM_Royalty_CovenCircleAssaultLabel>
+  <TM_Royalty_CovenPerformRitual>秘匿儀式を執り行う</TM_Royalty_CovenPerformRitual>
+  <TM_Royalty_CovenRitualCompleted>秘匿儀式が完了しました。ギルドの襲撃を撃退するまで魔法陣を死守してください。</TM_Royalty_CovenRitualCompleted>
+  <TM_Royalty_CovenRitualNeedsGuard>{0}、到達可能な魔法陣、および戦闘可能な護衛が必要です</TM_Royalty_CovenRitualNeedsGuard>
+</LanguageData>

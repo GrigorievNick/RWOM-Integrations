@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_GuildRegistry.label>ギルドの契約台帳</TM_Royalty_GuildRegistry.label>
+  <TM_Royalty_GuildRegistry.description>名前、報酬、未完了の契約が記された台帳です。暗殺者ギルドがこの原本を待っています。</TM_Royalty_GuildRegistry.description>
+  <TM_Royalty_CovenRegistrySafe.label>封印された石造金庫</TM_Royalty_CovenRegistrySafe.label>
+  <TM_Royalty_CovenRegistrySafe.description>盗まれた文書を保管している魔女団の金庫です。中身を回収するには破壊せずに開錠してください。金庫を壊すと内部の書類も失われます。</TM_Royalty_CovenRegistrySafe.description>
+</LanguageData>

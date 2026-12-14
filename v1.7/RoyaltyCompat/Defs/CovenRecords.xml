@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+<ThingDef ParentName="ResourceBase">
+    <defName>TM_Royalty_CovenRitualLedger</defName><label>ritual ledger</label><description>The archive's original ledger records the dates and costs of forbidden rites.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <graphicData><texPath>Books/arcane</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeability>None</tradeability><stackLimit>1</stackLimit>
+    <statBases><MarketValue>0</MarketValue><Mass>0.8</Mass><Flammability>1</Flammability></statBases>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_Royalty_CovenGateDiagram</defName><label>gate diagram</label><description>The original diagrams for a seal placed at an interplanar gate.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <graphicData><texPath>Books/blankbook</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeability>None</tradeability><stackLimit>1</stackLimit>
+    <statBases><MarketValue>0</MarketValue><Mass>0.8</Mass><Flammability>1</Flammability></statBases>
+  </ThingDef>
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_Royalty_CovenNames</defName><label>register of names</label><description>The original handwritten register of people bound by the archive's forbidden rites.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <graphicData><texPath>Books/necromancer</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeability>None</tradeability><stackLimit>1</stackLimit>
+    <statBases><MarketValue>0</MarketValue><Mass>0.8</Mass><Flammability>1</Flammability></statBases>
+  </ThingDef>
+  <SitePartDef>
+    <defName>TM_Royalty_CovenEvacuationArchive</defName><label>collapsing Coven archive</label>
+    <description>The Coven has abandoned this archive after its wards became unstable.</description>
+    <siteTexture>World/WorldObjects/Sites/GenericSite</siteTexture><gravShipsCanLandOn>true</gravShipsCanLandOn>
+  </SitePartDef>
+  <GenStepDef>
+    <defName>TM_Royalty_CovenEvacuationArchive</defName><linkWithSite>TM_Royalty_CovenEvacuationArchive</linkWithSite><order>1600</order>
+    <genStep Class="TorannMagic.Royalty.GenStep_CovenEvacuationArchive"><count>1</count><nearMapCenter>true</nearMapCenter></genStep>
+  </GenStepDef>
+</Defs>

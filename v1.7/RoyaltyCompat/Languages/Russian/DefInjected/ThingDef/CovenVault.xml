@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+<TM_Royalty_CovenVaultRelic.label>изъятая призма Ковена</TM_Royalty_CovenVaultRelic.label>
+  <TM_Royalty_CovenVaultRelic.description>Подлинная призма, которую изъял Орден воинов. Ковен ждёт её возвращения.</TM_Royalty_CovenVaultRelic.description>
+  <TM_Royalty_OrderSealedVault.label>хранилище Ордена с двойной печатью</TM_Royalty_OrderSealedVault.label>
+  <TM_Royalty_OrderSealedVault.description>Хранилище закрыто двумя печатями. Повреждение корпуса или печати до извлечения призмы приведёт к её разрушению.</TM_Royalty_OrderSealedVault.description>
+  <TM_Royalty_OrderVaultSeal.label>печать хранилища Ордена</TM_Royalty_OrderVaultSeal.label>
+  <TM_Royalty_OrderVaultSeal.description>Одна из двух печатей хранилища. Прикажите колонисту безопасно снять её.</TM_Royalty_OrderVaultSeal.description>
+</LanguageData>

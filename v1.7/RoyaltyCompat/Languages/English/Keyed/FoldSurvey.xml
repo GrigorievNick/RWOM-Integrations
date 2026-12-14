@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_FoldSurveyStudy>Record the runes</TM_Royalty_FoldSurveyStudy>
+  <TM_Royalty_FoldSurveyResearcherOnly>only {0} can take the readings</TM_Royalty_FoldSurveyResearcherOnly>
+  <TM_Royalty_FoldSurveyNeedsEscort>requires a reachable marker and an able escort on this map</TM_Royalty_FoldSurveyNeedsEscort>
+  <TM_Royalty_FoldSurveyRecorded>{0} has recorded the runes. Escort the researcher back to the accepting colony.</TM_Royalty_FoldSurveyRecorded>
+</LanguageData>

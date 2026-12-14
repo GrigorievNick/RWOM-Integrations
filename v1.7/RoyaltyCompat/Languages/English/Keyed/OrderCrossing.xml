@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_CrossingSecured>crossing secured by the Order</TM_Royalty_CrossingSecured>
+  <TM_Royalty_CrossingReachedLabel>The Order crossing</TM_Royalty_CrossingReachedLabel>
+  <TM_Royalty_CrossingReached>Hold the western bank around the standard. Only time spent with a standing colonist near the standard counts toward the four hours.</TM_Royalty_CrossingReached>
+  <TM_Royalty_CrossingAssaultLabel>The Guild attacks the crossing</TM_Royalty_CrossingAssaultLabel>
+  <TM_Royalty_CrossingAssault>The Assassin Guild has reached the eastern bank. Its raiders will try to cross the bridge and destroy the standard.</TM_Royalty_CrossingAssault>
+  <TM_Royalty_CrossingReliefLabel>Order reinforcements at the crossing</TM_Royalty_CrossingReliefLabel>
+  <TM_Royalty_CrossingRelief>The crossing held. The Warrior Order's relief detachment now guards the bridge.</TM_Royalty_CrossingRelief>
+  <TM_Royalty_CrossingProgress>Time held: {0} of 4 hours.</TM_Royalty_CrossingProgress>
+</LanguageData>

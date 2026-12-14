@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_CacheNoLandingSpot>There is no clear outdoor spot for the cache near the caller.</TM_Royalty_CacheNoLandingSpot>
+  <TM_Royalty_IntelligenceNoTarget>No active Guild contract has a site to scout.</TM_Royalty_IntelligenceNoTarget>
+  <TM_Royalty_IntelligenceTitle>Guild intelligence report</TM_Royalty_IntelligenceTitle>
+  <TM_Royalty_IntelligenceReport>Target: {0}\nDefending faction: {1}\n\n{2}</TM_Royalty_IntelligenceReport>
+  <TM_Royalty_IntelligenceEstimate>Estimated defense strength: {0} threat points. Likely defenders: {1}.</TM_Royalty_IntelligenceEstimate>
+  <TM_Royalty_IntelligenceCount>Active defenders at the site: {0}. Observed roles: {1}.</TM_Royalty_IntelligenceCount>
+  <TM_Royalty_OathInvitationTitle>Secret invitation</TM_Royalty_OathInvitationTitle>
+  <TM_Royalty_OathInvitationDesc>{FACTION_name} has left instructions for a private meeting. Send a caravan within six days if one of your colonists wishes to swear an oath and earn the first title. The rendezvous may have been compromised.</TM_Royalty_OathInvitationDesc>
+  <TM_Royalty_OathVisit>Attend the secret rendezvous</TM_Royalty_OathVisit>
+  <TM_Royalty_OathAmbushTitle>Rendezvous ambushed</TM_Royalty_OathAmbushTitle>
+  <TM_Royalty_OathAmbushDesc>{RIVAL_name} has discovered the meeting. Protect the envoy and drive off or subdue the attackers. The oath can go ahead once the envoy is safe.</TM_Royalty_OathAmbushDesc>
+  <TM_Royalty_OathChoiceTitle>An oath of service</TM_Royalty_OathChoiceTitle>
+  <TM_Royalty_OathChoiceDesc>The envoy from {FACTION_name} is ready to hear one colonist's oath. The title will belong to that colonist. The colony's standing with the faction is a separate matter.</TM_Royalty_OathChoiceDesc>
+  <TM_Royalty_OathSwear>Let {PAWN_labelShort} swear the oath</TM_Royalty_OathSwear>
+  <TM_Royalty_OathDecline>Leave without swearing</TM_Royalty_OathDecline>
+  <TM_Royalty_OathFailed>The secret meeting has ended without an oath.</TM_Royalty_OathFailed>
+  <TM_Royalty_ElementalNoRoom>There is no space to summon the elemental near the caller.</TM_Royalty_ElementalNoRoom>
+  <TM_Royalty_ElementalArrived>The Circle's bound elemental will defend the colony for twelve hours.</TM_Royalty_ElementalArrived>
+  <TM_Royalty_FieldSpecialistNoContract>You need to be at an active contract site for this faction without another specialist on duty.</TM_Royalty_FieldSpecialistNoContract>
+  <TM_Royalty_ScoutArrivedTitle>Guild scout on site</TM_Royalty_ScoutArrivedTitle>
+  <TM_Royalty_ScoutArrivedText>The Guild scout has joined the expedition. They will withdraw after one day, when they leave the site, or when the contract ends.</TM_Royalty_ScoutArrivedText>
+  <TM_Royalty_ScoutWithdrew>The Guild scout has withdrawn.</TM_Royalty_ScoutWithdrew>
+  <TM_Royalty_EscortNeedsRoute>The Order needs a caravan with an active route, a non-hostile colony and no escort already attached.</TM_Royalty_EscortNeedsRoute>
+  <TM_Royalty_EscortJoined>Two knights of the Order joined the caravan.</TM_Royalty_EscortJoined>
+  <TM_Royalty_EscortDeparted>The Order's caravan escort has ended.</TM_Royalty_EscortDeparted>
+  <TM_Royalty_ArchiveMarketOpen>Contact the current archive trader</TM_Royalty_ArchiveMarketOpen>
+  <TM_Royalty_ArchiveMarketRestricted>Only a colonist with the Fold's archive privilege can use this market.</TM_Royalty_ArchiveMarketRestricted>
+  <TM_Royalty_RitualistArrivedTitle>Coven ritualist on site</TM_Royalty_RitualistArrivedTitle>
+  <TM_Royalty_RitualistArrivedText>The Coven ritualist has joined your expedition. They will withdraw after one day, when they leave the site, or when the contract ends.</TM_Royalty_RitualistArrivedText>
+  <TM_Royalty_RitualistWithdrew>The Coven ritualist has withdrawn.</TM_Royalty_RitualistWithdrew>
+  <TM_Royalty_ExtractionNoContract>The Guild can extract you from an active Guild contract site on the planet's surface.</TM_Royalty_ExtractionNoContract>
+  <TM_Royalty_ExtractionNoLanding>No suitable shuttle landing site was found near the caller.</TM_Royalty_ExtractionNoLanding>
+  <TM_Royalty_ExtractionDispatched>The Guild has dispatched an unmarked shuttle.</TM_Royalty_ExtractionDispatched>
+  <TM_Royalty_GuildSquadArrivedTitle>Guild squad on site</TM_Royalty_GuildSquadArrivedTitle>
+  <TM_Royalty_GuildSquadArrivedText>Three Guild fighters have joined the operation. They will withdraw after one day, on leaving the site, or when the contract ends.</TM_Royalty_GuildSquadArrivedText>
+  <TM_Royalty_GuildSquadWithdrew>The Guild squad has withdrawn.</TM_Royalty_GuildSquadWithdrew>
+  <TM_Royalty_OrderBannerCampSecured>The Guild camp has been cleared. You can now return the banner to the Order.</TM_Royalty_OrderBannerCampSecured>
+</LanguageData>

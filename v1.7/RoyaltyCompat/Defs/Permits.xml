@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RoyalTitlePermitDef Name="TM_RWoMSupplyPermit" Abstract="True">
+    <workerClass>RoyalTitlePermitWorker_DropResources</workerClass>
+    <permitPointCost>1</permitPointCost>
+    <cooldownDays>30</cooldownDays>
+    <uiPosition>(0,0)</uiPosition>
+    <royalAid>
+      <favorCost>3</favorCost>
+    </royalAid>
+  </RoyalTitlePermitDef>
+
+  <RoyalTitlePermitDef ParentName="TM_RWoMSupplyPermit">
+    <defName>TM_Permit_ArcaneFold_MagicyteSupply</defName>
+    <label>magicyte supply</label>
+    <description>Request a shipment of 60 raw magicyte.</description>
+    <minTitle>TM_Title_ArcaneFold_2</minTitle>
+    <faction>Seers</faction>
+    <royalAid>
+      <itemsToDrop>
+        <RawMagicyte>60</RawMagicyte>
+      </itemsToDrop>
+    </royalAid>
+  </RoyalTitlePermitDef>
+
+  <RoyalTitlePermitDef ParentName="TM_RWoMSupplyPermit">
+    <defName>TM_Permit_WarriorOrder_FieldSupplies</defName>
+    <label>field supplies</label>
+    <description>Request a shipment of 12 survival meals and 6 doses of medicine.</description>
+    <minTitle>TM_Title_WarriorOrder_2</minTitle>
+    <faction>TM_WarriorOrder</faction>
+    <royalAid>
+      <itemsToDrop>
+        <MealSurvivalPack>12</MealSurvivalPack>
+        <MedicineIndustrial>6</MedicineIndustrial>
+      </itemsToDrop>
+    </royalAid>
+  </RoyalTitlePermitDef>
+
+  <RoyalTitlePermitDef ParentName="TM_RWoMSupplyPermit">
+    <defName>TM_Permit_DarkCoven_ReagentCache</defName>
+    <workerClass>TorannMagic.Royalty.SecretCachePermit</workerClass>
+    <label>reagent cache</label>
+    <description>Request a cache of 40 raw magicyte and 2 mana potions.</description>
+    <minTitle>TM_Title_DarkCoven_2</minTitle>
+    <faction>TM_DarkCoven</faction>
+    <royalAid>
+      <itemsToDrop>
+        <RawMagicyte>40</RawMagicyte>
+        <ManaPotion>2</ManaPotion>
+      </itemsToDrop>
+    </royalAid>
+  </RoyalTitlePermitDef>
+
+  <RoyalTitlePermitDef ParentName="TM_RWoMSupplyPermit">
+    <defName>TM_Permit_AssassinGuild_EquipmentCache</defName>
+    <workerClass>TorannMagic.Royalty.SecretCachePermit</workerClass>
+    <label>equipment cache</label>
+    <description>Request a cache containing a smoke launcher, three doses of medicine and six survival meals.</description>
+    <minTitle>TM_Title_AssassinGuild_2</minTitle>
+    <faction>TM_AssassinGuild</faction>
+    <royalAid>
+      <itemsToDrop>
+        <Gun_SmokeLauncher>1</Gun_SmokeLauncher>
+        <MedicineIndustrial>3</MedicineIndustrial>
+        <MealSurvivalPack>6</MealSurvivalPack>
+      </itemsToDrop>
+    </royalAid>
+  </RoyalTitlePermitDef>
+  <RoyalTitlePermitDef ParentName="TM_RWoMSupplyPermit" Name="TM_RWoMRankFourPermit" Abstract="True">
+    <uiPosition>(1,0)</uiPosition>
+    <cooldownDays>45</cooldownDays>
+    <royalAid>
+      <favorCost>5</favorCost>
+    </royalAid>
+  </RoyalTitlePermitDef>
+
+  <RoyalTitlePermitDef ParentName="TM_RWoMRankFourPermit">
+    <defName>TM_Permit_ArcaneFold_ScrollSelection</defName>
+    <label>archive scroll</label>
+    <description>Choose one casting scroll from the archives: Heal, Blink or Purify.</description>
+    <minTitle>TM_Title_ArcaneFold_4</minTitle>
+    <faction>Seers</faction>
+    <workerClass>TorannMagic.Royalty.FactionDeliveryPermit</workerClass>
+    <modExtensions>
+      <li Class="TorannMagic.Royalty.PermitDeliveryChoices">
+        <items>
+          <li>TM_CastScroll_Heal</li>
+          <li>TM_CastScroll_Blink</li>
+          <li>TM_CastScroll_Purify</li>
+        </items>
+      </li>
+    </modExtensions>
+  </RoyalTitlePermitDef>
+
+  <RoyalTitlePermitDef ParentName="TM_RWoMRankFourPermit">
+    <defName>TM_Permit_WarriorOrder_Arsenal</defName>
+    <label>Order arsenal</label>
+    <description>Choose one weapon from the Order's arsenal: an elephant spear, an elephant tusk or an elephant bow.</description>
+    <minTitle>TM_Title_WarriorOrder_4</minTitle>
+    <faction>TM_WarriorOrder</faction>
+    <workerClass>TorannMagic.Royalty.FactionDeliveryPermit</workerClass>
+    <modExtensions>
+      <li Class="TorannMagic.Royalty.PermitDeliveryChoices">
+        <items>
+          <li>TM_ElephantSpear</li>
+          <li>TM_ElephantTusk</li>
+          <li>TM_ElephantBow</li>
+        </items>
+      </li>
+    </modExtensions>
+  </RoyalTitlePermitDef>
+
+  <RoyalTitlePermitDef ParentName="TM_RWoMRankFourPermit">
+    <defName>TM_Permit_DarkCoven_ForbiddenScroll</defName>
+    <label>forbidden scroll</label>
+    <description>Request a concealed delivery of the necromancer's Mass Consume Corpse scroll.</description>
+    <minTitle>TM_Title_DarkCoven_4</minTitle>
+    <faction>TM_DarkCoven</faction>
+    <workerClass>TorannMagic.Royalty.SecretCachePermit</workerClass>
+    <royalAid>
+      <itemsToDrop>
+        <SpellOf_ConsumeCorpse_Mass>1</SpellOf_ConsumeCorpse_Mass>
+      </itemsToDrop>
+    </royalAid>
+  </RoyalTitlePermitDef>
+
+  <RoyalTitlePermitDef ParentName="TM_RWoMRankFourPermit">
+    <defName>TM_Permit_AssassinGuild_Intelligence</defName>
+    <label>target intelligence</label>
+    <description>Ask the Guild for a report on the guards at an active contract site.</description>
+    <minTitle>TM_Title_AssassinGuild_4</minTitle>
+    <faction>TM_AssassinGuild</faction>
+    <workerClass>TorannMagic.Royalty.GuildIntelligencePermit</workerClass>
+  </RoyalTitlePermitDef>
+  <RoyalTitlePermitDef Name="TM_RWoMRankSixPermit" Abstract="True">
+    <permitPointCost>1</permitPointCost>
+    <cooldownDays>60</cooldownDays>
+    <uiPosition>(2,0)</uiPosition>
+    <royalAid>
+      <favorCost>8</favorCost>
+      <pawnCount>1</pawnCount>
+      <targetingRange>45</targetingRange>
+      <targetingRequireLOS>false</targetingRequireLOS>
+    </royalAid>
+  </RoyalTitlePermitDef>
+
+  <RoyalTitlePermitDef ParentName="TM_RWoMRankSixPermit">
+    <defName>TM_Permit_ArcaneFold_FieldHealer</defName>
+    <label>call field healer</label>
+    <description>Request a field healer by shuttle for three days. They can tend colonists and perform medical operations. Arrange for them to board the return shuttle.</description>
+    <minTitle>TM_Title_ArcaneFold_6</minTitle>
+    <faction>Seers</faction>
+    <workerClass>RoyalTitlePermitWorker_CallLaborers</workerClass>
+    <royalAid>
+      <pawnKindDef>TM_FoldFieldHealer</pawnKindDef>
+      <aidDurationDays>3</aidDurationDays>
+    </royalAid>
+  </RoyalTitlePermitDef>
+
+  <RoyalTitlePermitDef ParentName="TM_RWoMRankSixPermit">
+    <defName>TM_Permit_WarriorOrder_DefenseSquad</defName>
+    <label>call Order defenders</label>
+    <description>Call three knights of the Warrior Order to defend the colony.</description>
+    <minTitle>TM_Title_WarriorOrder_6</minTitle>
+    <faction>TM_WarriorOrder</faction>
+    <workerClass>RoyalTitlePermitWorker_CallAid</workerClass>
+    <royalAid>
+      <pawnKindDef>TM_OrderKnight</pawnKindDef>
+      <pawnCount>3</pawnCount>
+    </royalAid>
+  </RoyalTitlePermitDef>
+
+  <RoyalTitlePermitDef ParentName="TM_RWoMRankSixPermit">
+    <defName>TM_Permit_DarkCoven_BoundElemental</defName>
+    <label>bind an earth elemental</label>
+    <description>Invoke the Circle's seal to summon a lesser earth elemental. It guards the caller's colony for twelve hours.</description>
+    <minTitle>TM_Title_DarkCoven_6</minTitle>
+    <faction>TM_DarkCoven</faction>
+    <workerClass>TorannMagic.Royalty.BoundElementalPermit</workerClass>
+    <royalAid>
+      <pawnKindDef>TM_LesserEarth_Elemental</pawnKindDef>
+    </royalAid>
+  </RoyalTitlePermitDef>
+  <RoyalTitlePermitDef ParentName="TM_RWoMRankSixPermit">
+    <defName>TM_Permit_AssassinGuild_FieldScout</defName>
+    <label>call Guild scout</label>
+    <description>Call one scout while at an active Guild contract site. You can direct the scout to explore or fight for up to one day, until they leave the site, or until the contract ends.</description>
+    <minTitle>TM_Title_AssassinGuild_6</minTitle>
+    <faction>TM_AssassinGuild</faction>
+    <workerClass>TorannMagic.Royalty.GuildScoutPermit</workerClass>
+  </RoyalTitlePermitDef>
+  <RoyalTitlePermitDef Name="TM_RWoMRankEightPermit" Abstract="True">
+    <permitPointCost>1</permitPointCost>
+    <cooldownDays>60</cooldownDays>
+    <uiPosition>(3,0)</uiPosition>
+    <royalAid>
+      <favorCost>10</favorCost>
+    </royalAid>
+  </RoyalTitlePermitDef>
+
+  <RoyalTitlePermitDef ParentName="TM_RWoMRankEightPermit">
+    <defName>TM_Permit_ArcaneFold_ArchiveMarket</defName>
+    <label>open archive market</label>
+    <description>Request access to the Fold's restricted orbital catalogue. The trader stocks rare tomes, casting scrolls and magicyte. Pay for the goods in silver using the normal orbital trade system.</description>
+    <minTitle>TM_Title_ArcaneFold_8</minTitle>
+    <faction>Seers</faction>
+    <workerClass>TorannMagic.Royalty.ArchiveMarketPermit</workerClass>
+  </RoyalTitlePermitDef>
+
+  <RoyalTitlePermitDef ParentName="TM_RWoMRankEightPermit">
+    <defName>TM_Permit_WarriorOrder_CaravanEscort</defName>
+    <label>request caravan escort</label>
+    <description>Ask two knights to accompany your caravan to its current destination for up to seven days. They join you if the caravan is attacked and leave at the destination or if you change the route.</description>
+    <minTitle>TM_Title_WarriorOrder_8</minTitle>
+    <faction>TM_WarriorOrder</faction>
+    <workerClass>TorannMagic.Royalty.OrderEscortPermit</workerClass>
+    <usableOnWorldMap>true</usableOnWorldMap>
+  </RoyalTitlePermitDef>
+  <RoyalTitlePermitDef ParentName="TM_RWoMRankEightPermit">
+    <defName>TM_Permit_DarkCoven_Ritualist</defName>
+    <label>call Coven ritualist</label>
+    <description>Request an armed Coven spellcaster while on the map of an active Coven contract. The ritualist joins your expedition for one day or until you leave the site or finish the contract.</description>
+    <minTitle>TM_Title_DarkCoven_8</minTitle>
+    <faction>TM_DarkCoven</faction>
+    <workerClass>TorannMagic.Royalty.CovenRitualistPermit</workerClass>
+  </RoyalTitlePermitDef>
+
+  <RoyalTitlePermitDef ParentName="TM_RWoMRankEightPermit">
+    <defName>TM_Permit_AssassinGuild_Extraction</defName>
+    <label>call extraction shuttle</label>
+    <description>Call an unmarked shuttle to the map of an active Guild contract. Board your expedition and give the shuttle a destination using the regular launch controls.</description>
+    <minTitle>TM_Title_AssassinGuild_8</minTitle>
+    <faction>TM_AssassinGuild</faction>
+    <workerClass>TorannMagic.Royalty.GuildExtractionPermit</workerClass>
+  </RoyalTitlePermitDef>
+  <RoyalTitlePermitDef ParentName="TM_RWoMSupplyPermit" Name="TM_RWoMRankTenPermit" Abstract="True">
+    <uiPosition>(4,0)</uiPosition>
+    <cooldownDays>90</cooldownDays>
+    <royalAid>
+      <favorCost>15</favorCost>
+    </royalAid>
+  </RoyalTitlePermitDef>
+
+  <RoyalTitlePermitDef ParentName="TM_RWoMRankTenPermit">
+    <defName>TM_Permit_ArcaneFold_MasterTome</defName>
+    <label>commission a master tome</label>
+    <description>Choose one master tome from the restricted archive: Arcanist, Chronomancer or Enchanter.</description>
+    <minTitle>TM_Title_ArcaneFold_10</minTitle>
+    <faction>Seers</faction>
+    <workerClass>TorannMagic.Royalty.FactionDeliveryPermit</workerClass>
+    <modExtensions>
+      <li Class="TorannMagic.Royalty.PermitDeliveryChoices">
+        <items>
+          <li>TM_MasterTomeArcanist</li>
+          <li>TM_MasterTomeChronomancer</li>
+          <li>TM_MasterTomeEnchanter</li>
+        </items>
+      </li>
+    </modExtensions>
+  </RoyalTitlePermitDef>
+
+  <RoyalTitlePermitDef ParentName="TM_RWoMRankTenPermit">
+    <defName>TM_Permit_WarriorOrder_MarshalArmory</defName>
+    <label>commission Order equipment</label>
+    <description>Choose one piece from the grand marshal's armory: a thrumbo saber, a thrumbo bow or royal armor.</description>
+    <minTitle>TM_Title_WarriorOrder_10</minTitle>
+    <faction>TM_WarriorOrder</faction>
+    <workerClass>TorannMagic.Royalty.FactionDeliveryPermit</workerClass>
+    <modExtensions>
+      <li Class="TorannMagic.Royalty.PermitDeliveryChoices">
+        <items>
+          <li>TM_ThrumboSaber</li>
+          <li>TM_ThrumBow</li>
+          <li>RoyalArmor</li>
+        </items>
+      </li>
+    </modExtensions>
+  </RoyalTitlePermitDef>
+
+  <RoyalTitlePermitDef ParentName="TM_RWoMRankTenPermit">
+    <defName>TM_Permit_DarkCoven_RelicOfTheCircle</defName>
+    <label>claim a relic of the Circle</label>
+    <description>Choose one relic for concealed delivery: an Orb of Souls, a Necrotic Orb or the Ring of Malice.</description>
+    <minTitle>TM_Title_DarkCoven_10</minTitle>
+    <faction>TM_DarkCoven</faction>
+    <workerClass>TorannMagic.Royalty.SecretCachePermit</workerClass>
+    <modExtensions>
+      <li Class="TorannMagic.Royalty.PermitDeliveryChoices">
+        <items>
+          <li>TM_Artifact_OrbOfSouls</li>
+          <li>TM_Artifact_NecroticOrb</li>
+          <li>TM_Artifact_RingOfMalice</li>
+        </items>
+      </li>
+    </modExtensions>
+  </RoyalTitlePermitDef>
+  <RoyalTitlePermitDef ParentName="TM_RWoMRankTenPermit">
+    <defName>TM_Permit_AssassinGuild_OperationSquad</defName>
+    <label>hire a Guild squad</label>
+    <description>Hire a Guild stalker, a shadowmage and a spellblade for the current operation. They withdraw after a day, when the group leaves the site, or when the contract ends.</description>
+    <minTitle>TM_Title_AssassinGuild_10</minTitle>
+    <faction>TM_AssassinGuild</faction>
+    <workerClass>TorannMagic.Royalty.GuildOperationSquadPermit</workerClass>
+  </RoyalTitlePermitDef>
+</Defs>

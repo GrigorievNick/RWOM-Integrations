@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <SitePartDef>
+    <defName>TM_Royalty_FoldExpeditionCamp</defName>
+    <label>lost expedition camp</label>
+    <description>Two wounded researchers of the Arcane Fold are stranded here.</description>
+    <siteTexture>World/WorldObjects/Sites/GenericSite</siteTexture>
+    <gravShipsCanLandOn>true</gravShipsCanLandOn>
+  </SitePartDef>
+  <GenStepDef>
+    <defName>TM_Royalty_FoldExpeditionCamp</defName>
+    <linkWithSite>TM_Royalty_FoldExpeditionCamp</linkWithSite>
+    <order>1550</order>
+    <genStep Class="TorannMagic.Royalty.GenStep_FoldExpeditionCamp"><count>1</count><nearMapCenter>true</nearMapCenter></genStep>
+  </GenStepDef>
+</Defs>

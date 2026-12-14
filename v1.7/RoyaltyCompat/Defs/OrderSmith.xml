@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_Royalty_OrderForgedBlade</defName>
+    <label>commissioned Order blade</label>
+    <description>A newly forged blade commissioned by the Warrior Order. It must be delivered with its weaponsmith for inspection.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <graphicData><texPath>Things/Item/Equipment/WeaponMelee/LongSword</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <statBases><MarketValue>0</MarketValue><Mass>2</Mass><Flammability>0.1</Flammability></statBases>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_Royalty_OrderFieldForge</defName>
+    <label>Order field forge</label>
+    <description>A dedicated commission forge with a reserved steel billet. Take the Order's named weaponsmith here to use it.</description>
+    <thingClass>TorannMagic.Royalty.Building_OrderFieldForge</thingClass>
+    <graphicData><texPath>Things/Building/Production/TableSmithingFueled</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>(3.5,1.5)</drawSize></graphicData>
+    <size>(3,1)</size>
+    <passability>PassThroughOnly</passability>
+    <fillPercent>0.4</fillPercent>
+    <statBases><MaxHitPoints>180</MaxHitPoints><Flammability>0</Flammability></statBases>
+    <building><deconstructible>false</deconstructible><ai_chillDestination>false</ai_chillDestination></building>
+  </ThingDef>
+  <JobDef>
+    <defName>TM_Royalty_OrderForgeBlade</defName>
+    <driverClass>TorannMagic.Royalty.JobDriver_OrderForgeBlade</driverClass>
+    <reportString>forging the commissioned Order blade.</reportString>
+  </JobDef>
+  <SitePartDef>
+    <defName>TM_Royalty_OrderSmithSite</defName>
+    <label>Order field smithy</label>
+    <description>A remote forge reserved for the Warrior Order's weaponsmith.</description>
+    <siteTexture>World/WorldObjects/Sites/Outpost</siteTexture>
+    <gravShipsCanLandOn>true</gravShipsCanLandOn>
+  </SitePartDef>
+  <GenStepDef>
+    <defName>TM_Royalty_OrderSmithSite</defName>
+    <linkWithSite>TM_Royalty_OrderSmithSite</linkWithSite>
+    <order>1600</order>
+    <genStep Class="TorannMagic.Royalty.GenStep_OrderSmithSite"><count>1</count><nearMapCenter>true</nearMapCenter></genStep>
+  </GenStepDef>
+</Defs>

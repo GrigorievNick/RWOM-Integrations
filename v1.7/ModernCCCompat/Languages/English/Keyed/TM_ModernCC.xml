@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_MCE_SummaryHeader>A RimWorld of Magic</TM_MCE_SummaryHeader>
+  <TM_MCE_ModeBeta>Beta progression</TM_MCE_ModeBeta>
+  <TM_MCE_ModeClassic>Classic mode</TM_MCE_ModeClassic>
+  <TM_MCE_ManaAllergyWarn>Mana Allergy active: Magic classes are blocked</TM_MCE_ManaAllergyWarn>
+  <TM_MCE_OpenWiki>Grimoire Wiki</TM_MCE_OpenWiki>
+  <TM_MCE_ClearClass>Clear Class</TM_MCE_ClearClass>
+  <TM_MCE_QuickClassHeader>Quick Class Assignment (Undo/Redo supported)</TM_MCE_QuickClassHeader>
+  <TM_MCE_FilterAll>All</TM_MCE_FilterAll>
+  <TM_MCE_FilterMagic>Magic</TM_MCE_FilterMagic>
+  <TM_MCE_FilterMight>Might</TM_MCE_FilterMight>
+  <TM_MCE_TagVocation>Vocation</TM_MCE_TagVocation>
+  <TM_MCE_TagHybrid>Hybrid</TM_MCE_TagHybrid>
+  <TM_MCE_Blocked>Blocked</TM_MCE_Blocked>
+</LanguageData>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+<ThingDef ParentName="BuildingBase">
+    <defName>TM_Royalty_ElementalBinding</defName><label>elemental siphon</label>
+    <description>A ward siphoning power from a captive elemental. Undo the binding to free the elemental safely.</description>
+    <thingClass>TorannMagic.Royalty.Building_ElementalBinding</thingClass>
+    <graphicData><texPath>Items/small_circle</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>(3,3)</drawSize><color>(0.66,0.33,0.30)</color></graphicData>
+    <altitudeLayer>FloorEmplacement</altitudeLayer><drawerType>RealtimeOnly</drawerType><passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>160</MaxHitPoints><Flammability>0</Flammability></statBases>
+    <building><deconstructible>false</deconstructible><ai_chillDestination>false</ai_chillDestination><preventDeteriorationInside>true</preventDeteriorationInside></building>
+  </ThingDef>
+  <JobDef>
+    <defName>TM_Royalty_UnbindElemental</defName><driverClass>TorannMagic.Royalty.JobDriver_UnbindCovenElemental</driverClass>
+    <reportString>unbinding the captive earth elemental.</reportString>
+  </JobDef>
+  <SitePartDef>
+    <defName>TM_Royalty_GuildElementalPrison</defName><label>Guild elemental prison</label>
+    <description>A guarded Assassin Guild camp holds the siphon and its captive earth elemental.</description>
+    <siteTexture>World/WorldObjects/Sites/GenericSite</siteTexture><gravShipsCanLandOn>true</gravShipsCanLandOn>
+  </SitePartDef>
+  <GenStepDef>
+    <defName>TM_Royalty_GuildElementalPrison</defName><linkWithSite>TM_Royalty_GuildElementalPrison</linkWithSite><order>1600</order>
+    <genStep Class="TorannMagic.Royalty.GenStep_GuildElementalPrison"><count>1</count><nearMapCenter>true</nearMapCenter></genStep>
+  </GenStepDef>
+</Defs>

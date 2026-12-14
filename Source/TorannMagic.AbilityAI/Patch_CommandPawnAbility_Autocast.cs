@@ -50,7 +50,8 @@ namespace TorannMagic.Integrations.AbilityAICompat
             if (Event.current.type != EventType.Repaint) return;
             if (!AbilityAISettings.Enabled || !AbilityAISettings.PlayerAutocast) return;
             PawnAbility pawnAbility = __instance.pawnAbility;
-            Pawn pawn = pawnAbility?.AbilityUser?.Pawn;
+            if (pawnAbility == null) return;
+            Pawn pawn = pawnAbility.AbilityUser?.Pawn;
             TMBridgeAbilityDef bridge = VanillaBridgeSync.BridgeDefFor(pawnAbility.Def as TMAbilityDef);
             if (pawn == null || bridge == null || !bridge.HasModExtension<AbilityAIExtension>()) return;
             var mode = AbilityAIAutocast.HasAny(pawn)

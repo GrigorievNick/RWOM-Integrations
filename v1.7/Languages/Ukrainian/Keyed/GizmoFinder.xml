@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RWOMI_FinderUnavailable>Ці налаштування потребують Gizmo Finder із сумісним інтерфейсом пошуку.</RWOMI_FinderUnavailable>
+  <RWOMI_FinderDescription>Виберіть спосіб підпису кнопок заклять RWoM та додаткові назви, за якими може шукати Gizmo Finder.</RWOMI_FinderDescription>
+  <RWOMI_FinderLabel>Підписи кнопок заклять</RWOMI_FinderLabel>
+  <RWOMI_FinderMode_Original>Початкова назва кнопки</RWOMI_FinderMode_Original>
+  <RWOMI_FinderMode_SpellName>Назва закляття</RWOMI_FinderMode_SpellName>
+  <RWOMI_FinderMode_SpellNameAndId>Назва закляття + внутрішній ID</RWOMI_FinderMode_SpellNameAndId>
+  <RWOMI_FinderSpellNames>Додатково шукати за назвою закляття</RWOMI_FinderSpellNames>
+  <RWOMI_FinderDefNames>Додатково шукати за внутрішнім ID</RWOMI_FinderDefNames>
+  <RWOMI_FinderSearchNote>Відображувана та початкова назви кнопок залишаються доступними для пошуку. Ці налаштування впливають лише на наявні кнопки заклять RWoM і не надають нових здібностей.</RWOMI_FinderSearchNote>
+</LanguageData>

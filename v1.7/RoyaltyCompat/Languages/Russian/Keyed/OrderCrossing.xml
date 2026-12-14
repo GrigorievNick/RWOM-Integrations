@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_CrossingSecured>переправа под контролем Ордена</TM_Royalty_CrossingSecured>
+  <TM_Royalty_CrossingReachedLabel>Переправа Ордена</TM_Royalty_CrossingReachedLabel>
+  <TM_Royalty_CrossingReached>Удерживайте западный берег у знамени. Время засчитывается, пока рядом со знаменем стоит хотя бы один колонист.</TM_Royalty_CrossingReached>
+  <TM_Royalty_CrossingAssaultLabel>Гильдия штурмует переправу</TM_Royalty_CrossingAssaultLabel>
+  <TM_Royalty_CrossingAssault>Гильдия убийц достигла восточного берега. Её бойцы попытаются перейти мост и уничтожить знамя.</TM_Royalty_CrossingAssault>
+  <TM_Royalty_CrossingReliefLabel>К переправе прибыло подкрепление Ордена</TM_Royalty_CrossingReliefLabel>
+  <TM_Royalty_CrossingRelief>Переправа удержана. Теперь мост охраняет отряд Ордена воинов.</TM_Royalty_CrossingRelief>
+  <TM_Royalty_CrossingProgress>Время удержания: {0} из 4 ч.</TM_Royalty_CrossingProgress>
+</LanguageData>

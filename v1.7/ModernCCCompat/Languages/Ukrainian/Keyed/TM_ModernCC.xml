@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_MCE_Blocked>Заблоковано</TM_MCE_Blocked>
+  <TM_MCE_ClearClass>Скинути клас</TM_MCE_ClearClass>
+  <TM_MCE_FilterAll>Усі</TM_MCE_FilterAll>
+  <TM_MCE_FilterMagic>Магія</TM_MCE_FilterMagic>
+  <TM_MCE_FilterMight>Міць</TM_MCE_FilterMight>
+  <TM_MCE_ManaAllergyWarn>Активна алергія на ману: магічні класи заблоковано</TM_MCE_ManaAllergyWarn>
+  <TM_MCE_ModeBeta>Бета-прогресія</TM_MCE_ModeBeta>
+  <TM_MCE_ModeClassic>Класичний режим</TM_MCE_ModeClassic>
+  <TM_MCE_OpenWiki>Енциклопедія гримуара</TM_MCE_OpenWiki>
+  <TM_MCE_QuickClassHeader>Швидке призначення класу (підтримує Скасувати / Повторити)</TM_MCE_QuickClassHeader>
+  <TM_MCE_SummaryHeader>Світ магії (A RimWorld of Magic)</TM_MCE_SummaryHeader>
+  <TM_MCE_TagHybrid>Гібрид</TM_MCE_TagHybrid>
+  <TM_MCE_TagVocation>Покликання</TM_MCE_TagVocation>
+</LanguageData>

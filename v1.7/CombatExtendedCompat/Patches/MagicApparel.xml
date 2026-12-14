@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!--CE's bundled RWoM patch covers the older hats, robes and armor. Match those roles for the remaining garments and physical bracers.-->
+  <Operation Class="PatchOperationRemove">
+    <xpath>Defs/ThingDef[defName="TM_MantleOfProtection" or defName="TM_DiscipleRobe" or defName="TM_Necromancer_Body" or defName="TM_DragonSlayer" or defName="TM_DiscipleHood" or defName="TM_HoodOfProtection" or defName="TM_Necromancer_Hood" or defName="TM_Necromancer_Mask" or defName="TM_SagesMask" or defName="TM_DreamcatcherCoronet" or defName="TM_Artifact_BracersOfDefense" or defName="TM_Artifact_BracersOfDeflection"]/statBases/*[self::StuffEffectMultiplierArmor or self::ArmorRating_Sharp or self::ArmorRating_Blunt or self::Bulk or self::WornBulk]</xpath>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="TM_MantleOfProtection"]/statBases</xpath>
+    <value>
+      <Bulk>10</Bulk>
+      <WornBulk>2</WornBulk>
+      <StuffEffectMultiplierArmor>3.5</StuffEffectMultiplierArmor>
+      <ArmorRating_Sharp>0.4</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.6</ArmorRating_Blunt>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="TM_DiscipleRobe"]/statBases</xpath>
+    <value>
+      <Bulk>20</Bulk>
+      <WornBulk>5</WornBulk>
+      <StuffEffectMultiplierArmor>7</StuffEffectMultiplierArmor>
+      <ArmorRating_Sharp>0.3</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.25</ArmorRating_Blunt>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="TM_Necromancer_Body"]/statBases</xpath>
+    <value>
+      <Bulk>20</Bulk>
+      <WornBulk>5</WornBulk>
+      <StuffEffectMultiplierArmor>8</StuffEffectMultiplierArmor>
+      <ArmorRating_Sharp>0.4</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.35</ArmorRating_Blunt>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="TM_DragonSlayer"]/statBases</xpath>
+    <value>
+      <Bulk>110</Bulk>
+      <WornBulk>12</WornBulk>
+      <StuffEffectMultiplierArmor>3.6</StuffEffectMultiplierArmor>
+      <ArmorRating_Sharp>0.35</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.5</ArmorRating_Blunt>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="TM_DiscipleHood"]/statBases</xpath>
+    <value>
+      <Bulk>3</Bulk>
+      <WornBulk>0</WornBulk>
+      <StuffEffectMultiplierArmor>2.5</StuffEffectMultiplierArmor>
+      <ArmorRating_Sharp>0.18</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.15</ArmorRating_Blunt>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="TM_HoodOfProtection"]/statBases</xpath>
+    <value>
+      <Bulk>3</Bulk>
+      <WornBulk>0</WornBulk>
+      <StuffEffectMultiplierArmor>2.75</StuffEffectMultiplierArmor>
+      <ArmorRating_Sharp>0.18</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.2</ArmorRating_Blunt>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="TM_Necromancer_Hood"]/statBases</xpath>
+    <value>
+      <Bulk>5</Bulk>
+      <WornBulk>0.5</WornBulk>
+      <StuffEffectMultiplierArmor>3.25</StuffEffectMultiplierArmor>
+      <ArmorRating_Sharp>0.3</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.22</ArmorRating_Blunt>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="TM_Necromancer_Mask"]/statBases</xpath>
+    <value>
+      <Bulk>4</Bulk>
+      <WornBulk>0.4</WornBulk>
+      <StuffEffectMultiplierArmor>2.5</StuffEffectMultiplierArmor>
+      <ArmorRating_Sharp>0.18</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.15</ArmorRating_Blunt>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="TM_SagesMask"]/statBases</xpath>
+    <value>
+      <Bulk>4</Bulk>
+      <WornBulk>0.3</WornBulk>
+      <StuffEffectMultiplierArmor>3.25</StuffEffectMultiplierArmor>
+      <ArmorRating_Sharp>0.32</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.22</ArmorRating_Blunt>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="TM_DreamcatcherCoronet"]/statBases</xpath>
+    <value>
+      <Bulk>4</Bulk>
+      <WornBulk>0.4</WornBulk>
+      <StuffEffectMultiplierArmor>4.5</StuffEffectMultiplierArmor>
+      <ArmorRating_Sharp>0.65</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.45</ArmorRating_Blunt>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="TM_Artifact_BracersOfDefense"]/statBases</xpath>
+    <value>
+      <Bulk>2</Bulk>
+      <WornBulk>0.4</WornBulk>
+      <StuffEffectMultiplierArmor>1.5</StuffEffectMultiplierArmor>
+      <ArmorRating_Sharp>0.25</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.4</ArmorRating_Blunt>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="TM_Artifact_BracersOfDeflection"]/statBases</xpath>
+    <value>
+      <Bulk>2</Bulk>
+      <WornBulk>0.4</WornBulk>
+      <StuffEffectMultiplierArmor>1.25</StuffEffectMultiplierArmor>
+      <ArmorRating_Sharp>0.2</ArmorRating_Sharp>
+      <ArmorRating_Blunt>0.3</ArmorRating_Blunt>
+    </value>
+  </Operation>
+  <!-- CE's bundled patch supplies Demonhide's armor. Use the same per-unit bulk as its other hides. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="TM_Demonhide"]/statBases</xpath>
+    <value><Bulk>0.05</Bulk></value>
+  </Operation>
+</Patch>

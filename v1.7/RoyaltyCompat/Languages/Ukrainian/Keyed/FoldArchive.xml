@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_ArchiveArrived>Згин доставив архівну шафу. Перша хвиля Ковену очікується приблизно за чотири години. Збережіть шафу цілою та відбийте обидві хвилі.</TM_Royalty_ArchiveArrived>
+  <TM_Royalty_ArchiveArrivedLabel>Архів Згину прибув</TM_Royalty_ArchiveArrivedLabel>
+  <TM_Royalty_ArchiveAssault>Прибула хвиля {0} із {1}. Бійці Ковену намагаються знищити архівну шафу Згину.</TM_Royalty_ArchiveAssault>
+  <TM_Royalty_ArchiveAssaultLabel>Штурм архіву Ковеном</TM_Royalty_ArchiveAssaultLabel>
+</LanguageData>

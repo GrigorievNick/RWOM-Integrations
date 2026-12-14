@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+<TM_Royalty_RecordsCollapseLabel>Чары архива рушатся</TM_Royalty_RecordsCollapseLabel>
+  <TM_Royalty_RecordsCollapse>Чары вспыхнут через шесть часов. Увезите все подлинники с этой карты до истечения срока.</TM_Royalty_RecordsCollapse>
+  <TM_Royalty_RecordsDelivered>Доставлено записей из архива: {0}/{1}.</TM_Royalty_RecordsDelivered>
+</LanguageData>

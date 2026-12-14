@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_FoldSurveyNeedsEscort>requer um marco acessível e uma escolta apta neste mapa</TM_Royalty_FoldSurveyNeedsEscort>
+  <TM_Royalty_FoldSurveyRecorded>{0} registou as runas. Escolte o investigador de regresso à colónia que aceitou o contrato.</TM_Royalty_FoldSurveyRecorded>
+  <TM_Royalty_FoldSurveyResearcherOnly>apenas {0} pode recolher os registos</TM_Royalty_FoldSurveyResearcherOnly>
+  <TM_Royalty_FoldSurveyStudy>Registar as runas</TM_Royalty_FoldSurveyStudy>
+</LanguageData>

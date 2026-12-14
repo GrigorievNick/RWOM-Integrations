@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RWOMI_WeaponTitle>Суперсолдат: специализации оружия</RWOMI_WeaponTitle>
+  <RWOMI_WeaponSettingsDescription>Настройте совместимость отдельных видов дальнобойного оружия со специализациями и сравните усиления по определениям. Оружейные моды и Gizmo Finder не требуются.</RWOMI_WeaponSettingsDescription>
+  <RWOMI_WeaponOpen>Совместимость оружия и симулятор усилений</RWOMI_WeaponOpen>
+  <RWOMI_WeaponOpenTip>Открыть каталог оружия с поиском, настройками категорий и безопасным предпросмотром усилений. Изменения категорий сразу сохраняются в настройках мода, не меняют XML и не выдают навыки.</RWOMI_WeaponOpenTip>
+  <RWOMI_WeaponWindowDescription>Выберите оружие слева. Категории сохраняются сразу; школа, мощь и выбор атаки используются только в симуляции.</RWOMI_WeaponWindowDescription>
+  <RWOMI_WeaponCloseTip>Закрыть окно. Изменения категорий уже сохранены; настройки симуляции не меняют пешек и предметы.</RWOMI_WeaponCloseTip>
+  <RWOMI_WeaponSearch>Поиск оружия</RWOMI_WeaponSearch>
+  <RWOMI_WeaponSearchTip>Поиск по переведённому названию оружия, внутреннему defName, названию мода или идентификатору пакета. Можно сочетать с фильтром мода ниже.</RWOMI_WeaponSearchTip>
+  <RWOMI_WeaponAllMods>Все моды</RWOMI_WeaponAllMods>
+  <RWOMI_WeaponMod>Мод</RWOMI_WeaponMod>
+  <RWOMI_WeaponModTip>Показать оружие одного исходного мода. Пункт «Все моды» снимает этот фильтр, не очищая поисковую строку.</RWOMI_WeaponModTip>
+  <RWOMI_WeaponCount>Найдено оружия: {0}</RWOMI_WeaponCount>
+  <RWOMI_WeaponListTip>Прокрутите список дальнобойного оружия. Выберите определение для просмотра категории и прогноза.</RWOMI_WeaponListTip>
+  <RWOMI_WeaponNoResults>Совпадений нет. Очистите поиск или выберите «Все моды».</RWOMI_WeaponNoResults>
+  <RWOMI_WeaponSelectTip>Выбрать это определение. Предмет не создаётся и не экипируется.</RWOMI_WeaponSelectTip>
+  <RWOMI_WeaponNoSelection>Выберите дальнобойное оружие в списке. Если список пуст, очистите поиск или фильтр мода.</RWOMI_WeaponNoSelection>
+  <RWOMI_WeaponDetailsTip>Прокрутите панель, чтобы увидеть настройки категории, управление симуляцией, все строки сравнения и ограничения прогноза.</RWOMI_WeaponDetailsTip>
+  <RWOMI_WeaponMultiplayerLocked>Сетевая сессия: изменение и сброс категорий заблокированы; поиск и симуляция доступны. До начала игры все участники должны задать одинаковые категории. Эти настройки автоматически не синхронизируются.</RWOMI_WeaponMultiplayerLocked>
+  <RWOMI_WeaponMultiplayerNote>Сетевая игра: до начала сессии задайте одинаковые категории у всех участников. Эти настройки автоматически не синхронизируются; во время сессии их изменение заблокировано.</RWOMI_WeaponMultiplayerNote>
+  <RWOMI_WeaponCategory>Категория специализации</RWOMI_WeaponCategory>
+  <RWOMI_WeaponRecognized>Совместимые школы по текущим правилам: {0}</RWOMI_WeaponRecognized>
+  <RWOMI_WeaponUnrecognized>нет</RWOMI_WeaponUnrecognized>
+  <RWOMI_WeaponCategoryTip>Меняет только совместимость этого оружия со специализациями и сразу сохраняет настройку. «Авто» использует действующие правила имён, XML и wildcard; явная категория исключает остальные. «Отключено» исключает бонусы этих специализаций, но не само оружие. Школа и ранг мощи не выдаются.</RWOMI_WeaponCategoryTip>
+  <RWOMI_WeaponCategory_Auto>Авто (исходные правила)</RWOMI_WeaponCategory_Auto>
+  <RWOMI_WeaponCategory_Disabled>Отключено</RWOMI_WeaponCategory_Disabled>
+  <RWOMI_WeaponCategory_Pistol>Пистолет</RWOMI_WeaponCategory_Pistol>
+  <RWOMI_WeaponCategory_Rifle>Винтовка</RWOMI_WeaponCategory_Rifle>
+  <RWOMI_WeaponCategory_Shotgun>Дробовик</RWOMI_WeaponCategory_Shotgun>
+  <RWOMI_WeaponCategoryTip_Auto>Удалить переопределение и использовать исходные правила названий, XML-категорий и wildcard. Специализация не выдаётся.</RWOMI_WeaponCategoryTip_Auto>
+  <RWOMI_WeaponCategoryTip_Disabled>Исключить оружие из совместимости с пистолетной, винтовочной и дробовиковой специализациями. Сам предмет не отключается и не удаляется.</RWOMI_WeaponCategoryTip_Disabled>
+  <RWOMI_WeaponCategoryTip_Pistol>Считать оружие только пистолетом для совместимости со специализацией; эта настройка важнее правил имён и XML.</RWOMI_WeaponCategoryTip_Pistol>
+  <RWOMI_WeaponCategoryTip_Rifle>Считать оружие только винтовкой для совместимости со специализацией; эта настройка важнее правил имён и XML.</RWOMI_WeaponCategoryTip_Rifle>
+  <RWOMI_WeaponCategoryTip_Shotgun>Считать оружие только дробовиком для совместимости со специализацией; эта настройка важнее правил имён и XML.</RWOMI_WeaponCategoryTip_Shotgun>
+  <RWOMI_WeaponResetSelected>Сбросить выбранное оружие на «Авто»</RWOMI_WeaponResetSelected>
+  <RWOMI_WeaponResetSelectedTip>Удалить только переопределение выбранного оружия и сразу сохранить. Восстанавливаются исходные правила определения категории.</RWOMI_WeaponResetSelectedTip>
+  <RWOMI_WeaponResetAll>Сбросить все категории оружия…</RWOMI_WeaponResetAll>
+  <RWOMI_WeaponResetAllTip>Запросить подтверждение, затем удалить все сохранённые переопределения, включая записи отсутствующих сейчас модов. Поиск и параметры симуляции не являются настройками категорий.</RWOMI_WeaponResetAllTip>
+  <RWOMI_WeaponResetAllConfirm>Сбросить ВСЕ категории специализаций оружия на «Авто»? Будут удалены и скрытые фильтрами записи, и записи отсутствующих сейчас модов. Восстановятся исходные правила категорий. Навыки и ранги не изменятся.</RWOMI_WeaponResetAllConfirm>
+  <RWOMI_WeaponSimulator>Симулятор усилений</RWOMI_WeaponSimulator>
+  <RWOMI_WeaponSchool>Школа для симуляции</RWOMI_WeaponSchool>
+  <RWOMI_WeaponSchoolTip>Выберите школу только для прогноза. Реальному владельцу всё ещё нужна соответствующая изученная специализация с выбранным рангом мощи. Школа пешки не изучается и не переключается.</RWOMI_WeaponSchoolTip>
+  <RWOMI_WeaponSchool_TM_PistolSpec>Специализация на пистолетах</RWOMI_WeaponSchool_TM_PistolSpec>
+  <RWOMI_WeaponSchool_TM_RifleSpec>Специализация на винтовках</RWOMI_WeaponSchool_TM_RifleSpec>
+  <RWOMI_WeaponSchool_TM_ShotgunSpec>Специализация на дробовиках</RWOMI_WeaponSchool_TM_ShotgunSpec>
+  <RWOMI_WeaponPower>Мощь для симуляции: {0} / {1}</RWOMI_WeaponPower>
+  <RWOMI_WeaponPowerTip>Выберите ранг от нуля до действующего максимума мощи выбранной школы. При нуле усиления нет. Это только прогноз, а не изменение пешки или изученного ранга.</RWOMI_WeaponPowerTip>
+  <RWOMI_WeaponNoVerb>Нет определения дальней атаки</RWOMI_WeaponNoVerb>
+  <RWOMI_WeaponVerbName>Атака {0}: {1}</RWOMI_WeaponVerbName>
+  <RWOMI_WeaponVerbTip>Выберите определение дальней атаки для прогноза. Номера соответствуют исходным индексам в определении оружия. Сравнивается одна атака за раз; стрельба не симулируется.</RWOMI_WeaponVerbTip>
+  <RWOMI_WeaponReason_None>Для выбранных параметров нет поддерживаемого прогноза усиления.</RWOMI_WeaponReason_None>
+  <RWOMI_WeaponReason_Disabled>Совместимость этого оружия со специализациями отключена. Бонусы этих специализаций не применяются; значения не меняются.</RWOMI_WeaponReason_Disabled>
+  <RWOMI_WeaponReason_Mismatch>По текущим правилам категорий оружие не соответствует выбранной школе. Значения не меняются.</RWOMI_WeaponReason_Mismatch>
+  <RWOMI_WeaponReason_RankZero>Мощь равна нулю. Усиления нет; значения не меняются.</RWOMI_WeaponReason_RankZero>
+  <RWOMI_WeaponReason_Unsupported>Прогноз недоступен для нестандартной или неподдерживаемой механики атаки. Прочерк означает неизвестное значение, а не отсутствие бонуса: реальные бонусы характеристик всё ещё могут действовать. Проверьте поведение оружейного мода в игре.</RWOMI_WeaponReason_Unsupported>
+  <RWOMI_WeaponReason_Eligible>Оружие совместимо с выбранной школой. Усиленные значения предполагают, что реальный владелец изучил эту специализацию с выбранным рангом мощи; настройки её не выдают.</RWOMI_WeaponReason_Eligible>
+  <RWOMI_WeaponParameter>Параметр</RWOMI_WeaponParameter>
+  <RWOMI_WeaponBaseline>Без усиления</RWOMI_WeaponBaseline>
+  <RWOMI_WeaponEnhanced>С усилением</RWOMI_WeaponEnhanced>
+  <RWOMI_WeaponDelta>Разница</RWOMI_WeaponDelta>
+  <RWOMI_WeaponStat_Damage>Множитель урона (×)</RWOMI_WeaponStat_Damage>
+  <RWOMI_WeaponStat_Cooldown>Перезарядка (с; меньше — лучше)</RWOMI_WeaponStat_Cooldown>
+  <RWOMI_WeaponStat_Touch>Точность в упор (%)</RWOMI_WeaponStat_Touch>
+  <RWOMI_WeaponStat_Short>Точность вблизи (%)</RWOMI_WeaponStat_Short>
+  <RWOMI_WeaponStat_Medium>Точность на средней дистанции (%)</RWOMI_WeaponStat_Medium>
+  <RWOMI_WeaponStat_Long>Точность вдали (%)</RWOMI_WeaponStat_Long>
+  <RWOMI_WeaponStat_Range>Дальность (клетки)</RWOMI_WeaponStat_Range>
+  <RWOMI_WeaponStat_Warmup>Подготовка (с; меньше — лучше)</RWOMI_WeaponStat_Warmup>
+  <RWOMI_WeaponStat_Burst>Выстрелов в очереди</RWOMI_WeaponStat_Burst>
+  <RWOMI_WeaponStat_Interval>Интервал очереди (тики; меньше — лучше)</RWOMI_WeaponStat_Interval>
+  <RWOMI_WeaponLowerBetter>Меньше — лучше. Отрицательная разница означает сокращение задержки.</RWOMI_WeaponLowerBetter>
+  <RWOMI_WeaponHigherBetter>Большее значение означает увеличение этого параметра. Итог боя зависит от оружия и ситуации.</RWOMI_WeaponHigherBetter>
+  <RWOMI_WeaponComparisonTip>Исходное определение / усиление по общей формуле / усиленное минус исходное. На экране числа округлены, расчёт использует исходную точность. Неизвестные нестандартные прогнозы отмечены прочерком, а не доказательством отсутствия бонуса.</RWOMI_WeaponComparisonTip>
+  <RWOMI_WeaponUnitsNote>Время: секунды для подготовки и перезарядки, тики для интервала очереди (60 тиков = 1 с). Дальность: клетки. Разница точности: процентные пункты (п. п.). Урон показан множителем, а не уроном снаряда.</RWOMI_WeaponUnitsNote>
+  <RWOMI_WeaponUnit_PercentagePoints> п. п.</RWOMI_WeaponUnit_PercentagePoints>
+  <RWOMI_WeaponUnit_Percent>%</RWOMI_WeaponUnit_Percent>
+  <RWOMI_WeaponUnit_Multiplier>×</RWOMI_WeaponUnit_Multiplier>
+  <RWOMI_WeaponRoundedBurst>На этом ранге рассчитанное изменение очереди округляется до того же целого числа выстрелов.</RWOMI_WeaponRoundedBurst>
+  <RWOMI_WeaponRoundedInterval>На этом ранге рассчитанное изменение интервала очереди округляется до того же целого числа тиков.</RWOMI_WeaponRoundedInterval>
+  <RWOMI_WeaponForecast>Прогноз по определению оружия, а не боевой урон конкретной пешки. Используется та же формула усиления, что в игре, без создания оружия и стрельбы. Качество, материал, эффекты пешки и цели, другие модификаторы и нестандартная механика сторонних модов этим сравнением не гарантируются. Симуляция не меняет пешек, предметы, ресурсы, случайное состояние и данные сохранения.</RWOMI_WeaponForecast>
+  <RWOMI_FinderLabelTip>Выберите подписи существующих кнопок заклинаний RWoM. Исходные названия остаются доступны для поиска; способности не выдаются.</RWOMI_FinderLabelTip>
+  <RWOMI_FinderSpellNamesTip>Разрешить Gizmo Finder искать по переведённому названию заклинания вдобавок к исходной и отображаемой подписи кнопки.</RWOMI_FinderSpellNamesTip>
+  <RWOMI_FinderDefNamesTip>Разрешить Gizmo Finder искать по внутреннему defName заклинания, чтобы находить определения и определять их моды.</RWOMI_FinderDefNamesTip>
+</LanguageData>

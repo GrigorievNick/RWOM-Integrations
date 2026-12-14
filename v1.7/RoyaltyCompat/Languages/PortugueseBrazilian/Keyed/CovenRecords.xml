@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_RecordsCollapse>Os selos protetores entrarão em ignição em seis horas. Retire todos os registros originais deste mapa antes disso.</TM_Royalty_RecordsCollapse>
+  <TM_Royalty_RecordsCollapseLabel>Os selos do arquivo estão colapsando</TM_Royalty_RecordsCollapseLabel>
+  <TM_Royalty_RecordsDelivered>Registros do arquivo entregues: {0}/{1}.</TM_Royalty_RecordsDelivered>
+</LanguageData>

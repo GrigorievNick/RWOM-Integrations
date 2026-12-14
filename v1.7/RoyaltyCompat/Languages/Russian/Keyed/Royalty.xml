@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_CacheNoLandingSpot>Рядом с вызывающей пешкой нет открытого места для доставки тайника.</TM_Royalty_CacheNoLandingSpot>
+  <TM_Royalty_OathInvitationTitle>Тайное приглашение</TM_Royalty_OathInvitationTitle>
+  <TM_Royalty_OathInvitationDesc>Посланник фракции «{FACTION_name}» оставил указания для тайной встречи. Если кто-то из колонистов хочет принести присягу и получить первый титул, отправьте караван в течение шести дней. Место встречи могло быть раскрыто.</TM_Royalty_OathInvitationDesc>
+  <TM_Royalty_OathVisit>Отправиться на тайную встречу</TM_Royalty_OathVisit>
+  <TM_Royalty_OathAmbushTitle>Засада на месте встречи</TM_Royalty_OathAmbushTitle>
+  <TM_Royalty_OathAmbushDesc>Фракция «{RIVAL_name}» узнала о встрече. Защитите посланника и прогоните или обезвредьте нападающих. Когда посланник будет в безопасности, можно принести присягу.</TM_Royalty_OathAmbushDesc>
+  <TM_Royalty_OathChoiceTitle>Тайная присяга</TM_Royalty_OathChoiceTitle>
+  <TM_Royalty_OathChoiceDesc>Посланник фракции «{FACTION_name}» готов принять присягу одного колониста. Титул будет принадлежать ему лично. Отношения фракции с колонией учитываются отдельно.</TM_Royalty_OathChoiceDesc>
+  <TM_Royalty_OathSwear>Принести присягу ({PAWN_labelShort})</TM_Royalty_OathSwear>
+  <TM_Royalty_OathDecline>Уйти без присяги</TM_Royalty_OathDecline>
+  <TM_Royalty_OathFailed>Тайная встреча завершилась без присяги.</TM_Royalty_OathFailed>
+  <TM_Royalty_IntelligenceNoTarget>У действующих контрактов Гильдии нет места для разведки.</TM_Royalty_IntelligenceNoTarget>
+  <TM_Royalty_IntelligenceTitle>Донесение разведки Гильдии</TM_Royalty_IntelligenceTitle>
+  <TM_Royalty_IntelligenceReport>Цель: {0}\nОхрана: {1}\n\n{2}</TM_Royalty_IntelligenceReport>
+  <TM_Royalty_IntelligenceEstimate>Оценка сил охраны: {0} очков угрозы. Вероятный состав: {1}.</TM_Royalty_IntelligenceEstimate>
+  <TM_Royalty_IntelligenceCount>Боеспособных защитников на месте: {0}. Замеченные бойцы: {1}.</TM_Royalty_IntelligenceCount>
+  <TM_Royalty_ElementalNoRoom>Рядом с призывающим нет места для элементаля.</TM_Royalty_ElementalNoRoom>
+  <TM_Royalty_ElementalArrived>Связанный элементаль Круга будет защищать колонию двенадцать часов.</TM_Royalty_ElementalArrived>
+  <TM_Royalty_FieldSpecialistNoContract>Вызов доступен на месте действующего контракта этой фракции, если в вылазке ещё нет специалиста.</TM_Royalty_FieldSpecialistNoContract>
+  <TM_Royalty_ScoutArrivedTitle>Разведчик Гильдии на месте</TM_Royalty_ScoutArrivedTitle>
+  <TM_Royalty_ScoutArrivedText>Разведчик Гильдии присоединился к вылазке. Он уйдёт через сутки, при уходе с карты задания или после завершения контракта.</TM_Royalty_ScoutArrivedText>
+  <TM_Royalty_ScoutWithdrew>Разведчик Гильдии покинул вылазку.</TM_Royalty_ScoutWithdrew>
+  <TM_Royalty_EscortNeedsRoute>Орден сопровождает караваны с заданным маршрутом. Вызов доступен, если караван ещё без охраны и Орден не враждует с колонией.</TM_Royalty_EscortNeedsRoute>
+  <TM_Royalty_EscortJoined>К каравану присоединились два рыцаря Ордена.</TM_Royalty_EscortJoined>
+  <TM_Royalty_EscortDeparted>Рыцари Ордена завершили сопровождение каравана.</TM_Royalty_EscortDeparted>
+  <TM_Royalty_ArchiveMarketOpen>Связаться с текущим торговцем архива</TM_Royalty_ArchiveMarketOpen>
+  <TM_Royalty_ArchiveMarketRestricted>Доступ к орбитальному архиву есть только у колониста с привилегией Сгиба.</TM_Royalty_ArchiveMarketRestricted>
+  <TM_Royalty_RitualistArrivedTitle>Ритуалист Ковена на месте</TM_Royalty_RitualistArrivedTitle>
+  <TM_Royalty_RitualistArrivedText>Ритуалист Ковена присоединился к вылазке. Он уйдёт через сутки, при уходе с карты задания или после завершения контракта.</TM_Royalty_RitualistArrivedText>
+  <TM_Royalty_RitualistWithdrew>Ритуалист Ковена покинул вылазку.</TM_Royalty_RitualistWithdrew>
+  <TM_Royalty_ExtractionNoContract>Гильдия может эвакуировать группу с места действующего контракта на поверхности планеты.</TM_Royalty_ExtractionNoContract>
+  <TM_Royalty_ExtractionNoLanding>Рядом с вызывающим нет подходящей площадки для шаттла.</TM_Royalty_ExtractionNoLanding>
+  <TM_Royalty_ExtractionDispatched>Гильдия выслала шаттл без опознавательных знаков.</TM_Royalty_ExtractionDispatched>
+  <TM_Royalty_GuildSquadArrivedTitle>Отряд Гильдии на месте</TM_Royalty_GuildSquadArrivedTitle>
+  <TM_Royalty_GuildSquadArrivedText>Трое бойцов присоединились к операции. Отряд уйдёт через сутки, при выходе с карты или после завершения контракта.</TM_Royalty_GuildSquadArrivedText>
+  <TM_Royalty_GuildSquadWithdrew>Отряд Гильдии покинул операцию.</TM_Royalty_GuildSquadWithdrew>
+  <TM_Royalty_OrderBannerCampSecured>Охрана лагеря Гильдии обезврежена. Теперь знамя можно вернуть Ордену.</TM_Royalty_OrderBannerCampSecured>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_OrderForgedBlade.label>騎士団の特注刀剣</TM_Royalty_OrderForgedBlade.label>
+  <TM_Royalty_OrderForgedBlade.description>戦士騎士団の依頼で新たに鍛え上げられた刀剣です。検収のため、鍛えた刀鍛冶と共に送り届ける必要があります。</TM_Royalty_OrderForgedBlade.description>
+  <TM_Royalty_OrderFieldForge.label>騎士団の野戦鍛冶炉</TM_Royalty_OrderFieldForge.label>
+  <TM_Royalty_OrderFieldForge.description>専用のスチール地金が用意された特注鍛造炉です。騎士団から派遣された指定の刀鍛冶をここへ連れて来て使用させてください。</TM_Royalty_OrderFieldForge.description>
+</LanguageData>

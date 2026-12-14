@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_CrossingAssault>El Gremio de Asesinos ha llegado a la orilla oriental. Sus asaltantes intentarán cruzar el puente y destruir el estandarte.</TM_Royalty_CrossingAssault>
+  <TM_Royalty_CrossingAssaultLabel>El Gremio ataca el paso</TM_Royalty_CrossingAssaultLabel>
+  <TM_Royalty_CrossingProgress>Tiempo mantenido: {0} de 4 horas.</TM_Royalty_CrossingProgress>
+  <TM_Royalty_CrossingReached>Mantén la orilla occidental alrededor del estandarte. Solo cuenta hacia las cuatro horas el tiempo en que haya un colono en pie cerca del estandarte.</TM_Royalty_CrossingReached>
+  <TM_Royalty_CrossingReachedLabel>El paso de la Orden</TM_Royalty_CrossingReachedLabel>
+  <TM_Royalty_CrossingRelief>El paso ha resistido. El destacamento de relevo de la Orden de Guerreros custodia ahora el puente.</TM_Royalty_CrossingRelief>
+  <TM_Royalty_CrossingReliefLabel>Refuerzos de la Orden en el paso</TM_Royalty_CrossingReliefLabel>
+  <TM_Royalty_CrossingSecured>paso asegurado por la Orden</TM_Royalty_CrossingSecured>
+</LanguageData>

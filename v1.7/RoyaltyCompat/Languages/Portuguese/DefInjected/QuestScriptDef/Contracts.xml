@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_DarkCovenRitualSupplies.questNameRules.rulesStrings>
+    <li>questName->Reagentes para o Círculo</li>
+  </TM_Royalty_DarkCovenRitualSupplies.questNameRules.rulesStrings>
+  <TM_Royalty_DarkCovenRitualSupplies.questDescriptionRules.rulesStrings>
+    <li>questDescription->O Coven Sombrio precisa de 60 de magicite bruta para um ritual. Se aceitar o contrato, uma nave sem insígnias aterrará no seu povoado. Carregue a magicite e envie-a no prazo de dois dias. Apenas um membro juramentado do Círculo pode assinar pela colónia.</li>
+  </TM_Royalty_DarkCovenRitualSupplies.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderWoundedEvacuation.questNameRules.rulesStrings>
+    <li>questName->Evacuação para a Ordem</li>
+  </TM_Royalty_OrderWoundedEvacuation.questNameRules.rulesStrings>
+  <TM_Royalty_OrderWoundedEvacuation.questDescriptionRules.rulesStrings>
+    <li>questDescription->A Ordem de Guerreiros pede-lhe que evacue um recruta ferido separado da sua patrulha. O recruta chegará à sua colónia a pé. Pode tratar-lhe o ferimento antes de o enviar para casa na nave da Ordem no prazo de dois dias.</li>
+  </TM_Royalty_OrderWoundedEvacuation.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldStolenArtifact.questNameRules.rulesStrings>
+    <li>questName->O orbe roubado do Conclave</li>
+  </TM_Royalty_FoldStolenArtifact.questNameRules.rulesStrings>
+  <TM_Royalty_FoldStolenArtifact.questDescriptionRules.rulesStrings>
+    <li>questDescription->O Coven Sombrio roubou um Orbe do Eterno ao Conclave Arcano. O Conclave localizou o artefacto num acampamento guardado nas proximidades. Recupere esse orbe e descarregue-o na colónia que aceitou o contrato. O Conclave irá recolhê-lo e honrar a recompensa escolhida. Tem doze dias após aceitar.</li>
+  </TM_Royalty_FoldStolenArtifact.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildCourier.questNameRules.rulesStrings>
+    <li>questName->Intercetar o mensageiro do Coven</li>
+  </TM_Royalty_GuildCourier.questNameRules.rulesStrings>
+  <TM_Royalty_GuildCourier.questDescriptionRules.rulesStrings>
+    <li>questDescription->A Guilda de Assassinos localizou [courierName], um mensageiro do Coven Sombrio que transporta um despacho selado. O mensageiro parou num acampamento guardado. Traga o despacho para a sua colónia e descarregue-o no prazo de oito dias. Um membro juramentado da Guilda deve aceitar o contrato.</li>
+  </TM_Royalty_GuildCourier.questDescriptionRules.rulesStrings>
+  <TM_Royalty_CovenClusterRelic.questNameRules.rulesStrings>
+    <li>questName->O orbe das almas no aglomerado mecanoide</li>
+  </TM_Royalty_CovenClusterRelic.questNameRules.rulesStrings>
+  <TM_Royalty_CovenClusterRelic.questDescriptionRules.rulesStrings>
+    <li>questDescription->O Coven Sombrio encontrou um Orbe das Almas perto de um aglomerado mecanoide adormecido. Recupere esse orbe, regresse à colónia que aceitou o contrato e descarregue-o lá no prazo de doze dias. Apenas um membro juramentado do Círculo pode aceitar.</li>
+  </TM_Royalty_CovenClusterRelic.questDescriptionRules.rulesStrings>
+  <TM_Royalty_ImperialStolenRelic.questNameRules.rulesStrings>
+    <li>questName->A relíquia roubada do Império</li>
+  </TM_Royalty_ImperialStolenRelic.questNameRules.rulesStrings>
+  <TM_Royalty_ImperialStolenRelic.questDescriptionRules.rulesStrings>
+    <li>questDescription->Um investigador imperial rastreou um Orbe da Convicção roubado até um acampamento do Coven Sombrio. Recupere o orbe e descarregue-o na colónia que aceitou a encomenda no prazo de doze dias.</li>
+  </TM_Royalty_ImperialStolenRelic.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldWitnessEvacuation.questNameRules.rulesStrings>
+    <li>questName->Uma testemunha para o Conclave</li>
+  </TM_Royalty_FoldWitnessEvacuation.questNameRules.rulesStrings>
+  <TM_Royalty_FoldWitnessEvacuation.questDescriptionRules.rulesStrings>
+    <li>questDescription->[foldWitness] concordou em testemunhar para o Conclave Arcano. Abrigue a testemunha e evacue-a a bordo da nave do Conclave no prazo de dois dias. A Guilda de Assassinos atacará a sua colónia oito horas após aceitar se a testemunha ainda estiver à espera. Um Guardião de Pergaminhos ou superior deve aceitar.</li>
+  </TM_Royalty_FoldWitnessEvacuation.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderBanner.questNameRules.rulesStrings>
+    <li>questName->O estandarte perdido da Ordem</li>
+  </TM_Royalty_OrderBanner.questNameRules.rulesStrings>
+  <TM_Royalty_OrderBanner.questDescriptionRules.rulesStrings>
+    <li>questDescription->A Guilda de Assassinos capturou um estandarte de campanha da Ordem de Guerreiros após dispersar a sua patrulha. Elimine os guardas aptos para o combate no acampamento da Guilda e traga o estandarte original para a colónia que aceitou o contrato no prazo de doze dias. Um Escudeiro de Escudo ou superior deve aceitar.</li>
+  </TM_Royalty_OrderBanner.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildRegistry.questNameRules.rulesStrings>
+    <li>questName->O registo roubado da Guilda</li>
+  </TM_Royalty_GuildRegistry.questNameRules.rulesStrings>
+  <TM_Royalty_GuildRegistry.questDescriptionRules.rulesStrings>
+    <li>questDescription->O Coven trancou o registo de contratos roubado da Guilda num cofre de pedra. Abra o cofre intacto e descarregue o original na colónia que aceitou o contrato. Destruir o cofre destrói o registo. Um Vigia da Guilda ou superior dispõe de doze dias após aceitar.</li>
+  </TM_Royalty_GuildRegistry.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildTarget.questNameRules.rulesStrings>
+    <li>questName->Um alvo sob proteção do Coven</li>
+  </TM_Royalty_GuildTarget.questNameRules.rulesStrings>
+  <TM_Royalty_GuildTarget.questDescriptionRules.rulesStrings>
+    <li>questDescription->A Guilda marcou [guildTarget], um invocador do Coven Sombrio. Elimine o alvo designado no acampamento assinalado. Os guardas podem sobreviver, mas o contrato falha se o alvo escapar. Um Caçador da Guilda ou superior pode aceitar. O contrato dura oito dias.</li>
+  </TM_Royalty_GuildTarget.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildDefector.questNameRules.rulesStrings>
+    <li>questName->Extrair o desertor do Coven</li>
+  </TM_Royalty_GuildDefector.questNameRules.rulesStrings>
+  <TM_Royalty_GuildDefector.questDescriptionRules.rulesStrings>
+    <li>questDescription->[guildDefector] tentou abandonar o Coven Sombrio e encontra-se detido numa cela guardada. Liberte o desertor e escolte-o vivo até à colónia que aceitar este contrato. A Guilda assumirá a sua custódia lá. Uma Lâmina da Guilda ou superior tem dez dias para concluir a extração.</li>
+  </TM_Royalty_GuildDefector.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildCargo.questNameRules.rulesStrings>
+    <li>questName->Uma remessa disfarçada</li>
+  </TM_Royalty_GuildCargo.questNameRules.rulesStrings>
+  <TM_Royalty_GuildCargo.questDescriptionRules.rulesStrings>
+    <li>questDescription->A Guilda pretende trocar uma remessa selada do Coven por uma réplica. Após aceitar, recolha a réplica de uma cápsula de carga e leve-a ao depósito assinalado. Clique com o botão direito no caixote intacto para trocar a remessa, deixe a réplica lá dentro e traga o original para a colónia que aceitou o contrato. Uma Sombra da Guilda ou superior deve aceitar. Tem doze dias.</li>
+  </TM_Royalty_GuildCargo.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildAgent.questNameRules.rulesStrings>
+    <li>questName->Um agente exposto da Guilda</li>
+  </TM_Royalty_GuildAgent.questNameRules.rulesStrings>
+  <TM_Royalty_GuildAgent.questDescriptionRules.rulesStrings>
+    <li>questDescription->Caçadores do Coven seguiram o agente ferido [guildAgent] até um esconderijo. Envie uma expedição no prazo de oito dias. Os caçadores chegarão uma hora depois de alcançar o esconderijo. Proteja o agente até os perseguidores serem detidos e envie depois o agente vivo na nave da Guilda. A nave aguarda um dia e transporta apenas o agente. Retirar o agente antes da chegada da nave faz falhar o contrato. Um Agente Sénior ou superior deve aceitar.</li>
+  </TM_Royalty_GuildAgent.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldSeal.questNameRules.rulesStrings>
+    <li>questName->O selo danificado do Conclave</li>
+  </TM_Royalty_FoldSeal.questNameRules.rulesStrings>
+  <TM_Royalty_FoldSeal.questDescriptionRules.rulesStrings>
+    <li>questDescription->O Coven Sombrio danificou um selo protetor do Conclave Arcano e continua a guardar as ruínas. Leve uma pilha de pelo menos 15 de magicite bruta e ordene a um colono que restaure o selo original no local. Concluir o trabalho consome 15 de magicite. Se o selo for destruído, o contrato falha. Um Guardião de Selos ou superior deve aceitar. Prazo: dez dias.</li>
+  </TM_Royalty_FoldSeal.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldArchive.questNameRules.rulesStrings>
+    <li>questName->Defender o arquivo do Conclave</li>
+  </TM_Royalty_FoldArchive.questNameRules.rulesStrings>
+  <TM_Royalty_FoldArchive.questDescriptionRules.rulesStrings>
+    <li>questDescription->O Conclave Arcano entregará um armário de arquivo selado num espaço aberto da colónia. O Coven Sombrio enviará duas vagas para o destruir: a primeira cerca de quatro horas após a aceitação e a segunda cerca de quatro horas depois. Mantenha o armário intacto até repelir ambas as vagas. O Conclave recolherá então o arquivo. Um Arquivista do Conclave ou superior deve aceitar, e a defesa deve ficar concluída em dois dias.</li>
+  </TM_Royalty_FoldArchive.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldExpedition.questNameRules.rulesStrings>
+    <li>questName->A expedição desaparecida do Conclave</li>
+  </TM_Royalty_FoldExpedition.questNameRules.rulesStrings>
+  <TM_Royalty_FoldExpedition.questDescriptionRules.rulesStrings>
+    <li>questDescription->[foldExpeditionFirst] e [foldExpeditionSecond] nunca regressaram da sua expedição. Uma matilha de animais caçadores de humanos invadiu o acampamento. Encontre ambos os investigadores feridos e use Oferecer ajuda para os juntar à sua expedição. Traga ambos vivos para a colónia que aceitar este contrato. Um Magíster do Conclave ou superior deve aceitar. Tem oito dias.</li>
+  </TM_Royalty_FoldExpedition.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldSurvey.questNameRules.rulesStrings>
+    <li>questName->Escoltar o investigador do Conclave</li>
+  </TM_Royalty_FoldSurvey.questNameRules.rulesStrings>
+  <TM_Royalty_FoldSurvey.questDescriptionRules.rulesStrings>
+    <li>questDescription->[foldResearcher], um investigador do Conclave Arcano, juntar-se-á à sua colónia para esta missão. Leve o investigador e pelo menos um colono apto até às ruínas assinaladas. Clique com o botão direito no marco de pedra com o investigador selecionado e escolha Registar as runas. Mantenha uma escolta no mapa durante o levantamento e traga depois o investigador vivo para a colónia que aceitou o contrato. Um Leitor de Runas ou superior deve aceitar. Tem oito dias.</li>
+  </TM_Royalty_FoldSurvey.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderWatchpost.questNameRules.rulesStrings>
+    <li>questName->Recuperar o posto de vigia da Ordem</li>
+  </TM_Royalty_OrderWatchpost.questNameRules.rulesStrings>
+  <TM_Royalty_OrderWatchpost.questDescriptionRules.rulesStrings>
+    <li>questDescription->A Guilda de Assassinos ocupou um posto de vigia da Ordem de Guerreiros. Neutralize todos os guardas da Guilda aptos para o combate no local e acenda depois o braseiro de sinalização intacto para que a guarnição de rendição assuma o posto. Destruir o braseiro faz falhar o contrato. Uma Lâmina da Ordem ou superior deve aceitar. Tem oito dias.</li>
+  </TM_Royalty_OrderWatchpost.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderCrossing.questNameRules.rulesStrings>
+    <li>questName->Defender a travessia da Ordem</li>
+  </TM_Royalty_OrderCrossing.questNameRules.rulesStrings>
+  <TM_Royalty_OrderCrossing.questDescriptionRules.rulesStrings>
+    <li>questDescription->Renda a guarda numa travessia da Ordem de Guerreiros. Mantenha pelo menos um colono apto perto do estandarte ocidental durante quatro horas no total. Após a primeira hora, espere um assalto da Guilda vindo da margem oriental. Mantenha o estandarte e a ponte intactos e repila o assalto. A Ordem enviará reforços quando as quatro horas estiverem concluídas e os atacantes forem detidos. Um Porta-Estandarte ou superior deve aceitar. Tem oito dias.</li>
+  </TM_Royalty_OrderCrossing.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderSmith.questNameRules.rulesStrings>
+    <li>questName->Escoltar o armeiro da Ordem</li>
+  </TM_Royalty_OrderSmith.questNameRules.rulesStrings>
+  <TM_Royalty_OrderSmith.questDescriptionRules.rulesStrings>
+    <li>questDescription->Escolte [orderSmith] até à forja de campanha assinalada da Ordem. Selecione o armeiro e clique com o botão direito na forja para forjar a lâmina encomendada. Um colono apto deve permanecer com o armeiro enquanto a forja estiver em uso. A forja já contém os 25 de aço reservados. Traga o armeiro vivo e a lâmina original para a colónia que aceitou o contrato. Um Veterano da Ordem ou superior deve aceitar. Tem oito dias.</li>
+  </TM_Royalty_OrderSmith.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderCaravanDefense.questNameRules.rulesStrings>
+    <li>questName->Defender a caravana de provisões da Ordem</li>
+  </TM_Royalty_OrderCaravanDefense.questNameRules.rulesStrings>
+  <TM_Royalty_OrderCaravanDefense.questDescriptionRules.rulesStrings>
+    <li>questDescription->A Ordem de Guerreiros precisa de escolta armada para o intendente [orderQuartermaster], o animal de carga [orderPackAnimal] e um caixote selado. Coloque os três numa caravana com um colono apto e viaje até ao depósito assinalado da Ordem. Espere uma emboscada da Guilda de Assassinos pelo caminho. Repila-a e reorganize a caravana antes de prosseguir viagem. Entregue ambos os protegidos vivos com o caixote original. Um Capitão da Ordem ou superior deve aceitar. Tem oito dias.</li>
+  </TM_Royalty_OrderCaravanDefense.questDescriptionRules.rulesStrings>
+  <TM_Royalty_CovenRitualDefense.questNameRules.rulesStrings>
+    <li>questName->Um rito oculto sob ameaça</li>
+  </TM_Royalty_CovenRitualDefense.questNameRules.rulesStrings>
+  <TM_Royalty_CovenRitualDefense.questDescriptionRules.rulesStrings>
+    <li>questDescription->O Coven solicita em segredo proteção para [covenRitualist]. Visite o círculo assinalado e ordene ao ritualista que realize o rito oculto. A Guilda de Assassinos atacará assim que o rito começar. Mantenha o ritualista e o círculo intactos e repila os atacantes. Um Conjurador do Círculo ou superior deve aceitar. Tem oito dias.</li>
+  </TM_Royalty_CovenRitualDefense.questDescriptionRules.rulesStrings>
+  <TM_Royalty_CovenVault.questNameRules.rulesStrings>
+    <li>questName->O selo duplo da Ordem</li>
+  </TM_Royalty_CovenVault.questNameRules.rulesStrings>
+  <TM_Royalty_CovenVault.questDescriptionRules.rulesStrings>
+    <li>questDescription->A hostil Ordem de Guerreiros trancou um prisma do Coven no seu cofre de campanha. Encontre os dois selos e ordene aos colonos que desativem ambos; depois abra o cofre e descarregue o prisma original no mapa da sua colónia. Destruir o cofre ou qualquer um dos selos enquanto o prisma estiver lá dentro estilhaça-o. Um Guardião do Selo Proibido ou superior deve aceitar. Tem doze dias.</li>
+  </TM_Royalty_CovenVault.questDescriptionRules.rulesStrings>
+  <TM_Royalty_CovenElementalReturn.questNameRules.rulesStrings>
+    <li>questName->O elemental da terra acorrentado</li>
+  </TM_Royalty_CovenElementalReturn.questNameRules.rulesStrings>
+  <TM_Royalty_CovenElementalReturn.questDescriptionRules.rulesStrings>
+    <li>questDescription->A Guilda de Assassinos está a drenar poder de um elemental da terra capturado ao Coven Sombrio. Visite o acampamento guardado e ordene a um colono que liberte o elemental no sifão. Leve o elemental libertado consigo ao reorganizar a caravana e regressar ao seu povoado. O Coven reclamá-lo-á à chegada. Destruir o sifão antes de o libertar ou perder o elemental faz falhar o contrato. Um Mestre de Rituais ou superior deve aceitar. Tem dez dias.</li>
+  </TM_Royalty_CovenElementalReturn.questDescriptionRules.rulesStrings>
+  <TM_Royalty_CovenRecords.questNameRules.rulesStrings>
+    <li>questName->Evacuar o arquivo proibido</li>
+  </TM_Royalty_CovenRecords.questNameRules.rulesStrings>
+  <TM_Royalty_CovenRecords.questDescriptionRules.rulesStrings>
+    <li>questDescription->O Coven Sombrio está a abandonar um arquivo após os seus selos protetores começarem a ruir. Recupere o livro de rituais, o diagrama do portal e o registo de nomes originais. Dispõe de seis horas para os retirar do mapa do arquivo após chegar. Descarregue os três volumes no seu povoado para concluir o contrato. A perda de qualquer original anula o acordo. Um Alto Magíster do Círculo deve aceitar. O contrato dura doze dias.</li>
+  </TM_Royalty_CovenRecords.questDescriptionRules.rulesStrings>
+</LanguageData>

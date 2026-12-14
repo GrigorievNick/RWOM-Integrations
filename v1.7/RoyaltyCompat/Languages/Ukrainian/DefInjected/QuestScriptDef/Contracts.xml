@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_DarkCovenRitualSupplies.questNameRules.rulesStrings>
+    <li>questName-&gt;Реагенти для Кола</li>
+  </TM_Royalty_DarkCovenRitualSupplies.questNameRules.rulesStrings>
+  <TM_Royalty_DarkCovenRitualSupplies.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Темному Ковену потрібно 60 одиниць необробленого магіциту для ритуалу. Якщо ви візьмете контракт, біля вашого поселення сяде шатл без розпізнавальних знаків. Завантажте магіцит і відправте шатл протягом двох днів. Підписати контракт від імені колонії може лише той, хто склав присягу Колу.</li>
+  </TM_Royalty_DarkCovenRitualSupplies.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderWoundedEvacuation.questNameRules.rulesStrings>
+    <li>questName-&gt;Евакуація для Ордену</li>
+  </TM_Royalty_OrderWoundedEvacuation.questNameRules.rulesStrings>
+  <TM_Royalty_OrderWoundedEvacuation.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Орден воїнів просить евакуювати пораненого новобранця, який відбився від свого патруля. Новобранець дістанеться вашої колонії пішки. Ви можете перев'язати його рану перед тим, як відправити додому шатлом Ордену протягом двох днів.</li>
+  </TM_Royalty_OrderWoundedEvacuation.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldStolenArtifact.questNameRules.rulesStrings>
+    <li>questName-&gt;Викрадена сфера Згину</li>
+  </TM_Royalty_FoldStolenArtifact.questNameRules.rulesStrings>
+  <TM_Royalty_FoldStolenArtifact.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Темний Ковен викрав Сферу Вічного у Таємного Згину. Згин вистежив артефакт в охоронюваному таборі неподалік. Поверніть саме цю сферу та розвантажте її в колонії, яка прийняла контракт. Згин забере її та видасть обрану вами нагороду. Після прийняття контракту ви маєте дванадцять днів.</li>
+  </TM_Royalty_FoldStolenArtifact.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildCourier.questNameRules.rulesStrings>
+    <li>questName-&gt;Перехопити кур'єра Ковену</li>
+  </TM_Royalty_GuildCourier.questNameRules.rulesStrings>
+  <TM_Royalty_GuildCourier.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Гільдія вбивць вистежила кур'єра Темного Ковену на ім'я [courierName], який несе запечатане донесення. Кур'єр зупинився в охоронюваному таборі. Доправте донесення до своєї колонії та розвантажте його протягом восьми днів. Прийняти контракт має член Гільдії, який склав присягу.</li>
+  </TM_Royalty_GuildCourier.questDescriptionRules.rulesStrings>
+  <TM_Royalty_CovenClusterRelic.questNameRules.rulesStrings>
+    <li>questName-&gt;Куля душ біля кластера механоїдів</li>
+  </TM_Royalty_CovenClusterRelic.questNameRules.rulesStrings>
+  <TM_Royalty_CovenClusterRelic.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Темний Ковен виявив Кулю душ поруч зі сплячим кластером механоїдів. Заберіть цю сферу, поверніться до колонії, яка прийняла контракт, і розвантажте її там протягом дванадцяти днів. Прийняти контракт може лише той, хто склав присягу Колу.</li>
+  </TM_Royalty_CovenClusterRelic.questDescriptionRules.rulesStrings>
+  <TM_Royalty_ImperialStolenRelic.questNameRules.rulesStrings>
+    <li>questName-&gt;Викрадена реліквія Імперії</li>
+  </TM_Royalty_ImperialStolenRelic.questNameRules.rulesStrings>
+  <TM_Royalty_ImperialStolenRelic.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Імперський дослідник вистежив викрадену Сферу переконання до табору Темного Ковену. Поверніть сферу та розвантажте її в колонії, яка прийняла доручення, протягом дванадцяти днів.</li>
+  </TM_Royalty_ImperialStolenRelic.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldWitnessEvacuation.questNameRules.rulesStrings>
+    <li>questName-&gt;Свідок для Згину</li>
+  </TM_Royalty_FoldWitnessEvacuation.questNameRules.rulesStrings>
+  <TM_Royalty_FoldWitnessEvacuation.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[foldWitness] погодився(-лася) дати свідчення Таємному Згину. Надайте свідкові прихисток і евакуюйте його шатлом Згину протягом двох днів. Якщо за вісім годин після прийняття контракту свідок досі чекатиме на евакуацію, Гільдія вбивць нападе на вашу колонію. Прийняти контракт має Хранитель сувоїв або особа з вищим титулом.</li>
+  </TM_Royalty_FoldWitnessEvacuation.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderBanner.questNameRules.rulesStrings>
+    <li>questName-&gt;Втрачений стяг Ордену</li>
+  </TM_Royalty_OrderBanner.questNameRules.rulesStrings>
+  <TM_Royalty_OrderBanner.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Гільдія вбивць захопила похідний стяг Ордену воїнів, розсіявши його патруль. Зачистьте табір Гільдії від боєздатної охорони та поверніть оригінальний стяг до колонії, яка прийняла контракт, протягом дванадцяти днів. Прийняти контракт має Щитоносець або особа з вищим титулом.</li>
+  </TM_Royalty_OrderBanner.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildRegistry.questNameRules.rulesStrings>
+    <li>questName-&gt;Викрадений реєстр Гільдії</li>
+  </TM_Royalty_GuildRegistry.questNameRules.rulesStrings>
+  <TM_Royalty_GuildRegistry.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Ковен замкнув викрадений реєстр контрактів Гільдії в кам'яному сейфі. Відкрийте сейф неушкодженим і розвантажте оригінал у колонії, яка прийняла контракт. Якщо сейф зруйнувати, реєстр загине. Спостерігачеві Гільдії або особі з вищим титулом дається дванадцять днів після прийняття.</li>
+  </TM_Royalty_GuildRegistry.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildTarget.questNameRules.rulesStrings>
+    <li>questName-&gt;Ціль під охороною Ковену</li>
+  </TM_Royalty_GuildTarget.questNameRules.rulesStrings>
+  <TM_Royalty_GuildTarget.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Гільдія призначила ціллю заклинача Темного Ковену на ім'я [guildTarget]. Ліквідуйте вказану ціль у позначеному таборі. Охорона може вижити, але якщо ціль утече, контракт буде провалено. Прийняти його може Ловець або особа з вищим титулом Гільдії. Термін контракту — вісім днів.</li>
+  </TM_Royalty_GuildTarget.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildDefector.questNameRules.rulesStrings>
+    <li>questName-&gt;Витягнути перебіжчика Ковену</li>
+  </TM_Royalty_GuildDefector.questNameRules.rulesStrings>
+  <TM_Royalty_GuildDefector.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[guildDefector] спробував(-ла) покинути Темний Ковен і тепер утримується в охоронюваній камері. Визволіть перебіжчика та живим доправте до колонії, яка прийме цей контракт. Там його візьме під варту Гільдія. Клинок Гільдії або особа з вищим титулом має десять днів на виконання.</li>
+  </TM_Royalty_GuildDefector.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildCargo.questNameRules.rulesStrings>
+    <li>questName-&gt;Підміна вантажу</li>
+  </TM_Royalty_GuildCargo.questNameRules.rulesStrings>
+  <TM_Royalty_GuildCargo.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Гільдія хоче підмінити опечатаний вантаж Ковену на копію. Після прийняття контракту заберіть муляж із транспортної капсули та доправте його на позначений склад. Клацніть правою кнопкою миші по цілому ящику, щоб підмінити вантаж, залишити муляж усередині й повернути оригінал до колонії, яка прийняла контракт. Прийняти контракт має Тінь Гільдії або особа з вищим титулом. У вас дванадцять днів.</li>
+  </TM_Royalty_GuildCargo.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildAgent.questNameRules.rulesStrings>
+    <li>questName-&gt;Викритий агент Гільдії</li>
+  </TM_Royalty_GuildAgent.questNameRules.rulesStrings>
+  <TM_Royalty_GuildAgent.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Мисливці Ковену вистежили пораненого агента [guildAgent] до криївки. Спорядіть вилазку протягом восьми днів. Мисливці прибудуть за годину після вашого приходу до криївки. Захищайте агента, доки переслідувачів не буде зупинено, а тоді відправте його живим на шатлі Гільдії. Шатл чекає одну добу й забирає лише агента. Якщо вивезти агента до прибуття шатла, контракт буде провалено. Прийняти контракт має Старший агент або особа з вищим титулом.</li>
+  </TM_Royalty_GuildAgent.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldSeal.questNameRules.rulesStrings>
+    <li>questName-&gt;Пошкоджена печатка Згину</li>
+  </TM_Royalty_FoldSeal.questNameRules.rulesStrings>
+  <TM_Royalty_FoldSeal.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Темний Ковен пошкодив охоронну печатку Таємного Згину й досі утримує руїни. Привезіть купку щонайменше з 15 одиниць необробленого магіциту та накажіть колоністові відновити оригінальну печатку на місці. Після завершення роботи буде витрачено 15 одиниць магіциту. Якщо печатку зруйнують, контракт буде провалено. Прийняти контракт має Вартовий печаток або особа з вищим титулом. Термін виконання — десять днів.</li>
+  </TM_Royalty_FoldSeal.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldArchive.questNameRules.rulesStrings>
+    <li>questName-&gt;Захистити архів Згину</li>
+  </TM_Royalty_FoldArchive.questNameRules.rulesStrings>
+  <TM_Royalty_FoldArchive.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Таємний Згин доставить опечатану архівну шафу на відкрите місце в колонії. Темний Ковен надішле дві хвилі нападників, щоб знищити її: першу — приблизно за чотири години після прийняття, а другу — ще за чотири години. Збережіть шафу цілою, доки обидві хвилі не буде відбито. Після цього Згин забере архів. Прийняти контракт має Архіваріус Згину або особа з вищим титулом; оборону потрібно завершити протягом двох днів.</li>
+  </TM_Royalty_FoldArchive.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldExpedition.questNameRules.rulesStrings>
+    <li>questName-&gt;Зникла експедиція Згину</li>
+  </TM_Royalty_FoldExpedition.questNameRules.rulesStrings>
+  <TM_Royalty_FoldExpedition.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[foldExpeditionFirst] та [foldExpeditionSecond] не повернулися зі своєї експедиції. Зграя здичавілих тварин-людожерів захопила табір. Знайдіть обох поранених дослідників і запропонуйте їм допомогу, щоб приєднати до свого загону. Доправте обох живими до колонії, яка прийняла цей контракт. Прийняти контракт має Магістр Згину або особа з вищим титулом. У вас вісім днів.</li>
+  </TM_Royalty_FoldExpedition.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldSurvey.questNameRules.rulesStrings>
+    <li>questName-&gt;Супроводити дослідника Згину</li>
+  </TM_Royalty_FoldSurvey.questNameRules.rulesStrings>
+  <TM_Royalty_FoldSurvey.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[foldResearcher], дослідник Таємного Згину, тимчасово приєднається до вашої колонії для цього завдання. Візьміть дослідника та щонайменше одного боєздатного колоніста до позначених руїн. Виберіть дослідника, клацніть правою кнопкою миші по кам'яному дороговказу й оберіть «Записати руни». Під час обстеження супровід має залишатися на карті, після чого поверніть дослідника живим до колонії, яка прийняла контракт. Прийняти контракт має Тлумач рун або особа з вищим титулом. У вас вісім днів.</li>
+  </TM_Royalty_FoldSurvey.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderWatchpost.questNameRules.rulesStrings>
+    <li>questName-&gt;Повернути сторожовий пост Ордену</li>
+  </TM_Royalty_OrderWatchpost.questNameRules.rulesStrings>
+  <TM_Royalty_OrderWatchpost.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Гільдія вбивць захопила сторожовий пост Ордену воїнів. Знешкодьте всіх боєздатних охоронців Гільдії на посту, а потім запаліть цілу сигнальну жаровню, щоб змінний гарнізон перебрав пост під охорону. Знищення жаровні провалить контракт. Прийняти контракт має Клинок Ордену або особа з вищим титулом. У вас вісім днів.</li>
+  </TM_Royalty_OrderWatchpost.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderCrossing.questNameRules.rulesStrings>
+    <li>questName-&gt;Утримати переправу Ордену</li>
+  </TM_Royalty_OrderCrossing.questNameRules.rulesStrings>
+  <TM_Royalty_OrderCrossing.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Переберіть охорону переправи Ордену воїнів. Тримайте щонайменше одного боєздатного колоніста біля західного стяга сумарно чотири години. Після першої години очікуйте штурму Гільдії зі східного берега. Збережіть стяг і міст цілими та відбийте штурм. Коли чотири години минуть і нападників буде зупинено, Орден надішле підкріплення. Прийняти контракт має Прапороносець або особа з вищим титулом. У вас вісім днів.</li>
+  </TM_Royalty_OrderCrossing.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderSmith.questNameRules.rulesStrings>
+    <li>questName-&gt;Супроводити зброяра Ордену</li>
+  </TM_Royalty_OrderSmith.questNameRules.rulesStrings>
+  <TM_Royalty_OrderSmith.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Супроводьте зброяра [orderSmith] до позначеної польової кузні Ордену. Виберіть зброяра та клацніть правою кнопкою миші по горну, щоб розпочати кування клинка. Поки кузня працює, поруч зі зброярем має залишатися боєздатний колоніст. У горні вже лежать зарезервовані 25 одиниць сталі. Поверніть живого зброяра та викуваний клинок до колонії, яка прийняла контракт. Прийняти контракт має Ветеран Ордену або особа з вищим титулом. У вас вісім днів.</li>
+  </TM_Royalty_OrderSmith.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderCaravanDefense.questNameRules.rulesStrings>
+    <li>questName-&gt;Захистити караван постачання Ордену</li>
+  </TM_Royalty_OrderCaravanDefense.questNameRules.rulesStrings>
+  <TM_Royalty_OrderCaravanDefense.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Ордену воїнів потрібен озброєний супровід для інтенданта [orderQuartermaster], в'ючної тварини [orderPackAnimal] та опечатаного ящика. Включіть усіх трьох до каравану разом із боєздатним колоністом і вирушайте до позначеного складу Ордену. Дорогою очікуйте засідки Гільдії вбивць. Відбийте її та знову сформуйте караван, щоб продовжити шлях. Доставте обох підопічних живими разом з оригінальним ящиком. Прийняти контракт має Капітан Ордену або особа з вищим титулом. У вас вісім днів.</li>
+  </TM_Royalty_OrderCaravanDefense.questDescriptionRules.rulesStrings>
+  <TM_Royalty_CovenRitualDefense.questNameRules.rulesStrings>
+    <li>questName-&gt;Таємний обряд під загрозою</li>
+  </TM_Royalty_CovenRitualDefense.questNameRules.rulesStrings>
+  <TM_Royalty_CovenRitualDefense.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Ковен таємно просить захистити ритуаліста [covenRitualist]. Прибудьте до позначеного кола та накажіть ритуалістові провести таємний обряд. Щойно обряд розпочнеться, нападе Гільдія вбивць. Збережіть ритуаліста й коло цілими та відбийте налітників. Прийняти контракт має Заклинач Кола або особа з вищим титулом. У вас вісім днів.</li>
+  </TM_Royalty_CovenRitualDefense.questDescriptionRules.rulesStrings>
+  <TM_Royalty_CovenVault.questNameRules.rulesStrings>
+    <li>questName-&gt;Подвійна печатка Ордену</li>
+  </TM_Royalty_CovenVault.questNameRules.rulesStrings>
+  <TM_Royalty_CovenVault.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Ворожий Орден воїнів замкнув призму Ковену у своєму польовому сховищі. Знайдіть обидві печатки й накажіть колоністам зняти їх, потім відкрийте сховище та розвантажте оригінальну призму у своєму поселенні. Знищення сховища або будь-якої печатки, доки призма всередині, розіб'є її. Прийняти контракт має Хранитель забороненої печатки або особа з вищим титулом. У вас дванадцять днів.</li>
+  </TM_Royalty_CovenVault.questDescriptionRules.rulesStrings>
+  <TM_Royalty_CovenElementalReturn.questNameRules.rulesStrings>
+    <li>questName-&gt;Елементаль землі в кайданах</li>
+  </TM_Royalty_CovenElementalReturn.questNameRules.rulesStrings>
+  <TM_Royalty_CovenElementalReturn.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Гільдія вбивць викачує силу з елементаля землі, захопленого в Темного Ковену. Прибудьте до охоронюваного табору та накажіть колоністові звільнити елементаля біля поглинача. Візьміть визволеного елементаля із собою під час формування зворотного каравану й поверніться до свого поселення. Ковен забере його після прибуття. Руйнування поглинача до звільнення або втрата елементаля провалить контракт. Прийняти контракт має Володар ритуалів або особа з вищим титулом. У вас десять днів.</li>
+  </TM_Royalty_CovenElementalReturn.questDescriptionRules.rulesStrings>
+  <TM_Royalty_CovenRecords.questNameRules.rulesStrings>
+    <li>questName-&gt;Евакуювати заборонений архів</li>
+  </TM_Royalty_CovenRecords.questNameRules.rulesStrings>
+  <TM_Royalty_CovenRecords.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Темний Ковен покидає архів після того, як його охоронні чари почали руйнуватися. Заберіть оригінальні журнал ритуалів, схему брами та реєстр імен. Після прибуття ви матимете шість годин, щоб вивезти їх із карти архіву. Розвантажте всі три томи у своєму поселенні, щоб виконати контракт. Втрата будь-якого оригіналу анулює угоду. Прийняти контракт має Верховний магістр Кола. Контракт діє дванадцять днів.</li>
+  </TM_Royalty_CovenRecords.questDescriptionRules.rulesStrings>
+</LanguageData>

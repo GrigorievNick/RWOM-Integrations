@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+<ThingDef ParentName="ResourceBase">
+    <defName>TM_Royalty_CovenVaultRelic</defName>
+    <label>confiscated Coven prism</label>
+    <description>The original prism confiscated by the Warrior Order. The Dark Coven is waiting for its return.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <graphicData><texPath>Items/Gemstones/arcane_major</texPath><graphicClass>Graphic_Single</graphicClass></graphicData>
+    <tradeability>None</tradeability><stackLimit>1</stackLimit>
+    <statBases><MarketValue>0</MarketValue><Mass>1.2</Mass><Flammability>0</Flammability></statBases>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_Royalty_OrderSealedVault</defName>
+    <label>double-sealed Order vault</label>
+    <description>Two separate ward seals lock this field vault. Breaking its shell or a seal while the prism is inside triggers a failsafe that shatters the prism.</description>
+    <thingClass>TorannMagic.Royalty.Building_OrderSealedVault</thingClass>
+    <graphicData><texPath>Things/Building/Misc/Sarcophagus</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>(1.5,2)</drawSize><color>(0.59,0.55,0.42)</color></graphicData>
+    <passability>PassThroughOnly</passability><fillPercent>0.5</fillPercent>
+    <statBases><MaxHitPoints>250</MaxHitPoints><Flammability>0</Flammability></statBases>
+    <building><deconstructible>false</deconstructible><ai_chillDestination>false</ai_chillDestination><preventDeteriorationInside>true</preventDeteriorationInside></building>
+  </ThingDef>
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_Royalty_OrderVaultSeal</defName>
+    <label>Order vault seal</label>
+    <description>One of the two ward seals connected to the field vault. Order a colonist to release it safely.</description>
+    <thingClass>TorannMagic.Royalty.Building_OrderVaultSeal</thingClass>
+    <graphicData><texPath>Items/small_circle</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>(2,2)</drawSize><color>(0.79,0.41,0.18)</color></graphicData>
+    <altitudeLayer>FloorEmplacement</altitudeLayer><drawerType>RealtimeOnly</drawerType><passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>125</MaxHitPoints><Flammability>0</Flammability></statBases>
+    <building><deconstructible>false</deconstructible><ai_chillDestination>false</ai_chillDestination></building>
+  </ThingDef>
+  <JobDef>
+    <defName>TM_Royalty_OrderReleaseVaultSeal</defName>
+    <driverClass>TorannMagic.Royalty.JobDriver_ReleaseOrderVaultSeal</driverClass>
+    <reportString>releasing an Order vault seal.</reportString>
+  </JobDef>
+  <SitePartDef>
+    <defName>TM_Royalty_OrderSealedVault</defName>
+    <label>sealed Warrior Order vault</label>
+    <description>A guarded Order camp with two locks on its field vault.</description>
+    <siteTexture>World/WorldObjects/Sites/GenericSite</siteTexture><gravShipsCanLandOn>true</gravShipsCanLandOn>
+  </SitePartDef>
+  <GenStepDef>
+    <defName>TM_Royalty_OrderSealedVault</defName><linkWithSite>TM_Royalty_OrderSealedVault</linkWithSite><order>1600</order>
+    <genStep Class="TorannMagic.Royalty.GenStep_OrderSealedVault"><count>1</count><nearMapCenter>true</nearMapCenter></genStep>
+  </GenStepDef>
+</Defs>

@@ -10,10 +10,62 @@ namespace TorannMagic.Odyssey
     public static class VgeOxygenBridge
     {
         const double OxygenPerMana = 10d;
+        static Type cachedPropsType, cachedConnectorType, cachedNetType, cachedStorageType;
+        static FieldInfo cachedPipeNetField, cachedNetDefField, cachedStoragesField, cachedMarkedForTransferField;
+        static PropertyInfo cachedConnectorPipeNetProp, cachedStoragePipeNetProp, cachedAmountCanAcceptProp, cachedAmountStoredProp;
+        static MethodInfo cachedAddResourceMethod;
+
         static bool PositiveFinite(float value) => value > 0f && !float.IsNaN(value) && !float.IsInfinity(value);
-        static ThingComp Connector(ThingWithComps parent) => parent?.AllComps?.FirstOrDefault(c => c.GetType().FullName == "PipeSystem.CompResource"
-            && (c.props?.GetType().GetField("pipeNet")?.GetValue(c.props) as Def)?.defName == "VGE_OxygenNet");
+
+        static FieldInfo PipeNetField(object props)
+        {
+            if (props == null) return null;
+            var t = props.GetType();
+            if (t != cachedPropsType) { cachedPropsType = t; cachedPipeNetField = t.GetField("pipeNet"); }
+            return cachedPipeNetField;
+        }
+
+        static ThingComp Connector(ThingWithComps parent)
+        {
+            var comps = parent?.AllComps;
+            if (comps == null) return null;
+            for (int i = 0; i < comps.Count; i++)
+            {
+                var c = comps[i];
+                if (c != null && c.GetType().FullName == "PipeSystem.CompResource"
+                    && (PipeNetField(c.props)?.GetValue(c.props) as Def)?.defName == "VGE_OxygenNet")
+                    return c;
+            }
+            return null;
+        }
+
         public static bool Available(ThingWithComps parent) => Connector(parent) != null;
+
+        static void EnsureConnectorCache(Type t)
+        {
+            if (t == cachedConnectorType) return;
+            cachedConnectorType = t;
+            cachedConnectorPipeNetProp = t.GetProperty("PipeNet");
+        }
+
+        static void EnsureNetCache(Type t)
+        {
+            if (t == cachedNetType) return;
+            cachedNetType = t;
+            cachedNetDefField = t.GetField("def");
+            cachedStoragesField = t.GetField("storages");
+        }
+
+        static void EnsureStorageCache(Type t)
+        {
+            if (t == cachedStorageType) return;
+            cachedStorageType = t;
+            cachedStoragePipeNetProp = t.GetProperty("PipeNet");
+            cachedMarkedForTransferField = t.GetField("markedForTransfer");
+            cachedAmountCanAcceptProp = t.GetProperty("AmountCanAccept");
+            cachedAmountStoredProp = t.GetProperty("AmountStored");
+            cachedAddResourceMethod = t.GetMethod("AddResource", new[] { typeof(float) });
+        }
 
         public static void Supply(CompMagicalOxygen pump, ref double pending)
         {
@@ -21,10 +73,13 @@ namespace TorannMagic.Odyssey
             if (connector == null) return;
             try
             {
-                var netProperty = connector.GetType().GetProperty("PipeNet");
+                EnsureConnectorCache(connector.GetType());
+                var netProperty = cachedConnectorPipeNetProp;
                 var net = netProperty?.GetValue(connector);
-                if (net == null || (net.GetType().GetField("def")?.GetValue(net) as Def)?.defName != "VGE_OxygenNet") return;
-                var storages = net.GetType().GetField("storages")?.GetValue(net) as IEnumerable;
+                if (net == null) return;
+                EnsureNetCache(net.GetType());
+                if ((cachedNetDefField?.GetValue(net) as Def)?.defName != "VGE_OxygenNet") return;
+                var storages = cachedStoragesField?.GetValue(net) as IEnumerable;
                 if (storages == null) return;
                 var sourceMap = pump.parent.Map;
                 var sourcePosition = pump.parent.Position;
@@ -34,14 +89,18 @@ namespace TorannMagic.Odyssey
                     && pump.parent.Position == sourcePosition && pump.parent.Rotation == sourceRotation && pump.parent.Faction == sourceFaction
                     && ReferenceEquals(netProperty.GetValue(connector), net);
                 var targets = storages.Cast<object>().OfType<ThingComp>().Where(c => c.GetType().FullName == "PipeSystem.CompResourceStorage").ToArray();
-                bool Connected(ThingComp storage) => storage.parent != null && storage.parent.Spawned && !storage.parent.Destroyed && storage.parent.Map == sourceMap
-                    && storage.parent.Faction == sourceFaction && ReferenceEquals(storage.GetType().GetProperty("PipeNet")?.GetValue(storage), net)
-                    && !(bool)(storage.GetType().GetField("markedForTransfer")?.GetValue(storage) ?? true);
+                bool Connected(ThingComp storage)
+                {
+                    EnsureStorageCache(storage.GetType());
+                    return storage.parent != null && storage.parent.Spawned && !storage.parent.Destroyed && storage.parent.Map == sourceMap
+                        && storage.parent.Faction == sourceFaction && ReferenceEquals(cachedStoragePipeNetProp?.GetValue(storage), net)
+                        && !(bool)(cachedMarkedForTransferField?.GetValue(storage) ?? true);
+                }
                 double demand = 0d;
                 foreach (var storage in targets)
                 {
                     if (!Connected(storage)) continue;
-                    var available = storage.GetType().GetProperty("AmountCanAccept")?.GetValue(storage);
+                    var available = cachedAmountCanAcceptProp?.GetValue(storage);
                     if (available is float capacity && PositiveFinite(capacity)) demand += capacity;
                 }
                 if (!Current()) return;
@@ -50,10 +109,10 @@ namespace TorannMagic.Odyssey
                 foreach (var storage in targets)
                 {
                     if (!Current()) return;
-                    var type = storage.GetType();
-                    var stored = type.GetProperty("AmountStored");
-                    var free = type.GetProperty("AmountCanAccept");
-                    var add = type.GetMethod("AddResource", new[] { typeof(float) });
+                    EnsureStorageCache(storage.GetType());
+                    var stored = cachedAmountStoredProp;
+                    var free = cachedAmountCanAcceptProp;
+                    var add = cachedAddResourceMethod;
                     if (stored == null || free == null || add == null) continue;
                     if (!Connected(storage)) continue;
                     float capacity = (float)free.GetValue(storage);

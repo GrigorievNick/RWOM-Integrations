@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_OrderForgeBlade>Выковать заказанный клинок</TM_Royalty_OrderForgeBlade>
+  <TM_Royalty_OrderSmithOnly>выковать этот клинок может только {0}</TM_Royalty_OrderSmithOnly>
+  <TM_Royalty_OrderForgeRequirements>нужны доступная кузница, заготовка и боеспособный сопровождающий</TM_Royalty_OrderForgeRequirements>
+  <TM_Royalty_OrderBladeForged>{0} завершает ковку клинка. Привезите оружейника и клинок в колонию, принявшую заказ.</TM_Royalty_OrderBladeForged>
+</LanguageData>

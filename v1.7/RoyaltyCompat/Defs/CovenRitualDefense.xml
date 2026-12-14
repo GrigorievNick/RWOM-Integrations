@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="BuildingBase">
+    <defName>TM_Royalty_CovenDefenseCircle</defName>
+    <label>hidden Coven circle</label>
+    <description>The Coven prepared this circle for a rite. The assigned ritualist can use it when an able defender is present.</description>
+    <thingClass>TorannMagic.Royalty.Building_CovenDefenseCircle</thingClass>
+    <graphicData><texPath>Items/small_circle</texPath><graphicClass>Graphic_Multi</graphicClass><drawSize>(4,4)</drawSize><color>(0.77,0.42,0.72)</color></graphicData>
+    <altitudeLayer>FloorEmplacement</altitudeLayer>
+    <drawerType>RealtimeOnly</drawerType>
+    <passability>PassThroughOnly</passability>
+    <statBases><MaxHitPoints>170</MaxHitPoints><Flammability>0</Flammability></statBases>
+    <building><deconstructible>false</deconstructible><ai_chillDestination>false</ai_chillDestination></building>
+  </ThingDef>
+  <JobDef>
+    <defName>TM_Royalty_CovenPerformRitual</defName>
+    <driverClass>TorannMagic.Royalty.JobDriver_CovenDefenseRitual</driverClass>
+    <reportString>performing the hidden Coven rite.</reportString>
+  </JobDef>
+  <SitePartDef>
+    <defName>TM_Royalty_CovenHiddenCircle</defName>
+    <label>hidden Coven ritual site</label>
+    <description>A secluded circle reserved by the Coven.</description>
+    <siteTexture>World/WorldObjects/Sites/GenericSite</siteTexture>
+    <gravShipsCanLandOn>true</gravShipsCanLandOn>
+  </SitePartDef>
+  <GenStepDef>
+    <defName>TM_Royalty_CovenHiddenCircle</defName>
+    <linkWithSite>TM_Royalty_CovenHiddenCircle</linkWithSite>
+    <order>1600</order>
+    <genStep Class="TorannMagic.Royalty.GenStep_CovenHiddenCircle"><count>1</count><nearMapCenter>true</nearMapCenter></genStep>
+  </GenStepDef>
+</Defs>

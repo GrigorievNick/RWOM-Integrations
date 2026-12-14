@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_CrossingAssault>暗殺者ギルドが東岸に到達しました。襲撃部隊は橋を渡って軍旗を破壊しようとしています。</TM_Royalty_CrossingAssault>
+  <TM_Royalty_CrossingAssaultLabel>ギルドが渡河拠点を襲撃</TM_Royalty_CrossingAssaultLabel>
+  <TM_Royalty_CrossingProgress>防衛時間: {0} / 4時間。</TM_Royalty_CrossingProgress>
+  <TM_Royalty_CrossingReached>軍旗周辺の西岸を死守してください。自立行動可能な入植者が軍旗の近くに立っている時間のみが4時間の防衛時間にカウントされます。</TM_Royalty_CrossingReached>
+  <TM_Royalty_CrossingReachedLabel>騎士団の渡河拠点</TM_Royalty_CrossingReachedLabel>
+  <TM_Royalty_CrossingRelief>渡河拠点を守り抜きました。戦士騎士団の救援部隊が橋の警備を引き継ぎました。</TM_Royalty_CrossingRelief>
+  <TM_Royalty_CrossingReliefLabel>渡河拠点に騎士団の増援が到着</TM_Royalty_CrossingReliefLabel>
+  <TM_Royalty_CrossingSecured>騎士団が確保した渡河拠点</TM_Royalty_CrossingSecured>
+</LanguageData>

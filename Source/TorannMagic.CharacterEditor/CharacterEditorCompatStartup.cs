@@ -1,51 +1,46 @@
 using System;
-using System.Linq;
 using HarmonyLib;
 using RimWorld;
 using Verse;
 
 namespace TorannMagic.Integrations.CharacterEditorCompat
 {
-    // Loaded only when Character Editor is active (LoadFolders
-    // IfModActive="void.charactereditor"). Opening the CE editor shows a small
-    // draggable "grant class" strip next to it; the button opens the full
-    // class picker. The strip watches the vanilla window stack and closes
-    // itself when the CE editor closes. No CE-internal UI patching — the
-    // adapter only touches the public StartEditor entry and reads the editor
-    // window from the vanilla stack, so CE updates cannot break it. Without
-    // CE it never loads at all.
     [StaticConstructorOnStartup]
     internal static class CharacterEditorCompatStartup
     {
-        internal static void OpenPicker()
-        {
-            if (Find.WindowStack.Windows.OfType<RWoMClassGrantWindow>().Any()) return;
-            Find.WindowStack.Add(new RWoMClassGrantWindow());
-        }
-
         static CharacterEditorCompatStartup()
         {
             try
             {
-                var editorType = AccessTools.TypeByName("CharacterEditor.CEditor");
-                var startEditor = AccessTools.Method(editorType, "StartEditor");
-                if (editorType == null || startEditor == null)
+                var type = AccessTools.TypeByName("CharacterEditor.TraitTool");
+                var add = type == null ? null : AccessTools.Method(type, "AddTrait",
+                    new[] { typeof(Pawn), typeof(TraitDef), typeof(TraitDegreeData), typeof(bool), typeof(bool), typeof(Trait) });
+                var remove = type == null ? null : AccessTools.Method(type, "RemoveTrait", new[] { typeof(Pawn), typeof(Trait) });
+                if (add == null || remove == null)
                 {
-                    Log.Warning("[RWoM Integrations] Character Editor entry point not found; grant strip disabled.");
+                    Log.Warning("[RWoM Integrations] Character Editor trait methods not found; trait bridge disabled.");
                     return;
                 }
                 var harmony = new Harmony("huginn.rwom.integrations.charactereditor");
-                harmony.Patch(startEditor,
-                    postfix: new HarmonyMethod(typeof(CharacterEditorCompatStartup),
-                        nameof(CharacterEditorCompatStartup.EditorOpened)));
-                Log.Message("[RWoM Integrations] Character Editor class-grant bridge active.");
+                foreach (var method in new[] { add, remove })
+                    harmony.Patch(method,
+                        prefix: new HarmonyMethod(typeof(CharacterEditorCompatStartup), nameof(Before)),
+                        finalizer: new HarmonyMethod(typeof(CharacterEditorCompatStartup), nameof(After)));
+                Log.Message("[RWoM Integrations] Character Editor trait synchronization active.");
+                CharacterEditorSummaryPanel.Install(harmony);
             }
             catch (Exception error)
             {
                 Log.Warning("[RWoM Integrations] Character Editor bridge failed to initialize: " + error);
             }
         }
-
-        private static void EditorOpened() => OpenPicker();
+        private static void Before(Pawn __0, out TorannMagic.ClassProgression.EditorClassChange.Snapshot __state) => __state = CharacterEditorTraitBridge.Before(__0);
+        // Balance snapshots even if CE fails after mutating traits. Preserve its exception.
+        private static Exception After(Pawn __0, TorannMagic.ClassProgression.EditorClassChange.Snapshot __state, Exception __exception)
+        {
+            try { CharacterEditorTraitBridge.After(__0, __state); }
+            catch (Exception error) { Log.Error("[RWoM Integrations] Character Editor class synchronization failed: " + error); }
+            return __exception;
+        }
     }
 }

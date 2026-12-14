@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="ResourceBase">
+    <defName>TM_Royalty_OrderCaravanSupplies</defName>
+    <label>sealed Order supplies</label>
+    <description>The original crate entrusted to the Order caravan. Deliver it to the marked depot with the quartermaster and pack animal.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <graphicData>
+      <texPath>Things/Building/Ruins/AncientHermeticCrate</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(0.85,1)</drawSize>
+    </graphicData>
+    <stackLimit>1</stackLimit>
+    <tradeability>None</tradeability>
+    <statBases><MarketValue>0</MarketValue><Mass>12</Mass><Flammability>0.3</Flammability></statBases>
+  </ThingDef>
+  <SitePartDef>
+    <defName>TM_Royalty_OrderSupplyDepot</defName>
+    <label>Order supply depot</label>
+    <description>The Order will receive its quartermaster, pack animal and sealed supplies here.</description>
+    <siteTexture>World/WorldObjects/Sites/Outpost</siteTexture>
+    <gravShipsCanLandOn>false</gravShipsCanLandOn>
+  </SitePartDef>
+  <GenStepDef>
+    <defName>TM_Royalty_OrderSupplyDepot</defName>
+    <linkWithSite>TM_Royalty_OrderSupplyDepot</linkWithSite>
+    <order>1600</order>
+    <genStep Class="TorannMagic.Royalty.GenStep_OrderSupplyDepot"><count>1</count><nearMapCenter>true</nearMapCenter></genStep>
+  </GenStepDef>
+</Defs>

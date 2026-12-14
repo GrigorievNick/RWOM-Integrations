@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_OrderForgedBlade.label>lâmina encomendada da Ordem</TM_Royalty_OrderForgedBlade.label>
+  <TM_Royalty_OrderForgedBlade.description>Uma lâmina recém-forjada encomendada pela Ordem de Guerreiros. Deve ser entregue juntamente com o armeiro para inspeção.</TM_Royalty_OrderForgedBlade.description>
+  <TM_Royalty_OrderFieldForge.label>forja de campanha da Ordem</TM_Royalty_OrderFieldForge.label>
+  <TM_Royalty_OrderFieldForge.description>Uma forja dedicada à encomenda com um lingote de aço reservado. Leve até aqui o armeiro designado pela Ordem para a utilizar.</TM_Royalty_OrderFieldForge.description>
+</LanguageData>

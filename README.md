@@ -4,6 +4,12 @@ This directory is an independent RimWorld 1.7 mod, not another load folder of th
 
 ## Current contents
 
+- Combat Extended: Engineer Weapon creates a separate copy with an empty magazine and supports CE reloads, fire modes and ammunition. Suppressing Fire, Buckshot and compatible Sniper and Ranger shots use CE ammunition. Mk203 uses its own grenade and retains its cooldown across saves. The adapter also handles RWoM projectile reflection, Odyssey shields, golem armor, magic apparel and faction ammunition. Tested with [Combat Extended 17.0.0.0 for RimWorld 1.7](https://steamcommunity.com/sharedfiles/filedetails/?id=3822862833). Load Integrations after CE and use the matching RWoM Content release.
+
+- Super Soldier weapon compatibility: **RWoM Integrations → Weapon compatibility** opens a searchable ranged-weapon catalog with mod filtering. Set Auto, Disabled, Pistol, Rifle or Shotgun per weapon; explicit choices override name/XML rules, while Auto restores existing matching (including literal `*`). Overrides are stored in mod settings, not weapon XML or pawn saves, and missing weapon mods retain their entries. The same window previews Power 0–15 using Content's actual enhancement formulas, showing baseline/enhanced/delta and integer-rounding explanations. This is a definition-based forecast, not final projectile damage or DPS; custom attack mechanics may be unknown. It does not grant specializations or ranks. Search/preview work during Multiplayer sessions, but category/reset edits are locked then; all peers must configure matching overrides before starting, with no automatic settings sync promised. Requires the matching Content build exposing `SuperSoldierWeapons`; Core is unchanged.
+
+- Character Editor: editing a class trait in its normal trait list synchronizes RWoM immediately, including before landing. The former floating class-grant picker is removed. Replacing a classic class resets its experience, levels and upgrades. Replacing an enrolled beta class within the same domain preserves XP and level, resets upgrades and grants one unspent point per retained level; changing between magic and might starts at zero. Removing a beta class retains a saved experience credit until the next class selection, so remove-then-add also works across a save. Independently learned standalone scroll spells remain learned with their upgrades reset. Ordinary trait edits do not respec the pawn. Spirit transformations, gene-owned classes and unsupported beta foundations are refused without replacing the saved owners. Requires the matching Content release containing `EditorClassChange`; Core is unchanged.
+
 - Gizmo Finder: optional RWoM spell-name and internal-ID search aliases. Settings under **RWoM Integrations → Gizmo Finder** independently control additional search names and button captions (original, spell name, or spell name + ID). Defaults preserve captions and enable both aliases. Existing and displayed captions remain searchable. Changes apply immediately and settings persist across restarts; no spells are granted or removed. Only RWoM `Command_PawnAbility` buttons are adapted. Without a compatible Gizmo Finder search interface the adapter stays inactive. This does not claim to fix the unresolved report of missing learned spells or compact-grid clipping.
 
 - MedPod: excludes Arcane Weakness from treatment, when the original MedPod name gate matches.
@@ -18,7 +24,10 @@ This directory is an independent RimWorld 1.7 mod, not another load folder of th
 - HAR: existing RWoM race/backstory trait restrictions, with actual race-type detection.
 - Pawnmorpher: retain progression components during race reconciliation.
 - Giddy-Up / Simple Sidearms: mounting and remembered-weapon bridges, including the installed 1.7 forks.
-- Legacy policies: existing Prison Labor, No Job Authors and Children hooks; legacy name gates retained.
+- Colony Manager Redux: optional magicyte deposit estimates and saved mining-order ownership repair. Ordinary magofuel production uses the manager's refinery bills; stock targets count physical items, not tank reserves or virtual mana. Verified with Colony Manager Redux 0.24.1 and Laboratory 0.28.0 on RimWorld 1.7.
+- Smithing Framework: preserves source spell-knowledge requirements when creating charged staves, excludes temporary technomancer weapon copies, and enables the framework's native refinement path for craftable RWoM weapons/apparel while retaining their original components. Rank costs, manual outcomes and failure/destruction remain owned by Smithing. Refit/refinement does not refill charges or change learned spells. Tested provider is 0.2.0 (its Workshop package lists 1.6) on RimWorld 1.7; this is not a guarantee for other provider versions.
+- No Job Authors (`doug.nojobauthors`): enable RWoM Integrations to resume shared unfinished Arcane Forge items. The bridge follows the provider's per-recipe quality exclusion and retains bill, skill, mana, reservation and ritual participant requirements. Without Integrations, the provider hides the author while RWoM retains its ordinary author check.
+- Legacy policies: existing Prison Labor and Children hooks; legacy name gates retained.
 - Multiplayer: conditional synchronization adapter, with the original public Content facades retained.
 - Isekai Dungeons: conditional RWoM dungeon definitions; no duplicate leveling bonuses.
 - Logging Framework: optional provider backend with safe Content-owned fallback.
@@ -42,6 +51,16 @@ Keep matched main/integration versions. Roll back both from the installation bac
 
 ## Development
 
+### Discord Presence
+
+With `neko.discordpresence`, an optional XML root supplies research-based state text for arcane fundamentals, arcane forging and portals. It describes unlocked research, not a claim that a pawn is currently crafting or teleporting. Priorities 10–12 yield to the host's world-map and threat messages. The host controls private mode and "mod texts"; this package adds no Discord sender or background callback. English defaults and Russian translations are included. Delivered in Integrations 1.7.2.2; see `../docs/integrations/CHANGELOG.md` for verification scope.
+
+### Distinct Need Bars and Animated
+
+Optional styles cover mana, stamina, spirit, travel, golem energy/rage and mana-potion/syrrium dependencies. Existing RWoM icons are reused. A scoped drawing adapter connects the three custom resource bars to the provider's layout and fill extension points, retaining RWoM's threshold calculations, instant markers and tooltips. The remaining needs use the provider's vanilla drawing integration.
+
+Animated remains optional: smoothing and low-resource wiggle/glow use its settings and RWoM's native threshold markers. Low golem rage is not treated as depletion. No alternate low/empty icon artwork is added. Resource values, capacity, regeneration and saves are unchanged. The 1.6-targeted vendor assemblies need RimWorld 1.7's compatibility loader; native graphical checks are used instead of claiming a raw headless DLL load is representative.
+
 The active plan is `../docs/integrations/plan.md`. Test through the parent repository's `tests/run-regression-tests.ps1` with an external artifacts directory and filter `IntegrationPackage,StaminaPotionAddictionNeed`. Test target absence and presence and preserve existing patch semantics. New compatibility features are separate tasks from extraction.
 
 Do not move persisted C# types without native save/load proof. Keep third-party types out of Core contracts. Do not automatically modify the player's ModsConfig.
@@ -60,7 +79,7 @@ The optional race-comp pruning patch belongs to Integrations. It preserves the o
 
 ### Isekai Dungeons
 
-The existing RWoM dungeon definitions now belong to the conditional `v1.7/IsekaiCompat` root, enabled only by `Poupun.IsekaiDungeonsAddon`. Definitions and names are unchanged; this package adds no second bonus implementation. The external exact-name compatibility gate is not fixed by this move. General grimoire drawing helpers remain in Content. Keep matching package versions so the old Content copy and this copy cannot load together.
+The existing RWoM dungeon definitions belong to the conditional `v1.7/IsekaiCompat` root, enabled only by `Poupun.IsekaiDungeonsAddon`. Definitions and names are unchanged; this package adds no second bonus implementation. Since Integrations 1.7.2.13, an early name alias lets exact-name XML checks for `A RimWorld of Magic` recognize the active `A RimWorld of Magic (Continued)` package with ID `Torann.ARimworldOfMagic`. It is installed before XML patches; inactive packages and unrelated names retain native results. Content's visible name and the external Workshop files are unchanged. General grimoire drawing helpers remain in Content. Keep matching package versions so the old Content copy and this copy cannot load together.
 
 ### Logging Framework
 
@@ -87,6 +106,10 @@ The Content `TM_Log.TryWriteExternal` hook returns false unless an adapter accep
 6. Keep callbacks read-only unless the contract explicitly grants mutation. For cast admission, Core CastOwnership providers must not cast, spend resources or alter registrations during a query.
 
 ### Persistence and resource ownership
+
+Vanilla Achievements Expanded (`vanillaexpanded.achievements`): optional RWoM tab with six milestones for class dedication, mastery, ascension, Warrior-Mage mastery, paid Spirit rebirth and magical gravship departure. Class milestones use the new progression's committed gameplay transactions. Existing classes, imports and Character Editor grants do not retroactively award achievements; the debug class roster may award them when it invokes normal enrollment. VAE owns points and unlocked cards, shared across all maps in the save. English and Russian card text is included. Without VAE, neither its optional definitions nor the separate `TorannMagic.Achievements` assembly loads.
+
+Jewelry (`kikohi.jewelry`): diamonds, rubies and sapphires can replace jade 1:1 in the 44 scoped RWoM recipes (including Arcane Inspiration), and grant the jade spell-success bonus when used as circle material. New bills offer all four materials. Existing bills retain jade-only behavior until the player enables gems; a saved per-bill marker preserves later filter choices. This does not change Enchanter Stone, meteor resources or other mods' recipes.
 
 Do not rename serialized namespaces, assembly identities, defNames or Scribe keys during extraction. The VGE assembly remains `TorannMagic.VGE`; its components continue to derive from the same Content gameplay classes. Saved oxygen payment remains on the Content pump. A successful adapter move must not pay again, duplicate projectiles, lose passengers or reconstruct pawn progression from default values.
 

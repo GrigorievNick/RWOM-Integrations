@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <!-- State only. Host world-map (40), threat (80), privacy and mod-text settings retain precedence. -->
+  <NekoDiscordPresence.PresenceTextDef>
+    <defName>RWoM_Presence_Arcane</defName>
+    <context>InGame</context>
+    <priority>10</priority>
+    <requiredMods><li>Torann.ARimworldOfMagic</li></requiredMods>
+    <requiredResearch><li>TM_ArcaneFundamentals</li></requiredResearch>
+    <state>A colony of magic · {date}</state>
+  </NekoDiscordPresence.PresenceTextDef>
+  <NekoDiscordPresence.PresenceTextDef>
+    <defName>RWoM_Presence_Forge</defName>
+    <context>InGame</context>
+    <priority>11</priority>
+    <requiredMods><li>Torann.ARimworldOfMagic</li></requiredMods>
+    <requiredResearch><li>TM_ArcaneForging</li></requiredResearch>
+    <state>Arcane forging unlocked · {date}</state>
+  </NekoDiscordPresence.PresenceTextDef>
+  <NekoDiscordPresence.PresenceTextDef>
+    <defName>RWoM_Presence_Portals</defName>
+    <context>InGame</context>
+    <priority>12</priority>
+    <requiredMods><li>Torann.ARimworldOfMagic</li></requiredMods>
+    <requiredResearch><li>TM_Portals</li></requiredResearch>
+    <state>A colony with portal magic · {date}</state>
+  </NekoDiscordPresence.PresenceTextDef>
+</Defs>

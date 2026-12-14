@@ -1,0 +1,50 @@
+<Defs>
+  <DistinctNeedBars.Styles.NeedBarStyleDef>
+    <defName>RWoM_NeedStyle_TM_Mana</defName>
+    <need>TM_Mana</need>
+    <fillColor>(176, 128, 232)</fillColor>
+    <iconTexPath>Ideology/Mages</iconTexPath>
+  </DistinctNeedBars.Styles.NeedBarStyleDef>
+  <DistinctNeedBars.Styles.NeedBarStyleDef>
+    <defName>RWoM_NeedStyle_TM_Stamina</defName>
+    <need>TM_Stamina</need>
+    <fillColor>(224, 188, 96)</fillColor>
+    <iconTexPath>Ideology/Fighters</iconTexPath>
+  </DistinctNeedBars.Styles.NeedBarStyleDef>
+  <DistinctNeedBars.Styles.NeedBarStyleDef>
+    <defName>RWoM_NeedStyle_TM_SpiritND</defName>
+    <need>TM_SpiritND</need>
+    <fillColor>(104, 200, 192)</fillColor>
+    <iconTexPath>Other/SpiritMark</iconTexPath>
+  </DistinctNeedBars.Styles.NeedBarStyleDef>
+  <DistinctNeedBars.Styles.NeedBarStyleDef>
+    <defName>RWoM_NeedStyle_TM_Travel</defName>
+    <need>TM_Travel</need>
+    <fillColor>(128, 188, 112)</fillColor>
+    <iconTexPath>Items/SpellItems/Scroll_Blink</iconTexPath>
+  </DistinctNeedBars.Styles.NeedBarStyleDef>
+  <DistinctNeedBars.Styles.NeedBarStyleDef>
+    <defName>RWoM_NeedStyle_TM_GolemEnergy</defName>
+    <need>TM_GolemEnergy</need>
+    <fillColor>(112, 176, 224)</fillColor>
+    <iconTexPath>Other/SpiritMark</iconTexPath>
+  </DistinctNeedBars.Styles.NeedBarStyleDef>
+  <DistinctNeedBars.Styles.NeedBarStyleDef>
+    <defName>RWoM_NeedStyle_TM_GolemRage</defName>
+    <need>TM_GolemRage</need>
+    <fillColor>(224, 124, 96)</fillColor>
+    <iconTexPath>Ideology/Fighters</iconTexPath>
+  </DistinctNeedBars.Styles.NeedBarStyleDef>
+  <DistinctNeedBars.Styles.NeedBarStyleDef>
+    <defName>RWoM_NeedStyle_Chemical_ManaPotion</defName>
+    <need>Chemical_ManaPotion</need>
+    <fillColor>(176, 128, 232)</fillColor>
+    <iconTexPath>UI/Icons/Genes/Chemicals/ManaPotion/ChemicalDependency</iconTexPath>
+  </DistinctNeedBars.Styles.NeedBarStyleDef>
+  <DistinctNeedBars.Styles.NeedBarStyleDef>
+    <defName>RWoM_NeedStyle_Chemical_Syrrium</defName>
+    <need>Chemical_Syrrium</need>
+    <fillColor>(132, 192, 220)</fillColor>
+    <iconTexPath>UI/Icons/Genes/Chemicals/TM_SyrriumChemical/ChemicalDependency</iconTexPath>
+  </DistinctNeedBars.Styles.NeedBarStyleDef>
+</Defs>

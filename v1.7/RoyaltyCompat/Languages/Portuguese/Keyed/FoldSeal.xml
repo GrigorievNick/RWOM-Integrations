@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_FoldRestoreSeal>Restaurar selo protetor</TM_Royalty_FoldRestoreSeal>
+  <TM_Royalty_FoldSealDamaged>O selo protetor está danificado.</TM_Royalty_FoldSealDamaged>
+  <TM_Royalty_FoldSealNeedsOffering>requer um selo acessível e uma pilha de {0} de magicite bruta</TM_Royalty_FoldSealNeedsOffering>
+  <TM_Royalty_FoldSealRestored>O selo protetor foi restaurado.</TM_Royalty_FoldSealRestored>
+</LanguageData>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+<TM_Royalty_CovenVaultRelease>Release vault seal</TM_Royalty_CovenVaultRelease>
+  <TM_Royalty_CovenVaultStatus>Vault seals released: {0}/2</TM_Royalty_CovenVaultStatus>
+</LanguageData>

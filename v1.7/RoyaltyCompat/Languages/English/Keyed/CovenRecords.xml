@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+<TM_Royalty_RecordsCollapseLabel>The archive wards are collapsing</TM_Royalty_RecordsCollapseLabel>
+  <TM_Royalty_RecordsCollapse>The wards will ignite in six hours. Get every original record off this map before then.</TM_Royalty_RecordsCollapse>
+  <TM_Royalty_RecordsDelivered>Archive records delivered: {0}/{1}.</TM_Royalty_RecordsDelivered>
+</LanguageData>

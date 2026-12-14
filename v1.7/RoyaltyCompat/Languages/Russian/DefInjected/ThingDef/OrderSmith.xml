@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_OrderForgedBlade.label>заказанный клинок Ордена</TM_Royalty_OrderForgedBlade.label>
+  <TM_Royalty_OrderForgedBlade.description>Только что выкованный клинок для Ордена воинов. Доставьте его вместе с оружейником для приёмки.</TM_Royalty_OrderForgedBlade.description>
+  <TM_Royalty_OrderFieldForge.label>полевая кузница Ордена</TM_Royalty_OrderFieldForge.label>
+  <TM_Royalty_OrderFieldForge.description>Кузница для заказанного клинка с выделенной заготовкой из стали. Приведите сюда оружейника, которого прислал Орден.</TM_Royalty_OrderFieldForge.description>
+</LanguageData>

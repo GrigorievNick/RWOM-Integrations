@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Permit_ArcaneFold_MagicyteSupply.label>マジサイト補給</TM_Permit_ArcaneFold_MagicyteSupply.label>
+  <TM_Permit_ArcaneFold_MagicyteSupply.description>未加工マジサイト60個の輸送を要請します。</TM_Permit_ArcaneFold_MagicyteSupply.description>
+  <TM_Permit_WarriorOrder_FieldSupplies.label>野戦補給物資</TM_Permit_WarriorOrder_FieldSupplies.label>
+  <TM_Permit_WarriorOrder_FieldSupplies.description>非常用食品12個と医薬品6個の輸送を要請します。</TM_Permit_WarriorOrder_FieldSupplies.description>
+  <TM_Permit_DarkCoven_ReagentCache.label>触媒物資パック</TM_Permit_DarkCoven_ReagentCache.label>
+  <TM_Permit_DarkCoven_ReagentCache.description>未加工マジサイト40個とマナポーション2本の物資投下を要請します。</TM_Permit_DarkCoven_ReagentCache.description>
+  <TM_Permit_AssassinGuild_EquipmentCache.label>工作装備パック</TM_Permit_AssassinGuild_EquipmentCache.label>
+  <TM_Permit_AssassinGuild_EquipmentCache.description>スモークランチャー1丁、医薬品3個、非常用食品6個が入った物資パックを要請します。</TM_Permit_AssassinGuild_EquipmentCache.description>
+  <TM_Permit_ArcaneFold_ScrollSelection.label>書庫の発動用巻物</TM_Permit_ArcaneFold_ScrollSelection.label>
+  <TM_Permit_ArcaneFold_ScrollSelection.description>書庫から発動用の巻物を1つ選択して取り寄せます：「ヒール」「ブリンク」「浄化」。</TM_Permit_ArcaneFold_ScrollSelection.description>
+  <TM_Permit_WarriorOrder_Arsenal.label>騎士団の武器庫</TM_Permit_WarriorOrder_Arsenal.label>
+  <TM_Permit_WarriorOrder_Arsenal.description>騎士団の武器庫から武器を1つ選択して取り寄せます：エレファントスピア、ゾウの牙、またはエレファントボウ。</TM_Permit_WarriorOrder_Arsenal.description>
+  <TM_Permit_DarkCoven_ForbiddenScroll.label>禁断の巻物</TM_Permit_DarkCoven_ForbiddenScroll.label>
+  <TM_Permit_DarkCoven_ForbiddenScroll.description>ネクロマンサーの巻物「集団死体吸収」の極秘配送を要請します。</TM_Permit_DarkCoven_ForbiddenScroll.description>
+  <TM_Permit_AssassinGuild_Intelligence.label>標的の諜報調査</TM_Permit_AssassinGuild_Intelligence.label>
+  <TM_Permit_AssassinGuild_Intelligence.description>進行中の契約地点における防衛戦力の調査報告をギルドに要請します。</TM_Permit_AssassinGuild_Intelligence.description>
+  <TM_Permit_ArcaneFold_FieldHealer.label>従軍治癒師の派遣要請</TM_Permit_ArcaneFold_FieldHealer.label>
+  <TM_Permit_ArcaneFold_FieldHealer.description>シャトルで従軍治癒師を3日間派遣してもらいます。入植者の治療や外科手術を行えます。期間終了時は帰還シャトルへ搭乗させてください。</TM_Permit_ArcaneFold_FieldHealer.description>
+  <TM_Permit_WarriorOrder_DefenseSquad.label>騎士団防衛隊の要請</TM_Permit_WarriorOrder_DefenseSquad.label>
+  <TM_Permit_WarriorOrder_DefenseSquad.description>コロニーを防衛するため、戦士騎士団の騎士3名を呼び寄せます。</TM_Permit_WarriorOrder_DefenseSquad.description>
+  <TM_Permit_DarkCoven_BoundElemental.label>大地のエレメンタル召喚</TM_Permit_DarkCoven_BoundElemental.label>
+  <TM_Permit_DarkCoven_BoundElemental.description>円環の刻印を発動して下位の大地のエレメンタルを召喚します。要請者のコロニーを12時間防衛します。</TM_Permit_DarkCoven_BoundElemental.description>
+  <TM_Permit_AssassinGuild_FieldScout.label>ギルド斥候の派遣要請</TM_Permit_AssassinGuild_FieldScout.label>
+  <TM_Permit_AssassinGuild_FieldScout.description>進行中のギルド契約地点にいる間、斥候を1名呼び寄せます。最大1日間（または現地離脱・契約終了まで）探索や戦闘を指揮できます。</TM_Permit_AssassinGuild_FieldScout.description>
+  <TM_Permit_ArcaneFold_ArchiveMarket.label>制限書庫市場の開放</TM_Permit_ArcaneFold_ArchiveMarket.label>
+  <TM_Permit_ArcaneFold_ArchiveMarket.description>秘術結社の制限付き軌道カタログへのアクセスを要請します。希少な典籍、発動用の巻物、マジサイトを取り扱っており、通常の軌道交易システムを使ってシルバーで購入できます。</TM_Permit_ArcaneFold_ArchiveMarket.description>
+  <TM_Permit_WarriorOrder_CaravanEscort.label>キャラバン護衛要請</TM_Permit_WarriorOrder_CaravanEscort.label>
+  <TM_Permit_WarriorOrder_CaravanEscort.description>キャラバンの現在の目的地まで、最大7日間、騎士2名の同行を要請します。襲撃時には味方として戦い、目的地に到着するか進路を変更すると離脱します。</TM_Permit_WarriorOrder_CaravanEscort.description>
+  <TM_Permit_DarkCoven_Ritualist.label>魔女団の儀式術師派遣</TM_Permit_DarkCoven_Ritualist.label>
+  <TM_Permit_DarkCoven_Ritualist.description>進行中の魔女団契約マップにいる間、武装した魔女団の術師を要請します。1日経過するか、現地を離れるか、契約を完了するまで遠征隊に同行します。</TM_Permit_DarkCoven_Ritualist.description>
+  <TM_Permit_AssassinGuild_Extraction.label>回収シャトルの要請</TM_Permit_AssassinGuild_Extraction.label>
+  <TM_Permit_AssassinGuild_Extraction.description>進行中のギルド契約マップに標識のないシャトルを呼び寄せます。遠征隊を搭乗させ、通常の発進操作で目的地を指定できます。</TM_Permit_AssassinGuild_Extraction.description>
+  <TM_Permit_ArcaneFold_MasterTome.label>達人の典籍の特注</TM_Permit_ArcaneFold_MasterTome.label>
+  <TM_Permit_ArcaneFold_MasterTome.description>制限書庫から『達人の典籍』を1冊選択して取り寄せます：アルカニスト、クロノマンサー、またはエンチャンター。</TM_Permit_ArcaneFold_MasterTome.description>
+  <TM_Permit_WarriorOrder_MarshalArmory.label>騎士団の最高武具特注</TM_Permit_WarriorOrder_MarshalArmory.label>
+  <TM_Permit_WarriorOrder_MarshalArmory.description>大元帥の武器庫から装備を1つ選択して取り寄せます：スランボサーベル、スランボボウ、またはロイヤルアーマー。</TM_Permit_WarriorOrder_MarshalArmory.description>
+  <TM_Permit_DarkCoven_RelicOfTheCircle.label>円環の聖遺物拝領</TM_Permit_DarkCoven_RelicOfTheCircle.label>
+  <TM_Permit_DarkCoven_RelicOfTheCircle.description>極秘配送される聖遺物を1つ選択します：「魂の宝珠」「死霊の宝珠」または「悪意の指輪」。</TM_Permit_DarkCoven_RelicOfTheCircle.description>
+  <TM_Permit_AssassinGuild_OperationSquad.label>ギルド作戦部隊の雇用</TM_Permit_AssassinGuild_OperationSquad.label>
+  <TM_Permit_AssassinGuild_OperationSquad.description>現在の作戦のためにギルドの追跡者、シャドウメイジ、スペルブレードを雇い入れます。1日経過するか、現地を離れるか、契約が完了すると撤収します。</TM_Permit_AssassinGuild_OperationSquad.description>
+</LanguageData>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <PawnKindDef ParentName="SeerBase">
+    <defName>TM_FoldFieldHealer</defName>
+    <label>Fold field healer</label>
+    <combatPower>50</combatPower>
+    <chemicalAddictionChance>0</chemicalAddictionChance>
+    <minGenerationAge>23</minGenerationAge>
+    <initialWillRange>1~3</initialWillRange>
+    <initialResistanceRange>8~14</initialResistanceRange>
+    <requiredWorkTags>
+      <li>Caring</li>
+    </requiredWorkTags>
+    <apparelMoney>350~500</apparelMoney>
+    <apparelTags>
+      <li>IndustrialBasic</li>
+    </apparelTags>
+    <skills>
+      <li><skill>Medicine</skill><range>14~18</range></li>
+    </skills>
+  </PawnKindDef>
+</Defs>

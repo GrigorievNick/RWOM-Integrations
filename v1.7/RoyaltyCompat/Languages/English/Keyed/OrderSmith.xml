@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_OrderForgeBlade>Forge the commissioned blade</TM_Royalty_OrderForgeBlade>
+  <TM_Royalty_OrderSmithOnly>only {0} can forge this blade</TM_Royalty_OrderSmithOnly>
+  <TM_Royalty_OrderForgeRequirements>requires a usable forge, the billet and an able escort</TM_Royalty_OrderForgeRequirements>
+  <TM_Royalty_OrderBladeForged>{0} forged the commissioned blade. Bring the weaponsmith and the blade back to the accepting colony.</TM_Royalty_OrderBladeForged>
+</LanguageData>

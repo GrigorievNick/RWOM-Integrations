@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <AchievementsExpanded.AchievementTabDef>
+    <defName>TM_RWoM_Achievements</defName>
+    <label>RWoM</label>
+    <order>40</order>
+  </AchievementsExpanded.AchievementTabDef>
+  <AchievementsExpanded.AchievementDef>
+    <defName>TM_Achievement_dedication</defName>
+    <label>A Chosen Path</label>
+    <description>Earn your first class foundation through gameplay in the new progression system.</description>
+    <points>10</points>
+    <texPath>Other/ClassTextures/CustomMageMark</texPath>
+    <order>0</order>
+    <tab>TM_RWoM_Achievements</tab>
+    <tracker Class="TorannMagic.Achievements.RWoMMilestoneTracker">
+      <milestone>dedication</milestone>
+    </tracker>
+  </AchievementsExpanded.AchievementDef>
+  <AchievementsExpanded.AchievementDef>
+    <defName>TM_Achievement_mastery</defName>
+    <label>Master of the Art</label>
+    <description>Advance a class from adept to master through its completed training.</description>
+    <points>20</points>
+    <texPath>Ideology/Mages</texPath>
+    <order>1</order>
+    <tab>TM_RWoM_Achievements</tab>
+    <tracker Class="TorannMagic.Achievements.RWoMMilestoneTracker">
+      <milestone>mastery</milestone>
+    </tracker>
+  </AchievementsExpanded.AchievementDef>
+  <AchievementsExpanded.AchievementDef>
+    <defName>TM_Achievement_ascension</defName>
+    <label>Beyond Mastery</label>
+    <description>Complete a class ascension after reaching mastery.</description>
+    <points>30</points>
+    <texPath>Other/ClassTextures/brightMageMark</texPath>
+    <order>2</order>
+    <tab>TM_RWoM_Achievements</tab>
+    <tracker Class="TorannMagic.Achievements.RWoMMilestoneTracker">
+      <milestone>ascension</milestone>
+    </tracker>
+  </AchievementsExpanded.AchievementDef>
+  <AchievementsExpanded.AchievementDef>
+    <defName>TM_Achievement_hybrid</defName>
+    <label>Two Arts, One Path</label>
+    <description>Reach mastery on the Warrior-Mage Wanderer path.</description>
+    <points>30</points>
+    <texPath>Other/ClassTextures/CustomFighterMark</texPath>
+    <order>3</order>
+    <tab>TM_RWoM_Achievements</tab>
+    <tracker Class="TorannMagic.Achievements.RWoMMilestoneTracker">
+      <milestone>hybrid</milestone>
+    </tracker>
+  </AchievementsExpanded.AchievementDef>
+  <AchievementsExpanded.AchievementDef>
+    <defName>TM_Achievement_rebirth</defName>
+    <label>Beyond the Mortal Coil</label>
+    <description>Complete a paid Spirit rebirth ritual for your colony.</description>
+    <points>30</points>
+    <texPath>Other/SpiritMark</texPath>
+    <order>4</order>
+    <tab>TM_RWoM_Achievements</tab>
+    <tracker Class="TorannMagic.Achievements.RWoMMilestoneTracker">
+      <milestone>rebirth</milestone>
+    </tracker>
+  </AchievementsExpanded.AchievementDef>
+  <AchievementsExpanded.AchievementDef>
+    <defName>TM_Achievement_ship</defName>
+    <label>Arcane Horizons</label>
+    <description>Launch a player-owned gravship powered by a magical gravengine.</description>
+    <points>20</points>
+    <texPath>Items/SpellItems/Scroll_Blink</texPath>
+    <order>5</order>
+    <tab>TM_RWoM_Achievements</tab>
+    <tracker Class="TorannMagic.Achievements.RWoMMilestoneTracker">
+      <milestone>ship</milestone>
+    </tracker>
+  </AchievementsExpanded.AchievementDef>
+</Defs>

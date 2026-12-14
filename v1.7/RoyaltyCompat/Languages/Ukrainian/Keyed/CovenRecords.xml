@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_RecordsCollapse>Охоронні чари спалахнуть за шість годин. Вивезіть усі оригінальні записи з цієї карти до того часу.</TM_Royalty_RecordsCollapse>
+  <TM_Royalty_RecordsCollapseLabel>Чари архіву руйнуються</TM_Royalty_RecordsCollapseLabel>
+  <TM_Royalty_RecordsDelivered>Доставлено архівних записів: {0}/{1}.</TM_Royalty_RecordsDelivered>
+</LanguageData>

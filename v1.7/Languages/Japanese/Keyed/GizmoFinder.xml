@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RWOMI_FinderUnavailable>これらの設定を使用するには、対応する検索インターフェースを備えた Gizmo Finder が必要です。</RWOMI_FinderUnavailable>
+  <RWOMI_FinderDescription>RWoMの呪文ボタンの表示名と、Gizmo Finder で追加検索できる名称を選択します。</RWOMI_FinderDescription>
+  <RWOMI_FinderLabel>呪文ボタンの表示名</RWOMI_FinderLabel>
+  <RWOMI_FinderMode_Original>元のボタン名</RWOMI_FinderMode_Original>
+  <RWOMI_FinderMode_SpellName>呪文名</RWOMI_FinderMode_SpellName>
+  <RWOMI_FinderMode_SpellNameAndId>呪文名 + 内部ID</RWOMI_FinderMode_SpellNameAndId>
+  <RWOMI_FinderSpellNames>呪文名でも検索可能にする</RWOMI_FinderSpellNames>
+  <RWOMI_FinderDefNames>内部IDでも検索可能にする</RWOMI_FinderDefNames>
+  <RWOMI_FinderSearchNote>表示中のボタン名と元のボタン名は常に検索対象になります。これらの設定は既存のRWoM呪文ボタンの表示・検索のみを変更し、アビリティを付与するものではありません。</RWOMI_FinderSearchNote>
+</LanguageData>

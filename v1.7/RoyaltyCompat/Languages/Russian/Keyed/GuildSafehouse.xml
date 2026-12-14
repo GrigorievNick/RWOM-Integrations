@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_SafehouseWarningLabel>Убежище раскрыто</TM_Royalty_SafehouseWarningLabel>
+  <TM_Royalty_SafehouseWarning>Преследователи Ковена отстают примерно на час. Оставьте агента Гильдии в убежище и защитите его, пока не остановите преследователей.</TM_Royalty_SafehouseWarning>
+  <TM_Royalty_SafehouseAttackLabel>Охотники Ковена у убежища</TM_Royalty_SafehouseAttackLabel>
+  <TM_Royalty_SafehouseAttack>Отряд Ковена добрался до убежища и идёт за агентом Гильдии. Остановите преследователей, чтобы шаттл смог сесть.</TM_Royalty_SafehouseAttack>
+</LanguageData>

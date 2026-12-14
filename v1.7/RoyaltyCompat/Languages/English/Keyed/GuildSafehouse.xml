@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_SafehouseWarningLabel>The safehouse has been found</TM_Royalty_SafehouseWarningLabel>
+  <TM_Royalty_SafehouseWarning>The Coven hunters are about an hour behind you. Keep the Guild agent at the safehouse and protect them until the pursuers are stopped.</TM_Royalty_SafehouseWarning>
+  <TM_Royalty_SafehouseAttackLabel>Coven hunters at the safehouse</TM_Royalty_SafehouseAttackLabel>
+  <TM_Royalty_SafehouseAttack>A Coven hunting party has reached the safehouse. They're coming for the Guild agent. Stop them to clear a landing zone for the shuttle.</TM_Royalty_SafehouseAttack>
+</LanguageData>

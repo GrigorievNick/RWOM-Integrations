@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_FoldSurveyNeedsEscort>需要可到达的界标，且当前地图上有一名可参战的护卫</TM_Royalty_FoldSurveyNeedsEscort>
+  <TM_Royalty_FoldSurveyRecorded>{0} 已拓录完符文。请护送研究员返回接取任务的殖民地。</TM_Royalty_FoldSurveyRecorded>
+  <TM_Royalty_FoldSurveyResearcherOnly>只有 {0} 能记录读数</TM_Royalty_FoldSurveyResearcherOnly>
+  <TM_Royalty_FoldSurveyStudy>拓录符文</TM_Royalty_FoldSurveyStudy>
+</LanguageData>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_LightWatchpost>Зажечь сигнальную жаровню</TM_Royalty_LightWatchpost>
+  <TM_Royalty_LightWatchpostGuards>на посту осталась боеспособная охрана Гильдии</TM_Royalty_LightWatchpostGuards>
+  <TM_Royalty_WatchpostGarrisonLabel>На пост прибыл гарнизон Ордена</TM_Royalty_WatchpostGarrisonLabel>
+  <TM_Royalty_WatchpostGarrison>По сигналу прибыл новый гарнизон. Орден воинов снова контролирует сторожевой пост.</TM_Royalty_WatchpostGarrison>
+  <TM_Royalty_WatchpostReclaimed>возвращённый сторожевой пост Ордена</TM_Royalty_WatchpostReclaimed>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <TM_Royalty_CovenCargo.label>cargamento del Aquelarre</TM_Royalty_CovenCargo.label>
+  <TM_Royalty_CovenCargo.description>El cargamento sellado original que el Gremio quiere recibir.</TM_Royalty_CovenCargo.description>
+  <TM_Royalty_CargoDecoy.label>cargamento de réplica del Gremio</TM_Royalty_CargoDecoy.label>
+  <TM_Royalty_CargoDecoy.description>Una réplica del cargamento del Aquelarre preparada para un contrato específico del Gremio de Asesinos. Llévala al depósito marcado para sustituir el original.</TM_Royalty_CargoDecoy.description>
+  <TM_Royalty_CovenCargoCrate.label>caja de envío sellada del Aquelarre</TM_Royalty_CovenCargoCrate.label>
+  <TM_Royalty_CovenCargoCrate.description>Una caja sellada en el depósito del Aquelarre. La réplica del Gremio permite a un colono retirar el cargamento y dejar la réplica dentro. Romper la caja destruye su contenido.</TM_Royalty_CovenCargoCrate.description>
+</LanguageData>
