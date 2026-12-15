@@ -55,20 +55,40 @@ public sealed class ArchiveMarketPermit : RoyalTitlePermitWorker
 
 public sealed class ArchiveTradeShip : TradeShip
 {
+    public const string ArchivePermitDefName = "TM_Permit_ArcaneFold_ArchiveMarket";
+
     public ArchiveTradeShip() { }
     internal ArchiveTradeShip(TraderKindDef stock, Faction sponsor) : base(stock, sponsor) { }
 
+    internal RoyalTitlePermitDef RequiredPermit =>
+        def?.permitRequiredForTrading ?? DefDatabase<RoyalTitlePermitDef>.GetNamedSilentFail(ArchivePermitDefName);
+
     internal static bool CanNegotiate(Pawn pawn, Faction faction, RoyalTitlePermitDef permit)
-        => pawn?.IsFreeColonist == true && faction?.def == permit.faction &&
+        => permit != null && pawn?.IsFreeColonist == true && faction?.def == permit.faction &&
             !faction.defeated && !faction.HostileTo(Faction.OfPlayer) &&
             pawn.royalty?.HasPermit(permit, faction) == true &&
-            pawn.royalty.GetCurrentTitle(faction)?.seniority >= permit.minTitle.seniority;
+            (permit.minTitle == null || pawn.royalty.GetCurrentTitle(faction)?.seniority >= permit.minTitle.seniority);
+
+    private static string RestrictedMessage()
+        => LanguageDatabase.activeLanguage != null && "TM_Royalty_ArchiveMarketRestricted".CanTranslate()
+            ? "TM_Royalty_ArchiveMarketRestricted".Translate().ToString()
+            : "Only a colonist with the Fold's archive privilege can use this market.";
+
+    protected override AcceptanceReport CanCommunicateWith(Pawn negotiator)
+    {
+        AcceptanceReport baseReport = base.CanCommunicateWith(negotiator);
+        if (!baseReport.Accepted)
+            return baseReport;
+        if (!CanNegotiate(negotiator, Faction, RequiredPermit))
+            return new AcceptanceReport(RestrictedMessage());
+        return AcceptanceReport.WasAccepted;
+    }
 
     public override void TryOpenComms(Pawn negotiator)
     {
-        if (!CanNegotiate(negotiator, Faction, def.permitRequiredForTrading))
+        if (!CanNegotiate(negotiator, Faction, RequiredPermit))
         {
-            Messages.Message("TM_Royalty_ArchiveMarketRestricted".Translate(), negotiator, MessageTypeDefOf.RejectInput);
+            Messages.Message(RestrictedMessage(), negotiator, MessageTypeDefOf.RejectInput);
             return;
         }
         base.TryOpenComms(negotiator);

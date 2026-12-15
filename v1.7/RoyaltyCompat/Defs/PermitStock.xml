@@ -3,11 +3,10 @@
   <TraderKindDef>
     <defName>TM_Royalty_ArchiveMarket</defName>
     <label>restricted archive market</label>
-    <orbital>true</orbital>
+    <orbital>false</orbital>
     <requestable>false</requestable>
     <commonality>0</commonality>
     <faction>Seers</faction>
-    <permitRequiredForTrading>TM_Permit_ArcaneFold_ArchiveMarket</permitRequiredForTrading>
     <stockGenerators>
       <li Class="StockGenerator_SingleDef"><thingDef>Silver</thingDef><countRange>1250~1750</countRange></li>
       <li Class="StockGenerator_SingleDef"><thingDef>RawMagicyte</thingDef><countRange>180~260</countRange></li>

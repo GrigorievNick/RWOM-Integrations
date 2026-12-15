@@ -32,6 +32,7 @@ namespace TorannMagic.Integrations
             TryInstall(nameof(EcosystemIntegrations), () => EcosystemIntegrations.Install(harmony));
             TryInstall(nameof(ColonyAtlasClusters), ColonyAtlasClusters.Install);
             TryInstall(nameof(AtmosphereOverhaulAdapter), AtmosphereOverhaulAdapter.Install);
+            TryInstall(nameof(RimLayersAdapter), () => RimLayersAdapter.Install(harmony));
         }
 
         private static void TryInstall(string name, Action install)
