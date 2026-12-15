@@ -43,6 +43,9 @@
          first. -->
     <li>void.charactereditor</li>
     <li>tanyavonhart.kindred</li>
+    <li>asunib.RulesOfEngagement</li>
+    <li>DankPyon.Medieval.Overhaul</li>
+    <li>Aliza.VanillaMeleeModes</li>
   </loadAfter>
   <loadBefore>
     <li>kazenokizu.rimthreaded</li>
