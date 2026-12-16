@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- Medieval Overhaul wild golems (DankPyon_Golem_*) drop a golem energy core when killed, unless they are the player's -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[starts-with(defName,"DankPyon_Golem_")][race]</xpath>
+    <match Class="PatchOperationAddModExtension">
+      <xpath>Defs/ThingDef[starts-with(defName,"DankPyon_Golem_")][race]</xpath>
+      <value><li Class="TorannMagic.Golems.Extended.GolemEnergyCoreDropExtension" /></value>
+    </match>
+  </Operation>
+
+</Patch>
