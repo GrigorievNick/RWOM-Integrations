@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <!-- RoM golems: Rules of Engagement pace (move speed explanation) -->
+  <RWOMI_GolemPaceLagging>Waiting for golems to catch up: max {0} c/s</RWOMI_GolemPaceLagging>
+  <RWOMI_GolemPaceLetLead>Letting golems take the lead: max {0} c/s</RWOMI_GolemPaceLetLead>
+  <RWOMI_GolemPaceKeep>Keeping pace with golems: max {0} c/s</RWOMI_GolemPaceKeep>
+</LanguageData>
