@@ -16,7 +16,17 @@ namespace TorannMagic.Integrations.AbilityAICompat
 
         public AbilityAIVote Vote(Pawn pawn, Ability ability)
         {
-            return ability?.def is TMBridgeAbilityDef ? AbilityAIVote.Claim : AbilityAIVote.NoOpinion;
+            if (ability?.def is not TMBridgeAbilityDef)
+                return AbilityAIVote.NoOpinion;
+
+            if (pawn != null && !pawn.Drafted && !pawn.IsBurning()
+                && TorannMagic.AutoCast.TM_AutocastCombat.IsParticipatingInRitualOrCeremony(pawn)
+                && !TorannMagic.AutoCast.TM_AutocastCombat.TryGetCombatOpponent(pawn, out _))
+            {
+                return AbilityAIVote.Veto;
+            }
+
+            return AbilityAIVote.Claim;
         }
 
         public void Notify_AICast(Pawn pawn, Ability ability, LocalTargetInfo target, LocalTargetInfo dest)

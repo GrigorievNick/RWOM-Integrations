@@ -15,6 +15,7 @@ namespace TorannMagic.Integrations
             TryInstall("CastOwnership", () => CastOwnership.Register("rwom.integrations.vef", VefCastOwnership.IsCasting));
             var harmony = new Harmony("huginn.rwom.integrations");
             TryInstall("PatchAll", () => harmony.PatchAll(typeof(IntegrationStartup).Assembly));
+            TryInstall(nameof(JewelryBillMigration), () => JewelryBillMigration.Install(harmony));
             TryInstall(nameof(ColonyManagerAdapter), () => ColonyManagerAdapter.Install(harmony));
             TryInstall(nameof(SmithingAdapter), () => SmithingAdapter.Install(harmony));
             TryInstall(nameof(SpiritPersonaRethemed), () => SpiritPersonaRethemed.Install(harmony));

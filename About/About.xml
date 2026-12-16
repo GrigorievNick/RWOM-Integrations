@@ -6,7 +6,7 @@
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
-  <modVersion>1.7.2.30</modVersion>
+  <modVersion>1.7.2.31</modVersion>
   <modDependencies>
     <li>
       <packageId>huginn.rwom.core</packageId>
@@ -69,7 +69,7 @@ Compatibility activates when the corresponding optional mod is installed.
 - Gizmo Finder: optional spell-name/internal-ID search aliases and configurable button captions. This does not restore missing abilities or fix the external mod's compact-grid clipping.
 - UI Rethemed - Inspector Tabs (Lazy Friday Studio): the Bio tab shows effective work skills and a separate hunting level for disembodied spirits.
 - UI Rethemed - Colonist Card (Lazy Friday Studio): the compact skill rows show effective work levels for disembodied spirits. Hover over a skill for the penalty or the separate hunting level.
-- Jewelry: diamonds, rubies and sapphires can replace jade in 44 RWoM recipes and provide the existing jade bonus for magic circles. Existing bills retain their material choices.
+- Jewelry: diamonds, rubies and sapphires can replace jade in 56 RWoM recipes (including arcane prosthetics and implanters) and provide the existing jade bonus for magic circles. Existing bills retain their material choices.
 - Vanilla Achievements Expanded: six RWoM milestones covering class dedication, mastery, ascension, Warrior-Mage mastery, Spirit rebirth and magical gravship departure. English and Russian text included.
 - Colony Manager Redux: correct magicyte mining estimates and mining-order ownership after loading. Supports ordinary magofuel production planning through refinery bills.
 - Smithing Framework: native refinement for craftable RWoM weapons and apparel, preserving spell components and enchantments. Charged-staff creation requires the source spell knowledge; refitting does not refill charges. Temporary technomancer copies are excluded. Tested with Smithing Framework 0.2.0 on RimWorld 1.7; its Workshop package is labelled 1.6.
