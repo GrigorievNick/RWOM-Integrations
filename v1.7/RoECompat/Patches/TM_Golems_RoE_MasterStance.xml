@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- RoM golems following their golemancer copy the golemancer's Rules of Engagement stance:
+       Escort / Guard -> guard the same pawn; Engage / Brawl / Hunt -> attack the golemancer's target, or lead the way
+       while there is none; Breach -> hit the same building. Other stances keep RoM's behaviour. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/WorkTypeDef[defName="ASA_Guarding"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThinkTreeDef[defName="TM_GolemMain"]//li[@Class="TorannMagic.Golems.ThinkNode_GolemShouldFollowMaster"]/subNodes/li[@Class="TorannMagic.Golems.JobGiver_GolemDefendMaster"]</xpath>
+      <match Class="PatchOperationInsert">
+        <xpath>Defs/ThinkTreeDef[defName="TM_GolemMain"]//li[@Class="TorannMagic.Golems.ThinkNode_GolemShouldFollowMaster"]/subNodes/li[@Class="TorannMagic.Golems.JobGiver_GolemDefendMaster"]</xpath>
+        <order>Prepend</order>
+        <value>
+          <li Class="TorannMagic.Integrations.Golems.RulesOfEngagement.ThinkNode_GolemMasterStance">
+            <subNodes>
+              <li Class="TorannMagic.Integrations.Golems.RulesOfEngagement.JobGiver_GolemEscortDefend" />
+              <li Class="TorannMagic.Integrations.Golems.RulesOfEngagement.JobGiver_GolemEscortFollow" />
+              <li Class="TorannMagic.Integrations.Golems.RulesOfEngagement.JobGiver_GolemEngageMasterTarget" />
+              <li Class="TorannMagic.Integrations.Golems.RulesOfEngagement.JobGiver_GolemBreachWithMaster" />
+              <li Class="TorannMagic.Integrations.Golems.RulesOfEngagement.JobGiver_GolemLeadMaster" />
+            </subNodes>
+          </li>
+        </value>
+      </match>
+    </match>
+  </Operation>
+
+</Patch>

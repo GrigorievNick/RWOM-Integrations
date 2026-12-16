@@ -16,5 +16,6 @@
     <li IfModActive="Evyatar108.DistinctNeedBarsAnimated">v1.7/NeedBarsAnimatedCompat</li>
     <li IfModActive="kikohi.jewelry">v1.7/JewelryCompat</li>
     <li IfModActive="vanillaexpanded.achievements">v1.7/AchievementsCompat</li>
+    <li IfModActive="asunib.RulesOfEngagement">v1.7/RoECompat</li>
   </v1.7>
 </loadFolders>
