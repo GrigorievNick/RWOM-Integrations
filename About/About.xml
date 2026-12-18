@@ -6,7 +6,7 @@
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
-  <modVersion>1.7.2.31</modVersion>
+  <modVersion>1.7.2.32</modVersion>
   <modDependencies>
     <li>
       <packageId>huginn.rwom.core</packageId>
@@ -104,6 +104,10 @@ Targets are optional and are not bundled. Official RimWorld DLC support remains 
 INSTALLATION
 Use the matching release set of RWoM Core, Content and Integrations. Do not combine with older RWoM releases that still contain these adapters. Optional compatibility is scoped to the behavior listed above, not every possible combination of mods. Discord Presence text is included; live Discord profile verification is deferred.
 
-Load after Core, Content and the installed optional targets. Read README.md for migration and rollback instructions.</description>
+Load after Core, Content and the installed optional targets. Read README.md for migration and rollback instructions.
+
+[hr][/hr]
+[url=https://discord.gg/H2KPpBn4w6][img]https://raw.githubusercontent.com/intergrav/devins-badges/v3/assets/cozy/social/discord-plural_64h.png[/img][/url]
+[b]Discord:[/b] [url=https://discord.gg/H2KPpBn4w6]https://discord.gg/H2KPpBn4w6[/url]</description>
   <url>https://steamcommunity.com/sharedfiles/filedetails/?id=3833946677</url>
 </ModMetaData>
