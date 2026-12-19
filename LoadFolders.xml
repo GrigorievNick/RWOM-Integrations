@@ -16,5 +16,7 @@
     <li IfModActive="Evyatar108.DistinctNeedBarsAnimated">v1.7/NeedBarsAnimatedCompat</li>
     <li IfModActive="kikohi.jewelry">v1.7/JewelryCompat</li>
     <li IfModActive="vanillaexpanded.achievements">v1.7/AchievementsCompat</li>
+    <li IfModActive="DankPyon.Medieval.Overhaul">v1.7/MedievalOverhaulCompat</li>
+    <li IfModActive="Sierra.RF.HouseDoyle">v1.7/RimFantasyHouseDoyleCompat</li>
   </v1.7>
 </loadFolders>
