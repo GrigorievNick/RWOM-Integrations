@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- House Doyle's amethyst is a Medieval Overhaul gem stuff, so it can make a magic sphere (Content part 16); it gives an arcane sphere -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="TM_MagicSphere_Workstation"]</xpath>
+    <match Class="PatchOperationAddModExtension">
+      <xpath>Defs/ThingDef[defName="RF_Amethyst"]</xpath>
+      <value><li Class="TorannMagic.Golems.Extended.SphereGemExtension"><element>Arcane</element></li></value>
+    </match>
+  </Operation>
+
+</Patch>
