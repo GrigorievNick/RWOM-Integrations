@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <UIRethemed.Research.ResearchWheelDef>
+    <defName>UIRethemedResearch_TMagicWheel</defName>
+    <tabs>
+      <li>TMagic</li>
+    </tabs>
+    <side>Right</side>
+    <order>30</order>
+    <icon>magic-wand</icon>
+    <colorKey>lineTMagic</colorKey>
+  </UIRethemed.Research.ResearchWheelDef>
+</Defs>

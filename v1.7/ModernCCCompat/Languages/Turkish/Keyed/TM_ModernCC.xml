@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_MCE_SummaryHeader>A RimWorld of Magic</TM_MCE_SummaryHeader>
+  <TM_MCE_ModeBeta>Beta ilerlemesi</TM_MCE_ModeBeta>
+  <TM_MCE_ModeClassic>Klasik mod</TM_MCE_ModeClassic>
+  <TM_MCE_ManaAllergyWarn>Mana Alerjisi etkin: Büyü sınıfları engellendi</TM_MCE_ManaAllergyWarn>
+  <TM_MCE_OpenWiki>Büyü Kitabı Vikisi</TM_MCE_OpenWiki>
+  <TM_MCE_ClearClass>Sınıfı Temizle</TM_MCE_ClearClass>
+  <TM_MCE_QuickClassHeader>Hızlı Sınıf Atama (Geri Al/Yinele destekli)</TM_MCE_QuickClassHeader>
+  <TM_MCE_FilterAll>Tümü</TM_MCE_FilterAll>
+  <TM_MCE_FilterMagic>Büyü</TM_MCE_FilterMagic>
+  <TM_MCE_FilterMight>Kudret</TM_MCE_FilterMight>
+  <TM_MCE_TagVocation>Meslek</TM_MCE_TagVocation>
+  <TM_MCE_TagHybrid>Hibrit</TM_MCE_TagHybrid>
+  <TM_MCE_Blocked>Engellendi</TM_MCE_Blocked>
+</LanguageData>

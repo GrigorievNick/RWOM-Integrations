@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_Royalty_CacheNoLandingSpot>Çağıranın yakınında zulanın inebileceği açık bir dış mekân noktası yok.</TM_Royalty_CacheNoLandingSpot>
+  <TM_Royalty_IntelligenceNoTarget>Hiçbir etkin Lonca sözleşmesinin keşfedilecek bir bölgesi yok.</TM_Royalty_IntelligenceNoTarget>
+  <TM_Royalty_IntelligenceTitle>Lonca istihbarat raporu</TM_Royalty_IntelligenceTitle>
+  <TM_Royalty_IntelligenceReport>Hedef: {0}\nSavunan grup: {1}\n\n{2}</TM_Royalty_IntelligenceReport>
+  <TM_Royalty_IntelligenceEstimate>Tahmini savunma gücü: {0} tehdit puanı. Olası savunucular: {1}.</TM_Royalty_IntelligenceEstimate>
+  <TM_Royalty_IntelligenceCount>Bölgedeki etkin savunucular: {0}. Gözlemlenen roller: {1}.</TM_Royalty_IntelligenceCount>
+  <TM_Royalty_OathInvitationTitle>Gizli davet</TM_Royalty_OathInvitationTitle>
+  <TM_Royalty_OathInvitationDesc>{FACTION_name} özel bir buluşma için talimatlar bıraktı. Kolonistlerinizden biri yemin edip ilk unvanı kazanmak istiyorsa altı gün içinde bir kervan gönderin. Buluşma yeri açığa çıkmış olabilir.</TM_Royalty_OathInvitationDesc>
+  <TM_Royalty_OathVisit>Gizli buluşmaya katıl</TM_Royalty_OathVisit>
+  <TM_Royalty_OathAmbushTitle>Buluşmada pusu</TM_Royalty_OathAmbushTitle>
+  <TM_Royalty_OathAmbushDesc>{RIVAL_name} buluşmayı keşfetti. Elçiyi koruyun ve saldırganları püskürtün veya etkisiz hâle getirin. Elçi güvende olduğunda yemin töreni yapılabilir.</TM_Royalty_OathAmbushDesc>
+  <TM_Royalty_OathChoiceTitle>Bir hizmet yemini</TM_Royalty_OathChoiceTitle>
+  <TM_Royalty_OathChoiceDesc>{FACTION_name} elçisi bir kolonistin yeminini dinlemeye hazır. Unvan o koloniste ait olacak. Koloninin grupla olan itibarı ayrı bir konudur.</TM_Royalty_OathChoiceDesc>
+  <TM_Royalty_OathSwear>{PAWN_labelShort} yemin etsin</TM_Royalty_OathSwear>
+  <TM_Royalty_OathDecline>Yemin etmeden ayrıl</TM_Royalty_OathDecline>
+  <TM_Royalty_OathFailed>Gizli buluşma yemin edilmeden sona erdi.</TM_Royalty_OathFailed>
+  <TM_Royalty_ElementalNoRoom>Çağıranın yakınında elementali çağırmak için yer yok.</TM_Royalty_ElementalNoRoom>
+  <TM_Royalty_ElementalArrived>Çember'in bağlı elementali koloniyi on iki saat boyunca savunacak.</TM_Royalty_ElementalArrived>
+  <TM_Royalty_FieldSpecialistNoContract>Bu grup için başka bir uzmanın görevde olmadığı etkin bir sözleşme bölgesinde olmanız gerekir.</TM_Royalty_FieldSpecialistNoContract>
+  <TM_Royalty_ScoutArrivedTitle>Lonca izcisi bölgede</TM_Royalty_ScoutArrivedTitle>
+  <TM_Royalty_ScoutArrivedText>Lonca izcisi sefere katıldı. Bir gün sonra, bölgeden ayrıldığında veya sözleşme sona erdiğinde geri çekilecek.</TM_Royalty_ScoutArrivedText>
+  <TM_Royalty_ScoutWithdrew>Lonca izcisi geri çekildi.</TM_Royalty_ScoutWithdrew>
+  <TM_Royalty_EscortNeedsRoute>Tarikat, etkin bir rotaya sahip, düşman olmayan bir koloniden çıkan ve henüz refakatçisi olmayan bir kervana ihtiyaç duyar.</TM_Royalty_EscortNeedsRoute>
+  <TM_Royalty_EscortJoined>Tarikat'ın iki şövalyesi kervana katıldı.</TM_Royalty_EscortJoined>
+  <TM_Royalty_EscortDeparted>Tarikat'ın kervan refakati sona erdi.</TM_Royalty_EscortDeparted>
+  <TM_Royalty_ArchiveMarketOpen>Mevcut arşiv tüccarıyla iletişime geç</TM_Royalty_ArchiveMarketOpen>
+  <TM_Royalty_ArchiveMarketRestricted>Bu pazarı yalnızca Kıvrım'ın arşiv ayrıcalığına sahip bir kolonist kullanabilir.</TM_Royalty_ArchiveMarketRestricted>
+  <TM_Royalty_RitualistArrivedTitle>Meclis ritüelisti bölgede</TM_Royalty_RitualistArrivedTitle>
+  <TM_Royalty_RitualistArrivedText>Meclis ritüelisti seferinize katıldı. Bir gün sonra, bölgeden ayrıldığında veya sözleşme sona erdiğinde geri çekilecek.</TM_Royalty_RitualistArrivedText>
+  <TM_Royalty_RitualistWithdrew>Meclis ritüelisti geri çekildi.</TM_Royalty_RitualistWithdrew>
+  <TM_Royalty_ExtractionNoContract>Lonca sizi gezegen yüzeyindeki etkin bir Lonca sözleşme bölgesinden tahliye edebilir.</TM_Royalty_ExtractionNoContract>
+  <TM_Royalty_ExtractionNoLanding>Çağıranın yakınında uygun bir mekik iniş alanı bulunamadı.</TM_Royalty_ExtractionNoLanding>
+  <TM_Royalty_ExtractionDispatched>Lonca işaretsiz bir mekik gönderdi.</TM_Royalty_ExtractionDispatched>
+  <TM_Royalty_GuildSquadArrivedTitle>Lonca mangası bölgede</TM_Royalty_GuildSquadArrivedTitle>
+  <TM_Royalty_GuildSquadArrivedText>Üç Lonca savaşçısı operasyona katıldı. Bir gün sonra, bölgeden ayrıldığında veya sözleşme sona erdiğinde geri çekilecek.</TM_Royalty_GuildSquadArrivedText>
+  <TM_Royalty_GuildSquadWithdrew>Lonca mangası geri çekildi.</TM_Royalty_GuildSquadWithdrew>
+  <TM_Royalty_OrderBannerCampSecured>Lonca kampı temizlendi. Artık sancağı Tarikat'a geri götürebilirsiniz.</TM_Royalty_OrderBannerCampSecured>
+</LanguageData>

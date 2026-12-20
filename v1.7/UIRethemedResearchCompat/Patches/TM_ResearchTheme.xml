@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/UIRethemed.Core.ModThemeDef[defName="UIRethemedResearch_Theme"]/colors</xpath>
+    <value>
+      <li>
+        <key>lineTMagic</key>
+        <label>magic</label>
+        <description>A RimWorld of Magic's arcane research wheel button colour.</description>
+        <group>Tech levels</group>
+        <color>7C6AF6</color>
+      </li>
+    </value>
+  </Operation>
+</Patch>

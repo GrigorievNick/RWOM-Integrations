@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_Royalty_RecordsCollapseLabel>Arşiv koruma büyüleri çöküyor</TM_Royalty_RecordsCollapseLabel>
+  <TM_Royalty_RecordsCollapse>Koruma büyüleri altı saat içinde tutuşacak. O zamana kadar tüm orijinal kayıtları bu haritadan çıkarın.</TM_Royalty_RecordsCollapse>
+  <TM_Royalty_RecordsDelivered>Teslim edilen arşiv kayıtları: {0}/{1}.</TM_Royalty_RecordsDelivered>
+</LanguageData>

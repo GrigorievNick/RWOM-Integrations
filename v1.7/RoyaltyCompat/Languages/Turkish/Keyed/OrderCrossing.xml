@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_Royalty_CrossingSecured>Tarikat tarafından güvenceye alınan geçit</TM_Royalty_CrossingSecured>
+  <TM_Royalty_CrossingReachedLabel>Tarikat geçidi</TM_Royalty_CrossingReachedLabel>
+  <TM_Royalty_CrossingReached>Sancağın çevresindeki batı yakasını tutun. Dört saatlik süreye yalnızca ayakta bir kolonistin sancağın yakınında geçirdiği zaman sayılır.</TM_Royalty_CrossingReached>
+  <TM_Royalty_CrossingAssaultLabel>Lonca geçide saldırıyor</TM_Royalty_CrossingAssaultLabel>
+  <TM_Royalty_CrossingAssault>Suikastçı Loncası doğu yakasına ulaştı. Akıncıları köprüyü geçip sancağı yok etmeye çalışacak.</TM_Royalty_CrossingAssault>
+  <TM_Royalty_CrossingReliefLabel>Geçitte Tarikat takviyeleri</TM_Royalty_CrossingReliefLabel>
+  <TM_Royalty_CrossingRelief>Geçit tutuldu. Savaşçı Tarikatı'nın takviye müfrezesi artık köprüyü koruyor.</TM_Royalty_CrossingRelief>
+  <TM_Royalty_CrossingProgress>Tutulan süre: 4 saatten {0}.</TM_Royalty_CrossingProgress>
+</LanguageData>

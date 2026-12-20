@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <RWOMI_FinderUnavailable>Bu seçenekler uyumlu arama arayüzüne sahip Gizmo Finder gerektirir.</RWOMI_FinderUnavailable>
+  <RWOMI_FinderDescription>RWoM büyü düğmelerinin nasıl adlandırılacağını ve Gizmo Finder'ın hangi ek adları arayabileceğini seçin.</RWOMI_FinderDescription>
+  <RWOMI_FinderLabel>Büyü düğmesi adları</RWOMI_FinderLabel>
+  <RWOMI_FinderMode_Original>Orijinal düğme adı</RWOMI_FinderMode_Original>
+  <RWOMI_FinderMode_SpellName>Büyü adı</RWOMI_FinderMode_SpellName>
+  <RWOMI_FinderMode_SpellNameAndId>Büyü adı + dahili kimlik</RWOMI_FinderMode_SpellNameAndId>
+  <RWOMI_FinderSpellNames>Büyü adına göre de ara</RWOMI_FinderSpellNames>
+  <RWOMI_FinderDefNames>Dahili kimliğe göre de ara</RWOMI_FinderDefNames>
+  <RWOMI_FinderSearchNote>Görüntülenen ve orijinal düğme adları aranabilir kalır. Bu seçenekler yalnızca mevcut RWoM büyü düğmelerini etkiler; yetenek vermez.</RWOMI_FinderSearchNote>
+</LanguageData>

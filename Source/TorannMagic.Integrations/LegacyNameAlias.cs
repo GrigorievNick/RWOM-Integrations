@@ -19,7 +19,7 @@ namespace TorannMagic.Integrations
             if (__result || name != "A RimWorld of Magic") return;
             __result = ModLister.AllInstalledMods.Any(mod => mod.Active
                 && mod.PackageIdPlayerFacing.Equals("Torann.ARimworldOfMagic", System.StringComparison.OrdinalIgnoreCase)
-                && mod.Name == "A RimWorld of Magic (Continued)");
+                && (mod.Name == "A RimWorld of Magic: Aetheric" || mod.Name == "A RimWorld of Magic (Continued)"));
         }
     }
 }

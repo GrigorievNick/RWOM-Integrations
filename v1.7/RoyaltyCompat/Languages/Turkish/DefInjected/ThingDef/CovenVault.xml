@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_Royalty_CovenVaultRelic.label>el konulan Meclis prizması</TM_Royalty_CovenVaultRelic.label>
+  <TM_Royalty_CovenVaultRelic.description>Savaşçı Tarikatı'nın el koyduğu orijinal prizma. Meclis onun iadesini bekliyor.</TM_Royalty_CovenVaultRelic.description>
+  <TM_Royalty_OrderSealedVault.label>çift mühürlü Tarikat mahzeni</TM_Royalty_OrderSealedVault.label>
+  <TM_Royalty_OrderSealedVault.description>Mahzen iki mühürle kapatılmıştır. Prizma çıkarılmadan önce gövdeye veya mühre hasar verilmesi prizmanın yok olmasına yol açar.</TM_Royalty_OrderSealedVault.description>
+  <TM_Royalty_OrderVaultSeal.label>Tarikat mahzen mührü</TM_Royalty_OrderVaultSeal.label>
+  <TM_Royalty_OrderVaultSeal.description>İki mahzen mühründen biri. Bir koloniste onu güvenle açmasını emredin.</TM_Royalty_OrderVaultSeal.description>
+</LanguageData>

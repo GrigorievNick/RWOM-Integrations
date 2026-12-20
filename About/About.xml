@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <name>RWoM Integrations</name>
+  <name>RWoM Integrations: Aetheric</name>
   <author>HUGINN (RWoM original author: Torann)</author>
   <packageId>huginn.rwom.integrations</packageId>
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
-  <modVersion>1.7.2.32</modVersion>
+  <modVersion>1.7.2.34</modVersion>
   <modDependencies>
     <li>
       <packageId>huginn.rwom.core</packageId>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_Permit_ArcaneFold_MagicyteSupply.label>Majisit sevkiyatı</TM_Permit_ArcaneFold_MagicyteSupply.label>
+  <TM_Permit_ArcaneFold_MagicyteSupply.description>60 birim işlenmemiş majisit sevkiyatı talep edin.</TM_Permit_ArcaneFold_MagicyteSupply.description>
+  <TM_Permit_WarriorOrder_FieldSupplies.label>Saha erzağı</TM_Permit_WarriorOrder_FieldSupplies.label>
+  <TM_Permit_WarriorOrder_FieldSupplies.description>12 kuru tayın ve 6 ilaç talep edin.</TM_Permit_WarriorOrder_FieldSupplies.description>
+  <TM_Permit_DarkCoven_ReagentCache.label>Reaktif zulası</TM_Permit_DarkCoven_ReagentCache.label>
+  <TM_Permit_DarkCoven_ReagentCache.description>40 birim işlenmemiş majisit ve 2 mana iksiri içeren bir zula talep edin.</TM_Permit_DarkCoven_ReagentCache.description>
+  <TM_Permit_AssassinGuild_EquipmentCache.label>Ekipman zulası</TM_Permit_AssassinGuild_EquipmentCache.label>
+  <TM_Permit_AssassinGuild_EquipmentCache.description>Bir sis kemeri, 3 ilaç ve 6 kuru tayın içeren bir zula talep edin.</TM_Permit_AssassinGuild_EquipmentCache.description>
+  <TM_Permit_ArcaneFold_ScrollSelection.label>Arşivden parşömen</TM_Permit_ArcaneFold_ScrollSelection.label>
+  <TM_Permit_ArcaneFold_ScrollSelection.description>Arşivden bir parşömen seçin: «İyileştirme», «Sıçrama» veya «Arındırma».</TM_Permit_ArcaneFold_ScrollSelection.description>
+  <TM_Permit_WarriorOrder_Arsenal.label>Tarikat cephaneliği</TM_Permit_WarriorOrder_Arsenal.label>
+  <TM_Permit_WarriorOrder_Arsenal.description>Tarikat cephaneliğinden bir silah seçin: fil mızrağı, fildişi hançer veya yay.</TM_Permit_WarriorOrder_Arsenal.description>
+  <TM_Permit_DarkCoven_ForbiddenScroll.label>Yasak parşömen</TM_Permit_DarkCoven_ForbiddenScroll.label>
+  <TM_Permit_DarkCoven_ForbiddenScroll.description>Ölü diriltici parşömeni «Toplu Ceset Tüketimi» için gizli teslimat talep edin.</TM_Permit_DarkCoven_ForbiddenScroll.description>
+  <TM_Permit_AssassinGuild_Intelligence.label>Muhafız istihbaratı</TM_Permit_AssassinGuild_Intelligence.label>
+  <TM_Permit_AssassinGuild_Intelligence.description>Lonca'dan etkin bir sözleşmeye bağlı yerin muhafızları hakkında rapor talep edin.</TM_Permit_AssassinGuild_Intelligence.description>
+  <TM_Permit_ArcaneFold_FieldHealer.label>Saha şifacısı çağır</TM_Permit_ArcaneFold_FieldHealer.label>
+  <TM_Permit_ArcaneFold_FieldHealer.description>Bir mekik üç günlüğüne bir saha şifacısı getirir. Kolonistleri tedavi edebilir ve ameliyat yapabilir. Ardından onu mekikle geri gönderin.</TM_Permit_ArcaneFold_FieldHealer.description>
+  <TM_Permit_WarriorOrder_DefenseSquad.label>Tarikat muhafızlarını çağır</TM_Permit_WarriorOrder_DefenseSquad.label>
+  <TM_Permit_WarriorOrder_DefenseSquad.description>Koloniyi savunmak için Savaşçı Tarikatı'nın üç şövalyesini çağırın.</TM_Permit_WarriorOrder_DefenseSquad.description>
+  <TM_Permit_DarkCoven_BoundElemental.label>Toprak elementali bağla</TM_Permit_DarkCoven_BoundElemental.label>
+  <TM_Permit_DarkCoven_BoundElemental.description>Küçük bir toprak elementali çağırmak için Çember'in mührünü kullanın. Koloniyi on iki saat boyunca savunacaktır.</TM_Permit_DarkCoven_BoundElemental.description>
+  <TM_Permit_AssassinGuild_FieldScout.label>Lonca izcisi çağır</TM_Permit_AssassinGuild_FieldScout.label>
+  <TM_Permit_AssassinGuild_FieldScout.description>Etkin bir Lonca sözleşmesi bölgesinde bir izci çağırın. Ona harita keşfi ve dövüş görevi verilebilir. Bir gün sonra, görev haritasından ayrıldığında veya sözleşme tamamlandığında ayrılır.</TM_Permit_AssassinGuild_FieldScout.description>
+  <TM_Permit_ArcaneFold_ArchiveMarket.label>Arşiv pazarını aç</TM_Permit_ArcaneFold_ArchiveMarket.label>
+  <TM_Permit_ArcaneFold_ArchiveMarket.description>Kıvrım'ın kapalı yörünge envanterine erişim talep edin. Nadir ciltler, parşömenler ve majisit gümüş karşılığında satın alınır.</TM_Permit_ArcaneFold_ArchiveMarket.description>
+  <TM_Permit_WarriorOrder_CaravanEscort.label>Kervan koruması talep et</TM_Permit_WarriorOrder_CaravanEscort.label>
+  <TM_Permit_WarriorOrder_CaravanEscort.description>İki şövalye, yedi güne kadar seçilen hedefe doğru bir kervana eşlik eder. Saldırı durumunda sizin tarafınızda savaşırlar. Varışta veya rota değiştiğinde ayrılırlar.</TM_Permit_WarriorOrder_CaravanEscort.description>
+  <TM_Permit_DarkCoven_Ritualist.label>Meclis ritüelisti çağır</TM_Permit_DarkCoven_Ritualist.label>
+  <TM_Permit_DarkCoven_Ritualist.description>Etkin bir Meclis sözleşmesi haritasında silahlı bir büyücü çağırın. Bir gün boyunca ya da haritadan ayrılıncaya veya sözleşme tamamlanıncaya kadar sefere katılır.</TM_Permit_DarkCoven_Ritualist.description>
+  <TM_Permit_AssassinGuild_Extraction.label>Tahliye mekiği çağır</TM_Permit_AssassinGuild_Extraction.label>
+  <TM_Permit_AssassinGuild_Extraction.description>Etkin bir Lonca sözleşmesi haritasına işaretsiz bir mekik çağırın. Ekibi bindirin ve hedefi seçin.</TM_Permit_AssassinGuild_Extraction.description>
+  <TM_Permit_ArcaneFold_MasterTome.label>usta cildi sipariş et</TM_Permit_ArcaneFold_MasterTome.label>
+  <TM_Permit_ArcaneFold_MasterTome.description>Kapalı arşivden bir usta cildi seçin: arkanist, kronomant veya efsunlayıcı.</TM_Permit_ArcaneFold_MasterTome.description>
+  <TM_Permit_WarriorOrder_MarshalArmory.label>Tarikat teçhizatı sipariş et</TM_Permit_WarriorOrder_MarshalArmory.label>
+  <TM_Permit_WarriorOrder_MarshalArmory.description>Büyük Mareşal'in cephaneliğinden bir eşya seçin: trumbo boynuzu kılıcı, trumbo yayı veya kraliyet zırhı.</TM_Permit_WarriorOrder_MarshalArmory.description>
+  <TM_Permit_DarkCoven_RelicOfTheCircle.label>Çember yadigârı edin</TM_Permit_DarkCoven_RelicOfTheCircle.label>
+  <TM_Permit_DarkCoven_RelicOfTheCircle.description>Gizli teslimat için bir yadigâr seçin: Ruh Küresi, Nekrotik Küre veya Kin Yüzüğü.</TM_Permit_DarkCoven_RelicOfTheCircle.description>
+  <TM_Permit_AssassinGuild_OperationSquad.label>Lonca mangası kirala</TM_Permit_AssassinGuild_OperationSquad.label>
+  <TM_Permit_AssassinGuild_OperationSquad.description>Tek bir operasyon için üç Lonca savaşçısı kiralayın. Bir gün sonra, görev haritasından çıkıldığında veya sözleşme tamamlandığında ayrılırlar.</TM_Permit_AssassinGuild_OperationSquad.description>
+</LanguageData>

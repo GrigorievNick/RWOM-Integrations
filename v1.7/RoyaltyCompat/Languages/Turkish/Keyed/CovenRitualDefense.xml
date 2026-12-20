@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_Royalty_CovenPerformRitual>Gizli ayini gerçekleştir</TM_Royalty_CovenPerformRitual>
+  <TM_Royalty_CovenRitualNeedsGuard>{0}, ulaşılabilir bir çember ve sağlam bir savunucu gerektirir</TM_Royalty_CovenRitualNeedsGuard>
+  <TM_Royalty_CovenCircleAssaultLabel>Lonca gizli ayine saldırıyor</TM_Royalty_CovenCircleAssaultLabel>
+  <TM_Royalty_CovenCircleAssault>Lonca akıncıları ritüeli buldu. Ritüelisti hayatta tutun ve akıncıları durdurun.</TM_Royalty_CovenCircleAssault>
+  <TM_Royalty_CovenRitualCompleted>Gizli ayin tamamlandı. Lonca saldırısı püskürtülene kadar çemberi tutun.</TM_Royalty_CovenRitualCompleted>
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_Royalty_OrderForgeBlade>Sipariş edilen kılıcı döv</TM_Royalty_OrderForgeBlade>
+  <TM_Royalty_OrderSmithOnly>bu kılıcı yalnızca {0} dövebilir</TM_Royalty_OrderSmithOnly>
+  <TM_Royalty_OrderForgeRequirements>kullanılabilir bir ocak, kütük ve sağlam bir refakatçi gerektirir</TM_Royalty_OrderForgeRequirements>
+  <TM_Royalty_OrderBladeForged>{0} sipariş edilen kılıcı dövdü. Silah ustasını ve kılıcı kabul eden koloniye geri getirin.</TM_Royalty_OrderBladeForged>
+</LanguageData>

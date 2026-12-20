@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_Royalty_FoldRestoreSeal>Koruma mührünü onar</TM_Royalty_FoldRestoreSeal>
+  <TM_Royalty_FoldSealNeedsOffering>ulaşılabilir bir mühür ve {0} ham majisit yığını gerektirir</TM_Royalty_FoldSealNeedsOffering>
+  <TM_Royalty_FoldSealRestored>Koruma mührü onarıldı.</TM_Royalty_FoldSealRestored>
+  <TM_Royalty_FoldSealDamaged>Koruma mührü hasar gördü.</TM_Royalty_FoldSealDamaged>
+</LanguageData>

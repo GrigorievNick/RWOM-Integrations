@@ -34,6 +34,9 @@ namespace TorannMagic.Integrations
             TryInstall(nameof(ColonyAtlasClusters), ColonyAtlasClusters.Install);
             TryInstall(nameof(AtmosphereOverhaulAdapter), AtmosphereOverhaulAdapter.Install);
             TryInstall(nameof(RimLayersAdapter), () => RimLayersAdapter.Install(harmony));
+            TryInstall(nameof(AlphaBooksAdapter), () => AlphaBooksAdapter.Install(harmony));
+            TryInstall(nameof(InGameWikiAdapter), InGameWikiAdapter.TryInitialize);
+            TryInstall(nameof(ColonistBarClassIconsCompat), () => ColonistBarClassIconsCompat.Install(harmony));
         }
 
         private static void TryInstall(string name, Action install)

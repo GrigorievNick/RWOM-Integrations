@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <RimHUD.CustomNeedDef>
+    <defName>TM_RimHUD_Need_Mana</defName>
+    <apiVersion>1</apiVersion>
+    <needDef>TM_Mana</needDef>
+    <colorStyle>MainToLow</colorStyle>
+    <defClass>TorannMagic.Integrations.RimHUD_NeedMana</defClass>
+  </RimHUD.CustomNeedDef>
+
+  <RimHUD.CustomNeedDef>
+    <defName>TM_RimHUD_Need_Stamina</defName>
+    <apiVersion>1</apiVersion>
+    <needDef>TM_Stamina</needDef>
+    <colorStyle>MainToLow</colorStyle>
+    <defClass>TorannMagic.Integrations.RimHUD_NeedStamina</defClass>
+  </RimHUD.CustomNeedDef>
+
+  <RimHUD.CustomValueDef>
+    <defName>TM_RimHUD_Class</defName>
+    <apiVersion>1</apiVersion>
+    <textStyle>Regular</textStyle>
+    <defClass>TorannMagic.Integrations.RimHUD_Class</defClass>
+  </RimHUD.CustomValueDef>
+
+  <RimHUD.CustomBarDef>
+    <defName>TM_RimHUD_UndeadControl</defName>
+    <apiVersion>1</apiVersion>
+    <textStyle>Regular</textStyle>
+    <colorStyle>MainToLow</colorStyle>
+    <defClass>TorannMagic.Integrations.RimHUD_UndeadControl</defClass>
+  </RimHUD.CustomBarDef>
+
+  <RimHUD.CustomBarDef>
+    <defName>TM_RimHUD_Aether</defName>
+    <apiVersion>1</apiVersion>
+    <textStyle>Regular</textStyle>
+    <colorStyle>MainOnly</colorStyle>
+    <defClass>TorannMagic.Integrations.RimHUD_Aether</defClass>
+  </RimHUD.CustomBarDef>
+</Defs>

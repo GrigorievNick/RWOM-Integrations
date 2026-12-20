@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_Achievement_dedication.label>Seçilmiş Yol</TM_Achievement_dedication.label>
+  <TM_Achievement_dedication.description>Yeni ilerleme sisteminde oyun yoluyla ilk sınıf temelini edinin.</TM_Achievement_dedication.description>
+  <TM_Achievement_mastery.label>İşinin Ustası</TM_Achievement_mastery.label>
+  <TM_Achievement_mastery.description>Sınıf eğitimini tamamlayın ve çıraklıktan ustalığa yükselin.</TM_Achievement_mastery.description>
+  <TM_Achievement_ascension.label>Ustalığın Ötesinde</TM_Achievement_ascension.label>
+  <TM_Achievement_ascension.description>Ustalığa ulaştıktan sonra sınıf yükselişini tamamlayın.</TM_Achievement_ascension.description>
+  <TM_Achievement_hybrid.label>İki Sanat, Tek Yol</TM_Achievement_hybrid.label>
+  <TM_Achievement_hybrid.description>Gezgin — Savaşçı-Büyücü yolunda ustalığa ulaşın.</TM_Achievement_hybrid.description>
+  <TM_Achievement_rebirth.label>Ölümlü Yaşamın Ötesinde</TM_Achievement_rebirth.label>
+  <TM_Achievement_rebirth.description>Koloniniz için ücreti ödenmiş bir Ruh yeniden doğuş ritüelini tamamlayın.</TM_Achievement_rebirth.description>
+  <TM_Achievement_ship.label>Büyülü Ufuklar</TM_Achievement_ship.label>
+  <TM_Achievement_ship.description>Büyülü grav motoruna sahip bir koloni gemisini uçuşa gönderin.</TM_Achievement_ship.description>
+</LanguageData>

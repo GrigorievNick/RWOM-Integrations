@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_Royalty_GuildRegistry.label>Lonca sözleşme sicili</TM_Royalty_GuildRegistry.label>
+  <TM_Royalty_GuildRegistry.description>İsimler, ödemeler ve açık sözleşmeler içeren defter. Suikastçı Loncası orijinalini bekliyor.</TM_Royalty_GuildRegistry.description>
+  <TM_Royalty_CovenRegistrySafe.label>mühürlü taş kasa</TM_Royalty_CovenRegistrySafe.label>
+  <TM_Royalty_CovenRegistrySafe.description>Çalınan belgeler Meclis kasasında tutuluyor. Belgeleri çıkarmak için kasayı sağlam açın. Kasa yok edilirse belgeler kaybolur.</TM_Royalty_CovenRegistrySafe.description>
+</LanguageData>

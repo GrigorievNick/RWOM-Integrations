@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_Royalty_DarkCovenRitualSupplies.questNameRules.rulesStrings>
+    <li>questName->Çember İçin Reaktifler</li>
+  </TM_Royalty_DarkCovenRitualSupplies.questNameRules.rulesStrings>
+  <TM_Royalty_DarkCovenRitualSupplies.questDescriptionRules.rulesStrings>
+    <li>questDescription->Kötü büyücülerin bir ritüel için 60 birim ham majisite ihtiyacı var. İşi kabul ederseniz yerleşiminizin yakınına işaretsiz bir mekik inecek. Majisiti yükleyin ve iki gün içinde mekiği gönderin. İşi koloni adına yalnızca Çember'e yemin etmiş biri kabul edebilir.</li>
+  </TM_Royalty_DarkCovenRitualSupplies.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderWoundedEvacuation.questNameRules.rulesStrings>
+    <li>questName->Tarikat İçin Tahliye</li>
+  </TM_Royalty_OrderWoundedEvacuation.questNameRules.rulesStrings>
+  <TM_Royalty_OrderWoundedEvacuation.questDescriptionRules.rulesStrings>
+    <li>questDescription->Savaşçı Tarikatı, devriyeden geri kalan yaralı bir aceminin tahliye edilmesini istiyor. Acemi yerleşiminize yürüyerek ulaşacak. İki gün içinde onu Tarikat mekiğiyle eve göndermeden önce yarasını iyileştirebilirsiniz.</li>
+  </TM_Royalty_OrderWoundedEvacuation.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldStolenArtifact.questNameRules.rulesStrings>
+    <li>questName->Kıvrım'ın Çalınan Küresi</li>
+  </TM_Royalty_FoldStolenArtifact.questNameRules.rulesStrings>
+  <TM_Royalty_FoldStolenArtifact.questDescriptionRules.rulesStrings>
+    <li>questDescription->Kötü büyücüler, Gizli Kıvrım'dan Sonsuzluk Küresi'ni çaldı. Eser yakınlardaki korunan bir kampta bulundu. Bu küreyi ele geçirin ve görevi kabul eden koloniye teslim edin. Kıvrım eseri alacak ve seçtiğiniz ödülü verecek. Görevi kabul ettikten sonra on iki gününüz olacak.</li>
+  </TM_Royalty_FoldStolenArtifact.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildCourier.questNameRules.rulesStrings>
+    <li>questName->Meclis Kuryesini Yakala</li>
+  </TM_Royalty_GuildCourier.questNameRules.rulesStrings>
+  <TM_Royalty_GuildCourier.questDescriptionRules.rulesStrings>
+    <li>questDescription->Suikastçı Loncası, kötü büyücülerin kuryesinin izini sürdü. Adı [courierName]. Mühürlü bir bildiri taşıyor ve korunan bir kampta konaklıyor. Bildiriyi ele geçirin ve sekiz gün içinde koloninize teslim edin. İşi yalnızca Lonca'ya yemin etmiş biri kabul edebilir.</li>
+  </TM_Royalty_GuildCourier.questDescriptionRules.rulesStrings>
+  <TM_Royalty_CovenClusterRelic.questNameRules.rulesStrings>
+    <li>questName->Mekanoid Kümesindeki Ruh Küresi</li>
+  </TM_Royalty_CovenClusterRelic.questNameRules.rulesStrings>
+  <TM_Royalty_CovenClusterRelic.questDescriptionRules.rulesStrings>
+    <li>questDescription->Kötü büyücüler, uyuyan bir mekanoid kümesinin yanında bir Ruh Küresi tespit etti. Bu küreyi alın ve sözleşmeyi kabul eden koloniye teslim edin. Bunun için on iki gününüz var. İşi yalnızca Çember'e yemin etmiş biri kabul edebilir.</li>
+  </TM_Royalty_CovenClusterRelic.questDescriptionRules.rulesStrings>
+  <TM_Royalty_ImperialStolenRelic.questNameRules.rulesStrings>
+    <li>questName->İmparatorluğun Çalınan Kutsal Emaneti</li>
+  </TM_Royalty_ImperialStolenRelic.questNameRules.rulesStrings>
+  <TM_Royalty_ImperialStolenRelic.questDescriptionRules.rulesStrings>
+    <li>questDescription->İmparatorluk araştırmacısı, çalınan İnanç Küresi'nin kötü büyücülerin kampında olduğunu öğrendi. Küreyi ele geçirin ve on iki gün içinde görevi kabul eden koloniye teslim edin.</li>
+  </TM_Royalty_ImperialStolenRelic.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldWitnessEvacuation.questNameRules.rulesStrings>
+    <li>questName->Gizli Kıvrım'ın Tanığı</li>
+  </TM_Royalty_FoldWitnessEvacuation.questNameRules.rulesStrings>
+  <TM_Royalty_FoldWitnessEvacuation.questDescriptionRules.rulesStrings>
+    <li>questDescription->[foldWitness], Gizli Kıvrım'a tanıklık etmeyi kabul etti. Tanığı koruyun ve iki gün içinde Kıvrım mekiğiyle gönderin. Görev kabul edildikten sekiz saat sonra tanık hâlâ tahliyeyi bekliyorsa Suikastçı Loncası koloniye saldıracaktır. Görevi bir Parşömen Koruyucusu veya daha yüksek unvanlı bir kolonist kabul edebilir.</li>
+  </TM_Royalty_FoldWitnessEvacuation.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderBanner.questNameRules.rulesStrings>
+    <li>questName->Tarikat'ın Kayıp Sancağı</li>
+  </TM_Royalty_OrderBanner.questNameRules.rulesStrings>
+  <TM_Royalty_OrderBanner.questDescriptionRules.rulesStrings>
+    <li>questDescription->Suikastçı Loncası, devriyesini bozguna uğratarak Savaşçı Tarikatı'nın sefer sancağını ele geçirdi. Lonca kampındaki savaşa hazır muhafızları etkisiz hâle getirin ve orijinal sancağı görevi kabul eden koloniye geri götürün. Bunun için on iki gününüz var. Görevi bir Kalkan Taşıyıcısı veya daha yüksek unvanlı bir kolonist kabul edebilir.</li>
+  </TM_Royalty_OrderBanner.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildRegistry.questNameRules.rulesStrings>
+    <li>questName->Lonca'nın Çalınan Sicili</li>
+  </TM_Royalty_GuildRegistry.questNameRules.rulesStrings>
+  <TM_Royalty_GuildRegistry.questDescriptionRules.rulesStrings>
+    <li>questDescription->Meclis, Lonca'nın çalınan sözleşme sicilini taş bir kasaya kilitledi. Kasayı hasar görmeden açın ve orijinalini görevi kabul eden koloniye teslim edin. Kasa yok edilirse sicil kaybolacaktır. Bir Lonca Gözcüsü veya daha yüksek unvanlı bir koloniste kabulden sonra on iki gün süre verilir.</li>
+  </TM_Royalty_GuildRegistry.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildTarget.questNameRules.rulesStrings>
+    <li>questName->Meclis Korumasındaki Hedef</li>
+  </TM_Royalty_GuildTarget.questNameRules.rulesStrings>
+  <TM_Royalty_GuildTarget.questDescriptionRules.rulesStrings>
+    <li>questDescription->Lonca, [guildTarget] adlı Meclis büyücüsünü hedef belirledi. Belirtilen kampta hedefi ortadan kaldırın. Muhafızlar hayatta kalabilir. Hedef kaçarsa görev başarısız olur. Görevi bir Lonca İzcisi veya daha yüksek unvanlı bir kolonist kabul edebilir. Görev süresi sekiz gündür.</li>
+  </TM_Royalty_GuildTarget.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildDefector.questNameRules.rulesStrings><li>questName->Meclis Kaçağının Tahliyesi</li></TM_Royalty_GuildDefector.questNameRules.rulesStrings>
+  <TM_Royalty_GuildDefector.questDescriptionRules.rulesStrings><li>questDescription->[guildDefector], Meclis'ten ayrılmaya çalışırken korunan bir hücreye kapatıldı. Kaçağı kurtarın ve görevi kabul eden koloniye canlı olarak ulaştırın. Lonca onu oradan teslim alacak. Süre on gündür. Görevi bir Lonca Kılıcı veya daha yüksek unvanlı biri kabul edebilir.</li></TM_Royalty_GuildDefector.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildCargo.questNameRules.rulesStrings><li>questName->Meclis Yükünün Değiştirilmesi</li></TM_Royalty_GuildCargo.questNameRules.rulesStrings>
+  <TM_Royalty_GuildCargo.questDescriptionRules.rulesStrings><li>questDescription->Lonca, Meclis'in mühürlü yükünü değiştirmek istiyor. Kabul ettikten sonra kapsülden sahte yükü alın ve işaretli depoya götürün. Sahte yükü içeri bırakıp orijinal yükü almak için sağlam sandığa sağ tıklayın. Orijinali görevi kabul eden koloniye geri götürün. Lonca Gölgesi veya üzeri unvan gerekir. Süre on iki gündür.</li></TM_Royalty_GuildCargo.questDescriptionRules.rulesStrings>
+  <TM_Royalty_GuildAgent.questNameRules.rulesStrings><li>questName->Açığa Çıkan Ajanı Kurtarma</li></TM_Royalty_GuildAgent.questNameRules.rulesStrings>
+  <TM_Royalty_GuildAgent.questDescriptionRules.rulesStrings><li>questDescription->Meclis avcıları yaralı ajan [guildAgent] karakterinin izini sürdü. Sekiz gün içinde sığınağa bir sefer gönderin. Varışınızdan bir saat sonra bir Meclis birliği ortaya çıkacak. Ajanı koruyun, takipçileri durdurun ve ajanı canlı olarak Lonca mekiğiyle gönderin. Mekik bir gün bekler ve yalnızca ajanı alır. Ajanı mekik inmeden önce götürürseniz görev başarısız olur. Kabul etmek için Kıdemli Ajan veya üzeri unvan gerekir.</li></TM_Royalty_GuildAgent.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldSeal.questNameRules.rulesStrings><li>questName->Kıvrım'ın Hasarlı Mührü</li></TM_Royalty_FoldSeal.questNameRules.rulesStrings>
+  <TM_Royalty_FoldSeal.questDescriptionRules.rulesStrings><li>questDescription->Karanlık Meclis, Gizli Kıvrım'ın koruma mührüne zarar verdi ve hâlâ harabeleri koruyor. En az 15 birim majisit içeren bir yığın getirin ve bir koloniste orijinal mührü yerinde onarmasını emredin. İş tamamlandığında 15 birim majisit tüketilir. Mühür yok edilirse görev başarısız olur. Kabul etmek için Mühür Muhafızı veya üzeri unvan gerekir. Süre on gündür.</li></TM_Royalty_FoldSeal.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldArchive.questNameRules.rulesStrings><li>questName->Kıvrım Arşivinin Savunması</li></TM_Royalty_FoldArchive.questNameRules.rulesStrings>
+  <TM_Royalty_FoldArchive.questDescriptionRules.rulesStrings><li>questDescription->Gizli Kıvrım, kolonideki açık bir alana mühürlü bir arşiv dolabı teslim edecek. Meclis arşivi yok etmek için iki dalga gönderecek. İlki kabulden yaklaşık dört saat sonra, ikincisi ise bundan dört saat sonra gelecek. Dolabı koruyun ve her iki saldırıyı da püskürtün. Ardından Kıvrım arşivi geri alacaktır. Kabul etmek için Kıvrım Arşivcisi veya üzeri unvan gerekir. Savunma için iki gününüz var.</li></TM_Royalty_FoldArchive.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldExpedition.questNameRules.rulesStrings><li>questName->Kıvrım'ın Kayıp Seferi</li></TM_Royalty_FoldExpedition.questNameRules.rulesStrings>
+  <TM_Royalty_FoldExpedition.questDescriptionRules.rulesStrings><li>questDescription->[foldExpeditionFirst] ve [foldExpeditionSecond] seferden dönmedi. Kamplarını çıldırmış hayvanlar bastı. Her iki yaralıyı da bulun ve yanınıza almak için yardım önerin. İkisini de canlı olarak görevi kabul eden koloniye ulaştırın. Kabul etmek için Kıvrım Üstadı veya üzeri unvan gerekir. Süre sekiz gündür.</li></TM_Royalty_FoldExpedition.questDescriptionRules.rulesStrings>
+  <TM_Royalty_FoldSurvey.questNameRules.rulesStrings><li>questName->Kıvrım Araştırmacısına Refakat</li></TM_Royalty_FoldSurvey.questNameRules.rulesStrings>
+  <TM_Royalty_FoldSurvey.questDescriptionRules.rulesStrings><li>questDescription->Gizli Kıvrım araştırmacısı [foldResearcher] geçici olarak koloniye katılacak. Araştırmacıyı ve yürüyebilen en az bir kolonisti işaretli harabelere götürün. Araştırmacıyı seçin, taş işarete sağ tıklayın ve «Rünleri kaydet» seçeneğini seçin. Çalışma devam ederken refakatçi haritada kalmalıdır. Ardından araştırmacıyı canlı olarak görevi kabul eden koloniye geri götürün. Kabul etmek için Rün Yorumcusu veya üzeri unvan gerekir. Sekiz gününüz var.</li></TM_Royalty_FoldSurvey.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderWatchpost.questNameRules.rulesStrings><li>questName->Tarikat Gözetleme Noktasını Geri Alma</li></TM_Royalty_OrderWatchpost.questNameRules.rulesStrings>
+  <TM_Royalty_OrderWatchpost.questDescriptionRules.rulesStrings><li>questDescription->Suikastçı Loncası, Savaşçı Tarikatı'nın bir gözetleme noktasını işgal etti. Savaşa hazır tüm Lonca muhafızlarını durdurun ve sağlam işaret mangalını yakın. İşaret üzerine noktaya yeni bir garnizon gelecektir. Mangalın yok edilmesi görevi başarısız kılar. Kabul etmek için Tarikat Kılıcı veya üzeri unvan gerekir. Süre sekiz gündür.</li></TM_Royalty_OrderWatchpost.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderCrossing.questNameRules.rulesStrings><li>questName->Tarikat Geçidini Tutma</li></TM_Royalty_OrderCrossing.questNameRules.rulesStrings>
+  <TM_Royalty_OrderCrossing.questDescriptionRules.rulesStrings><li>questDescription->Savaşçı Tarikatı'nın geçidini koruma altına alın. Batı yakasındaki sancağın yanında toplam dört saat boyunca en az bir savaşa hazır kolonist bulunmalıdır. Bir saat sonra doğu yakasından Suikastçı Loncası saldıracaktır. Sancağı ve köprüyü koruyun, saldırıyı püskürtün. Dört saat dolduğunda ve saldırganlar durdurulduğunda Tarikat takviye gönderecektir. Kabul etmek için Sancaktar veya üzeri unvan gerekir. Süre sekiz gündür.</li></TM_Royalty_OrderCrossing.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderSmith.questNameRules.rulesStrings><li>questName->Tarikat Silah Ustasına Refakat</li></TM_Royalty_OrderSmith.questNameRules.rulesStrings>
+  <TM_Royalty_OrderSmith.questDescriptionRules.rulesStrings><li>questDescription->Silah ustası [orderSmith] karakterine işaretli Tarikat saha ocağına kadar eşlik edin. Silah ustasını seçin ve dövmeye başlamak için ocağa sağ tıklayın. Çalışma devam ederken yürüyebilen bir refakatçi haritada kalmalıdır. Ocakta hâlihazırda 25 birim çelikten oluşan bir kütük bulunmaktadır. Silah ustasını canlı ve dövdüğü kılıçla birlikte görevi kabul eden koloniye geri götürün. Kabul etmek için Tarikat Gazisi veya üzeri unvan gerekir. Sekiz gününüz var.</li></TM_Royalty_OrderSmith.questDescriptionRules.rulesStrings>
+  <TM_Royalty_OrderCaravanDefense.questNameRules.rulesStrings><li>questName->Tarikat Kervanının Savunması</li></TM_Royalty_OrderCaravanDefense.questNameRules.rulesStrings>
+  <TM_Royalty_OrderCaravanDefense.questDescriptionRules.rulesStrings><li>questDescription->Savaşçı Tarikatı'nın levazım subayı [orderQuartermaster], yük hayvanı [orderPackAnimal] ve mühürlü yük için korumaya ihtiyacı var. Her iki emaneti ve yükü yürüyebilen bir kolonistle kervana alın ve işaretli depoya gidin. Yolda Suikastçı Loncası pusularına hazırlıklı olun. Saldırıyı püskürtün, kervanı yeniden oluşturun ve yola devam edin. Her iki emaneti de canlı olarak orijinal yükle birlikte teslim edin. Kabul etmek için Tarikat Yüzbaşısı veya üzeri unvan gerekir. Sekiz gününüz var.</li></TM_Royalty_OrderCaravanDefense.questDescriptionRules.rulesStrings>
+  <TM_Royalty_CovenRitualDefense.questNameRules.rulesStrings><li>questName->Meclis'in Gizli Ayinini Koruma</li></TM_Royalty_CovenRitualDefense.questNameRules.rulesStrings>
+  <TM_Royalty_CovenRitualDefense.questDescriptionRules.rulesStrings><li>questDescription->Meclis, ritüelist [covenRitualist] karakterinin gizlice korunmasını istiyor. İşaretli çembere gidin ve ritüeliste gizli ayini gerçekleştirmesini emredin. Ayin başladığında Suikastçı Loncası saldıracaktır. Ritüelisti ve çemberi koruyun, ayini tamamlayın ve saldırıyı püskürtün. Kabul etmek için Çember Efsuncusu veya üzeri unvan gerekir. Sekiz gününüz var.</li></TM_Royalty_CovenRitualDefense.questDescriptionRules.rulesStrings>
+  <TM_Royalty_CovenVault.questNameRules.rulesStrings><li>questName->Tarikat'ın Çift Mührü</li></TM_Royalty_CovenVault.questNameRules.rulesStrings>
+  <TM_Royalty_CovenVault.questDescriptionRules.rulesStrings><li>questDescription->Düşman Savaşçı Tarikatı, Meclis'in prizmasını bir saha mahzenine kilitledi. İki mührü bulun, kolonistlere ikisini de açmalarını emredin, ardından mahzeni açıp orijinal prizmayı koloninize teslim edin. Prizma içerideyken mahzenin veya herhangi bir mührün yok edilmesi prizmayı kıracaktır. Kabul etmek için Yasak Mühür Koruyucusu veya üzeri unvan gerekir. On iki gününüz var.</li></TM_Royalty_CovenVault.questDescriptionRules.rulesStrings>
+  <TM_Royalty_CovenElementalReturn.questNameRules.rulesStrings><li>questName->Zincirli Toprak Elementali</li></TM_Royalty_CovenElementalReturn.questNameRules.rulesStrings>
+  <TM_Royalty_CovenElementalReturn.questDescriptionRules.rulesStrings><li>questDescription->Suikastçı Loncası, Meclis'ten kaçırılan bir toprak elementalinin gücünü emiyor. Korunan kampı ziyaret edin ve bir koloniste emicinin zincirlerini sökmesini emredin. Dönüş kervanını oluştururken özgür kalan elementali yanınıza alın. Koloniye ulaştığında Meclis onu teslim alacaktır. Kurtarmadan önce emicinin yok edilmesi veya elementalin ölümü görevi başarısız kılar. Kabul etmek için Ayin Efendisi veya üzeri unvan gerekir. On gününüz var.</li></TM_Royalty_CovenElementalReturn.questDescriptionRules.rulesStrings>
+  <TM_Royalty_CovenRecords.questNameRules.rulesStrings><li>questName->Yasak Kayıtların Çıkarılması</li></TM_Royalty_CovenRecords.questNameRules.rulesStrings>
+  <TM_Royalty_CovenRecords.questDescriptionRules.rulesStrings><li>questDescription->Meclis arşivindeki koruma büyüleri çöküyor. Orijinal ritüel defterini, kapı şemasını ve isimler sicilini alın. Varışınızdan sonra bunları arşiv haritasından çıkarmak için altı saatiniz olacak. Her üç cildi de koloninize teslim edin. Herhangi bir orijinalin kaybı görevi başarısız kılar. Kabul etmek için Çember Başüstadı unvanı gerekir. Sözleşme on iki gün geçerlidir.</li></TM_Royalty_CovenRecords.questDescriptionRules.rulesStrings>
+</LanguageData>

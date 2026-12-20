@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_Royalty_ArchiveArrivedLabel>Kıvrım arşivi ulaştı</TM_Royalty_ArchiveArrivedLabel>
+  <TM_Royalty_ArchiveArrived>Kıvrım arşiv dolabını teslim etti. İlk Meclis dalgasının yaklaşık dört saat içinde gelmesi bekleniyor. Dolabı sağlam tutun ve her iki dalgayı da püskürtün.</TM_Royalty_ArchiveArrived>
+  <TM_Royalty_ArchiveAssaultLabel>Meclis arşiv saldırısı</TM_Royalty_ArchiveAssaultLabel>
+  <TM_Royalty_ArchiveAssault>{1} dalgadan {0}. dalga ulaştı. Meclis, Kıvrım arşiv dolabını yok etmeye çalışıyor.</TM_Royalty_ArchiveAssault>
+</LanguageData>

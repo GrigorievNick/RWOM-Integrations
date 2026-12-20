@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <RWOMI_WeaponTitle>Süper Asker: silah uzmanlıkları</RWOMI_WeaponTitle>
+  <RWOMI_WeaponSettingsDescription>Tek tek menzilli silahlar için uzmanlık uyumluluğunu seçin ve tanım tabanlı geliştirmeleri karşılaştırın. Hiçbir silah modu veya Gizmo Finder gerekmez.</RWOMI_WeaponSettingsDescription>
+  <RWOMI_WeaponOpen>Silah uyumluluğu ve geliştirme simülatörü</RWOMI_WeaponOpen>
+  <RWOMI_WeaponOpenTip>Aranabilir silah kataloğunu, kategori geçersiz kılmalarını ve salt okunur geliştirme simülatörünü açın. Kategori düzenlemeleri mod ayarlarına anında kaydedilir; XML düzenlemez veya beceri vermez.</RWOMI_WeaponOpenTip>
+  <RWOMI_WeaponWindowDescription>Soldan bir silah seçin. Kategori geçersiz kılmaları anında kaydedilir; okul, Güç ve saldırı seçimi yalnızca simülasyondur.</RWOMI_WeaponWindowDescription>
+  <RWOMI_WeaponCloseTip>Bu pencereyi kapatın. Gerçek kategori değişiklikleri zaten kaydedildi; simülasyon seçimleri karakterleri veya eşyaları değiştirmez.</RWOMI_WeaponCloseTip>
+  <RWOMI_WeaponSearch>Silah ara</RWOMI_WeaponSearch>
+  <RWOMI_WeaponSearchTip>Çevrilmiş silah adına, dahili defName değerine, mod adına veya paket kimliğine göre arayın. Aşağıdaki mod filtresiyle birleştirin.</RWOMI_WeaponSearchTip>
+  <RWOMI_WeaponAllMods>Tüm modlar</RWOMI_WeaponAllMods>
+  <RWOMI_WeaponMod>Mod</RWOMI_WeaponMod>
+  <RWOMI_WeaponModTip>Kataloğu tek bir kaynak modla sınırlayın. Tüm modlar seçeneği aramanızı temizlemeden bu filtreyi kaldırır.</RWOMI_WeaponModTip>
+  <RWOMI_WeaponCount>Bulunan silah: {0}</RWOMI_WeaponCount>
+  <RWOMI_WeaponListTip>Eşleşen menzilli silahlar arasında kaydırın. Kategorisini ve tahminini görmek için birini seçin.</RWOMI_WeaponListTip>
+  <RWOMI_WeaponNoResults>Eşleşen silah yok. Aramayı temizleyin veya Tüm modlar seçeneğini seçin.</RWOMI_WeaponNoResults>
+  <RWOMI_WeaponSelectTip>Bu tanımı seçin. Hiçbir eşya oluşturulmaz veya kuşanılmaz.</RWOMI_WeaponSelectTip>
+  <RWOMI_WeaponNoSelection>Listeden bir menzilli silah seçin. Liste boşsa aramayı veya mod filtresini temizleyin.</RWOMI_WeaponNoSelection>
+  <RWOMI_WeaponDetailsTip>Kategori ayarlarını, simülasyon kontrollerini, tüm karşılaştırma satırlarını ve tahmin sınırlamalarını görmek için kaydırın.</RWOMI_WeaponDetailsTip>
+  <RWOMI_WeaponMultiplayerLocked>Çok oyunculu oturum: kategori ve sıfırlama düzenlemeleri kilitli; gezinme ve simülasyon kullanılabilir. Tüm eşlerin başlamadan önce aynı geçersiz kılmaları kullanması gerekir. Bu ayarlar otomatik olarak eşitlenmez.</RWOMI_WeaponMultiplayerLocked>
+  <RWOMI_WeaponMultiplayerNote>Çok oyunculu: bir oturum başlatmadan önce tüm eşlerde aynı geçersiz kılmaları ayarlayın. Bu ayarlar otomatik olarak eşitlenmez; kategori düzenlemeleri oturum sırasında kilitlenir.</RWOMI_WeaponMultiplayerNote>
+  <RWOMI_WeaponCategory>Uzmanlık kategorisi</RWOMI_WeaponCategory>
+  <RWOMI_WeaponRecognized>Şu anda uyumlu okullar: {0}</RWOMI_WeaponRecognized>
+  <RWOMI_WeaponUnrecognized>yok</RWOMI_WeaponUnrecognized>
+  <RWOMI_WeaponCategoryTip>Yalnızca bu silahın uzmanlık uyumluluğunu değiştirir ve anında kaydeder. Otomatik, mevcut ad/XML/joker kurallarını kullanır; açık bir kategori özeldir. Devre dışı, silahı kullanılabilir bırakır ancak bu uzmanlık bonuslarını hariç tutar. Hiçbir okul veya Güç kademesi verilmez.</RWOMI_WeaponCategoryTip>
+  <RWOMI_WeaponCategory_Auto>Otomatik (mevcut kurallar)</RWOMI_WeaponCategory_Auto>
+  <RWOMI_WeaponCategory_Disabled>Devre dışı</RWOMI_WeaponCategory_Disabled>
+  <RWOMI_WeaponCategory_Pistol>Tabanca</RWOMI_WeaponCategory_Pistol>
+  <RWOMI_WeaponCategory_Rifle>Tüfek</RWOMI_WeaponCategory_Rifle>
+  <RWOMI_WeaponCategory_Shotgun>Pompalı tüfek</RWOMI_WeaponCategory_Shotgun>
+  <RWOMI_WeaponCategoryTip_Auto>Bu geçersiz kılmayı kaldırın ve mevcut silah adı, XML kategorisi ve joker kurallarını kullanın. Bu bir uzmanlık vermez.</RWOMI_WeaponCategoryTip_Auto>
+  <RWOMI_WeaponCategoryTip_Disabled>Bu silahı tabanca, tüfek ve pompalı tüfek uzmanlık uyumluluğundan hariç tutun. Eşyanın kendisi devre dışı bırakılmaz veya kaldırılmaz.</RWOMI_WeaponCategoryTip_Disabled>
+  <RWOMI_WeaponCategoryTip_Pistol>Bu silahı uzmanlık uyumluluğu için mevcut ad/XML kurallarının önünde, yalnızca tabanca olarak değerlendirin.</RWOMI_WeaponCategoryTip_Pistol>
+  <RWOMI_WeaponCategoryTip_Rifle>Bu silahı uzmanlık uyumluluğu için mevcut ad/XML kurallarının önünde, yalnızca tüfek olarak değerlendirin.</RWOMI_WeaponCategoryTip_Rifle>
+  <RWOMI_WeaponCategoryTip_Shotgun>Bu silahı uzmanlık uyumluluğu için mevcut ad/XML kurallarının önünde, yalnızca pompalı tüfek olarak değerlendirin.</RWOMI_WeaponCategoryTip_Shotgun>
+  <RWOMI_WeaponResetSelected>Seçili silahı Otomatik olarak sıfırla</RWOMI_WeaponResetSelected>
+  <RWOMI_WeaponResetSelectedTip>Yalnızca seçili silahın geçersiz kılmasını kaldırır ve anında kaydeder. Mevcut varsayılan eşleştirme geri yüklenir.</RWOMI_WeaponResetSelectedTip>
+  <RWOMI_WeaponResetAll>Tüm silah geçersiz kılmalarını sıfırla…</RWOMI_WeaponResetAll>
+  <RWOMI_WeaponResetAllTip>Onay ister, ardından şu anda bulunmayan modların girdileri dâhil olmak üzere kaydedilmiş tüm silah geçersiz kılmalarını kaldırır. Arama ve simülasyon seçimleri ayar değildir.</RWOMI_WeaponResetAllTip>
+  <RWOMI_WeaponResetAllConfirm>TÜM silah uzmanlığı geçersiz kılmaları Otomatik olarak sıfırlansın mı? Buna filtreler tarafından gizlenen silahlar ve şu anda bulunmayan modların girdileri de dâhildir. Mevcut varsayılan eşleştirme geri yüklenecektir. Hiçbir beceri veya kademe değiştirilmeyecektir.</RWOMI_WeaponResetAllConfirm>
+  <RWOMI_WeaponSimulator>Geliştirme simülatörü</RWOMI_WeaponSimulator>
+  <RWOMI_WeaponSchool>Simüle edilen okul</RWOMI_WeaponSchool>
+  <RWOMI_WeaponSchoolTip>Yalnızca bu tahmin için okulu seçin. Gerçek bir kullanıcının yine de eşleşen öğrenilmiş uzmanlığa ve Güç kademesine ihtiyacı vardır. Bu bir karakterin okulunu öğretmez veya değiştirmez.</RWOMI_WeaponSchoolTip>
+  <RWOMI_WeaponSchool_TM_PistolSpec>Tabanca uzmanlığı</RWOMI_WeaponSchool_TM_PistolSpec>
+  <RWOMI_WeaponSchool_TM_RifleSpec>Tüfek uzmanlığı</RWOMI_WeaponSchool_TM_RifleSpec>
+  <RWOMI_WeaponSchool_TM_ShotgunSpec>Pompalı tüfek uzmanlığı</RWOMI_WeaponSchool_TM_ShotgunSpec>
+  <RWOMI_WeaponPower>Simüle edilen Güç: {0} / {1}</RWOMI_WeaponPower>
+  <RWOMI_WeaponPowerTip>Sıfırdan seçilen okulun gerçek maksimum Güç kademesine kadar kaydırın. Sıfırda geliştirme yoktur. Bu bir tahmindir, bir karakterde veya öğrenilmiş kademede değişiklik yapmaz.</RWOMI_WeaponPowerTip>
+  <RWOMI_WeaponNoVerb>Menzilli saldırı tanımı yok</RWOMI_WeaponNoVerb>
+  <RWOMI_WeaponVerbName>Saldırı {0}: {1}</RWOMI_WeaponVerbName>
+  <RWOMI_WeaponVerbTip>Tahmini hangi menzilli saldırı tanımının sağlayacağını seçin. Saldırı numaraları orijinal tanım dizinlerini korur. Aynı anda yalnızca bir saldırı karşılaştırılır; ateş etme simüle edilmez.</RWOMI_WeaponVerbTip>
+  <RWOMI_WeaponReason_None>Bu seçim için desteklenen bir geliştirme tahmini yok.</RWOMI_WeaponReason_None>
+  <RWOMI_WeaponReason_Disabled>Bu silahın uzmanlık uyumluluğu Devre dışı. Bu uzmanlık bonusları uygulanmaz; değerler değişmez.</RWOMI_WeaponReason_Disabled>
+  <RWOMI_WeaponReason_Mismatch>Bu silah mevcut kategori kuralları altında simüle edilen okulla eşleşmiyor. Değerler değişmez.</RWOMI_WeaponReason_Mismatch>
+  <RWOMI_WeaponReason_RankZero>Güç sıfır. Geliştirme yoktur; değerler değişmez.</RWOMI_WeaponReason_RankZero>
+  <RWOMI_WeaponReason_Unsupported>Özel veya desteklenmeyen saldırı mekanikleri için tahmin kullanılamıyor. Tire işareti sıfır bonus değil, bilinmeyen anlamına gelir: gerçek canlı istatistik bonusları yine de uygulanabilir. Silah modunun oyun içi davranışını kontrol edin.</RWOMI_WeaponReason_Unsupported>
+  <RWOMI_WeaponReason_Eligible>Simüle edilen okulla uyumludur. Geliştirilmiş değerler, gerçek bir kullanıcının seçilen Güç kademesinde bu eşleşen uzmanlığı öğrenmiş olduğunu varsayar; ayarlar bunu vermez.</RWOMI_WeaponReason_Eligible>
+  <RWOMI_WeaponParameter>Parametre</RWOMI_WeaponParameter>
+  <RWOMI_WeaponBaseline>Temel</RWOMI_WeaponBaseline>
+  <RWOMI_WeaponEnhanced>Geliştirilmiş</RWOMI_WeaponEnhanced>
+  <RWOMI_WeaponDelta>Değişim</RWOMI_WeaponDelta>
+  <RWOMI_WeaponStat_Damage>Hasar çarpanı (×)</RWOMI_WeaponStat_Damage>
+  <RWOMI_WeaponStat_Cooldown>Bekleme süresi (sn; düşük daha iyi)</RWOMI_WeaponStat_Cooldown>
+  <RWOMI_WeaponStat_Touch>Yakın temas isabeti (%)</RWOMI_WeaponStat_Touch>
+  <RWOMI_WeaponStat_Short>Kısa menzil isabeti (%)</RWOMI_WeaponStat_Short>
+  <RWOMI_WeaponStat_Medium>Orta menzil isabeti (%)</RWOMI_WeaponStat_Medium>
+  <RWOMI_WeaponStat_Long>Uzun menzil isabeti (%)</RWOMI_WeaponStat_Long>
+  <RWOMI_WeaponStat_Range>Menzil (hücre)</RWOMI_WeaponStat_Range>
+  <RWOMI_WeaponStat_Warmup>Nişan alma (sn; düşük daha iyi)</RWOMI_WeaponStat_Warmup>
+  <RWOMI_WeaponStat_Burst>Seri başına atış</RWOMI_WeaponStat_Burst>
+  <RWOMI_WeaponStat_Interval>Seri aralığı (tick; düşük daha iyi)</RWOMI_WeaponStat_Interval>
+  <RWOMI_WeaponLowerBetter>Düşük daha iyidir. Negatif değişim daha kısa gecikme demektir.</RWOMI_WeaponLowerBetter>
+  <RWOMI_WeaponHigherBetter>Yüksek değerler bu parametrenin daha fazla olması demektir. Gerçek savaş sonuçları silaha ve duruma bağlıdır.</RWOMI_WeaponHigherBetter>
+  <RWOMI_WeaponComparisonTip>Tanım temeli / ortak formül geliştirmesi / geliştirilmiş eksi temel. Görüntülenen değerler yuvarlanır; hesaplama temel değerleri kullanır. Bilinmeyen özel tahminler bonusun olmadığını kanıtlamaz, tire gösterir.</RWOMI_WeaponComparisonTip>
+  <RWOMI_WeaponUnitsNote>Zaman: nişan alma/bekleme süresi için saniye, seri aralığı için tick (60 tick = 1 sn). Menzil: hücre. İsabet değişimleri: yüzde puanı (pp). Hasar bir çarpandır, mermi hasarı değildir.</RWOMI_WeaponUnitsNote>
+  <RWOMI_WeaponUnit_PercentagePoints> pp</RWOMI_WeaponUnit_PercentagePoints>
+  <RWOMI_WeaponUnit_Percent>%</RWOMI_WeaponUnit_Percent>
+  <RWOMI_WeaponUnit_Multiplier>×</RWOMI_WeaponUnit_Multiplier>
+  <RWOMI_WeaponRoundedBurst>Hesaplanan seri değişimi bu kademede aynı tam atış sayısına yuvarlanır.</RWOMI_WeaponRoundedBurst>
+  <RWOMI_WeaponRoundedInterval>Hesaplanan seri aralığı değişimi bu kademede aynı tam tick sayısına yuvarlanır.</RWOMI_WeaponRoundedInterval>
+  <RWOMI_WeaponForecast>Belirli bir karakterin savaş hasarı değil, yalnızca tanım tabanlı tahmindir. Bir silah oluşturmadan veya ateşlemeden canlı uzmanlıkla aynı geliştirme formülünü kullanır. Kalite, malzeme, karakter/hedef etkileri, diğer düzenleyiciler ve üçüncü taraf özel mekanikleri bu karşılaştırma tarafından garanti edilmez. Simülasyon hiçbir karakteri, eşyayı, kaynağı, rastgele durumu veya kayıt verisini değiştirmez.</RWOMI_WeaponForecast>
+  <RWOMI_FinderLabelTip>Mevcut RWoM büyü düğmelerinin nasıl görüntüleneceğini seçin. Orijinal adları aranabilir kalır; yetenek verilmez.</RWOMI_FinderLabelTip>
+  <RWOMI_FinderSpellNamesTip>Gizmo Finder'ın orijinal/görüntülenen düğme adına ek olarak büyünün çevrilmiş adını da eşleştirmesine izin verin.</RWOMI_FinderSpellNamesTip>
+  <RWOMI_FinderDefNamesTip>Gizmo Finder'ın tanımları ve modları belirlemek için kullanışlı olan büyünün dahili defName değerini eşleştirmesine izin verin.</RWOMI_FinderDefNamesTip>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_Royalty_CovenRitualLedger.label>ritüel defteri</TM_Royalty_CovenRitualLedger.label>
+  <TM_Royalty_CovenRitualLedger.description>Yasak ayinlerin tarihlerini ve maliyetlerini içeren orijinal arşiv defteri.</TM_Royalty_CovenRitualLedger.description>
+  <TM_Royalty_CovenGateDiagram.label>kapı şeması</TM_Royalty_CovenGateDiagram.label>
+  <TM_Royalty_CovenGateDiagram.description>Dünyalar arasındaki kapı mührünün orijinal çizimleri.</TM_Royalty_CovenGateDiagram.description>
+  <TM_Royalty_CovenNames.label>isimler sicili</TM_Royalty_CovenNames.label>
+  <TM_Royalty_CovenNames.description>Arşivin yasak ayinlerine bağlanmış kişilerin orijinal el yazısı sicili.</TM_Royalty_CovenNames.description>
+</LanguageData>

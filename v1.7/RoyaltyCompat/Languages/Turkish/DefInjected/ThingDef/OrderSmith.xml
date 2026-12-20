@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_Royalty_OrderForgedBlade.label>sipariş edilen Tarikat kılıcı</TM_Royalty_OrderForgedBlade.label>
+  <TM_Royalty_OrderForgedBlade.description>Savaşçı Tarikatı için yeni dövülmüş kılıç. Kabul işlemi için silah ustasıyla birlikte teslim edin.</TM_Royalty_OrderForgedBlade.description>
+  <TM_Royalty_OrderFieldForge.label>Tarikat saha ocağı</TM_Royalty_OrderFieldForge.label>
+  <TM_Royalty_OrderFieldForge.description>Ayrılmış çelik kütüğü bulunan sipariş kılıcı ocağı. Tarikat'ın gönderdiği silah ustasını buraya getirin.</TM_Royalty_OrderFieldForge.description>
+</LanguageData>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<LanguageData>
+  <TM_Royalty_CovenCargo.label>Meclis yükü</TM_Royalty_CovenCargo.label>
+  <TM_Royalty_CovenCargo.description>Lonca'nın elde etmek istediği orijinal mühürlü yük.</TM_Royalty_CovenCargo.description>
+  <TM_Royalty_CargoDecoy.label>Lonca yerine koyma yükü</TM_Royalty_CargoDecoy.label>
+  <TM_Royalty_CargoDecoy.description>Belirli bir Suikastçı Loncası işi için Meclis yükünün kopyası. Değiştirme işlemi için işaretli depoya ulaştırın.</TM_Royalty_CargoDecoy.description>
+  <TM_Royalty_CovenCargoCrate.label>mühürlü Meclis sandığı</TM_Royalty_CovenCargoCrate.label>
+  <TM_Royalty_CovenCargoCrate.description>Meclis deposundaki sandık. Lonca yerine koyma yüküyle içeriği değiştirip orijinali alabilirsiniz. Sandığın yok edilmesi içeriği de yok eder.</TM_Royalty_CovenCargoCrate.description>
+</LanguageData>

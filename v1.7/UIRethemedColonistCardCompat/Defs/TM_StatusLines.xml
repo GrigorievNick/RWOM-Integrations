@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <UIRethemed.ColonistCard.StatusLineDef>
+    <defName>TM_UIRethemed_Status_AetherSource</defName>
+    <label>aether source</label>
+    <color>(92, 198, 255)</color>
+    <iconPath>Buildings/AetherFlow/AetherOutlet</iconPath>
+    <keys>
+      <li>TM_AetherSource_InspectPrefix</li>
+    </keys>
+  </UIRethemed.ColonistCard.StatusLineDef>
+
+  <UIRethemed.ColonistCard.StatusLineDef>
+    <defName>TM_UIRethemed_Status_NecroObeliskActive</defName>
+    <label>control obelisk active</label>
+    <color>(63, 224, 136)</color>
+    <iconPath>Buildings/AetherFlow/NecroControlObelisk</iconPath>
+    <keys>
+      <li>TM_NecroObelisk_InspectActive</li>
+      <li>TM_NecroObelisk_InspectHeartLinked</li>
+    </keys>
+  </UIRethemed.ColonistCard.StatusLineDef>
+
+  <UIRethemed.ColonistCard.StatusLineDef>
+    <defName>TM_UIRethemed_Status_NecroObeliskWarn</defName>
+    <label>control obelisk inactive</label>
+    <color>(230, 145, 65)</color>
+    <iconPath>Buildings/AetherFlow/NecroControlObelisk</iconPath>
+    <keys>
+      <li>TM_NecroObelisk_InspectHeartMissing</li>
+      <li>TM_NecroObelisk_InspectNoFuel</li>
+      <li>TM_NecroObelisk_InspectOffline</li>
+      <li>TM_NecroObelisk_InspectNeedsOwner</li>
+      <li>TM_NecroObelisk_InspectOffMap</li>
+    </keys>
+  </UIRethemed.ColonistCard.StatusLineDef>
+
+  <UIRethemed.ColonistCard.StatusLineDef>
+    <defName>TM_UIRethemed_Status_AetherSuppressor</defName>
+    <label>aether dampener</label>
+    <color>(195, 165, 110)</color>
+    <iconPath>Buildings/AetherFlow/AetherFieldSuppressor_Medieval</iconPath>
+    <keys>
+      <li>TM_AetherSuppressor_InspectNoCrystal</li>
+      <li>TM_AetherSuppressor_InspectCrystalActive</li>
+    </keys>
+  </UIRethemed.ColonistCard.StatusLineDef>
+
+  <UIRethemed.ColonistCard.StatusLineDef>
+    <defName>TM_UIRethemed_Status_AetherTrap</defName>
+    <label>aether trap</label>
+    <color>(80, 215, 240)</color>
+    <iconPath>Buildings/AetherFlow/AetherTrap</iconPath>
+    <keys>
+      <li>TM_AetherTrap_InspectActive</li>
+    </keys>
+  </UIRethemed.ColonistCard.StatusLineDef>
+</Defs>

@@ -16,5 +16,9 @@
     <li IfModActive="Evyatar108.DistinctNeedBarsAnimated">v1.7/NeedBarsAnimatedCompat</li>
     <li IfModActive="kikohi.jewelry">v1.7/JewelryCompat</li>
     <li IfModActive="vanillaexpanded.achievements">v1.7/AchievementsCompat</li>
+    <li IfModActive="LazyFridayStudio.UIRethemed.Core">v1.7/UIRethemedCoreCompat</li>
+    <li IfModActive="LazyFridayStudio.UIRethemed.Research">v1.7/UIRethemedResearchCompat</li>
+    <li IfModActive="LazyFridayStudio.UIRethemed.ColonistCard">v1.7/UIRethemedColonistCardCompat</li>
+    <li IfModActive="Jaxe.RimHUD">v1.7/RimHUDCompat</li>
   </v1.7>
 </loadFolders>
