@@ -25,6 +25,7 @@ This directory is an independent RimWorld 1.7 mod, not another load folder of th
   - Rules of Engagement (`asunib.RulesOfEngagement`, uses Content's `GolemStanceUtil`): golems following their golemancer copy the golemancer's stance (escort/guard, engage/brawl/hunt, breach), and a drafted golemancer in an attack stance keeps pace with its golems. XML in the conditional `v1.7/RoECompat` root; C# in `Source/TorannMagic.Integrations/Golems/RulesOfEngagement`, which reads RoE's `CompArsenal` by reflection.
   - Vanilla Melee Modes (`Aliza.VanillaMeleeModes`): the stone golem parry uses VMM's parry/counter stat offsets, texts and battle log entries. `Source/TorannMagic.Integrations/Golems/VanillaMeleeModes` registers `GolemHooks.Parry` only when VMM is active.
   - Medieval Overhaul (`DankPyon.Medieval.Overhaul`): wild golems drop golem energy cores. XML only, in the conditional `v1.7/MedievalOverhaulCompat` root; it tags MO golem races with Content's `GolemEnergyCoreDropExtension`.
+  - Medieval Overhaul (`DankPyon.Medieval.Overhaul`): the silk golem workstation is made only at the hand tailor bench; the mecha-golem workstation at MO's anvil, also needing MO Engineering, with 150 raw magicyte instead of 4 advanced components and MO basic components instead of components. XML only, in the conditional `v1.7/MedievalOverhaulCompat` root.
 
 - HAR: existing RWoM race/backstory trait restrictions, with actual race-type detection.
 - Pawnmorpher: retain progression components during race reconciliation.
