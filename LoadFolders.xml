@@ -20,5 +20,6 @@
     <li IfModActive="LazyFridayStudio.UIRethemed.Research">v1.7/UIRethemedResearchCompat</li>
     <li IfModActive="LazyFridayStudio.UIRethemed.ColonistCard">v1.7/UIRethemedColonistCardCompat</li>
     <li IfModActive="Jaxe.RimHUD">v1.7/RimHUDCompat</li>
+    <li IfModActive="asunib.RulesOfEngagement">v1.7/RoECompat</li>
   </v1.7>
 </loadFolders>

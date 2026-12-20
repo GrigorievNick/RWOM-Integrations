@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- A drafted golemancer in Engage / Brawl / Hunt / Breach keeps pace with the RoM golems following them. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/WorkTypeDef[defName="ASA_Guarding"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/StatDef[defName="MoveSpeed"]/parts</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/StatDef[defName="MoveSpeed"]/parts</xpath>
+        <value>
+          <li Class="TorannMagic.Integrations.Golems.RulesOfEngagement.StatPart_WaitForGolems" />
+        </value>
+      </match>
+    </match>
+  </Operation>
+
+</Patch>
