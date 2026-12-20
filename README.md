@@ -23,6 +23,7 @@ This directory is an independent RimWorld 1.7 mod, not another load folder of th
 
 - RoM golems (needs the matching Content build with `TorannMagic.Golems.Extended`):
   - Rules of Engagement (`asunib.RulesOfEngagement`, uses Content's `GolemStanceUtil`): golems following their golemancer copy the golemancer's stance (escort/guard, engage/brawl/hunt, breach), and a drafted golemancer in an attack stance keeps pace with its golems. XML in the conditional `v1.7/RoECompat` root; C# in `Source/TorannMagic.Integrations/Golems/RulesOfEngagement`, which reads RoE's `CompArsenal` by reflection.
+  - Vanilla Melee Modes (`Aliza.VanillaMeleeModes`): the stone golem parry uses VMM's parry/counter stat offsets, texts and battle log entries. `Source/TorannMagic.Integrations/Golems/VanillaMeleeModes` registers `GolemHooks.Parry` only when VMM is active.
 
 - HAR: existing RWoM race/backstory trait restrictions, with actual race-type detection.
 - Pawnmorpher: retain progression components during race reconciliation.
