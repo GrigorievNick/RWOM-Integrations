@@ -56,6 +56,7 @@
     <li>asunib.RulesOfEngagement</li>
     <li>Aliza.VanillaMeleeModes</li>
     <li>DankPyon.Medieval.Overhaul</li>
+    <li>Sierra.RF.HouseDoyle</li>
   </loadAfter>
   <loadBefore>
     <li>kazenokizu.rimthreaded</li>
