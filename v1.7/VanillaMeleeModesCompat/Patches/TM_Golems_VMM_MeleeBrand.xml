@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- Brand: Melee (Content part 21) also raises Vanilla Melee Modes' parry and counter chances; the cap is the default, Content settings can change it -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/HediffDef[defName="TM_MeleeBrandHD"]/modExtensions/li[@Class="TorannMagic.Golems.Extended.MeleeBrandExtension"]/stats</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/HediffDef[defName="TM_MeleeBrandHD"]/modExtensions/li[@Class="TorannMagic.Golems.Extended.MeleeBrandExtension"]/stats</xpath>
+          <value>
+            <li><stat>VMM_MeleeParryChance</stat><cap>0.7</cap></li>
+            <li><stat>VMM_MeleeCounterChance</stat><cap>0.7</cap></li>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/HediffDef[defName="TM_MeleeBrandHD"]/description</xpath>
+          <value>
+            <description>A golemancer's sigil that lends the bearer the brander's own melee mastery: better melee hit and dodge chances. The bonus grows with the golemancer's Melee skill and Branding intensity. With Vanilla Melee Modes it also raises melee parry and counter chances.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/TorannMagic.TMAbilityDef[defName="TM_MeleeBrand"]/description</xpath>
+          <value>
+            <description>The melee brand may be placed on another pawn, golems included, to share the golemancer's own melee mastery: melee hit and dodge chances rise by 1% per Melee level of the golemancer, multiplied by x2 to x5 with Branding intensity, up to +70%. With Vanilla Melee Modes, melee parry and counter chances rise the same way.
+
+Brands are a semi-permanent form of magic that link two pawns. They need a constant flow of mana; the brand becomes dormant if the caster cannot sustain it and is removed if the caster dies or dispels it.</description>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+</Patch>
