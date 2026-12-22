@@ -65,4 +65,44 @@
       <maxSimultaneous>10</maxSimultaneous>
     </value>
   </Operation>
+  <!-- Link TM_GiantMagicalThruster to vanilla and VGE grav engines -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName='GravEngine']/comps/li[@Class='CompProperties_AffectedByFacilities']/linkableFacilities/li[text()='TM_GiantMagicalThruster']</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName='GravEngine']/comps/li[@Class='CompProperties_AffectedByFacilities']/linkableFacilities</xpath>
+      <value>
+        <li>TM_GiantMagicalThruster</li>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName='TM_MagicalGravEngine']/comps/li[@Class='CompProperties_AffectedByFacilities']/linkableFacilities</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName='TM_MagicalGravEngine']/comps/li[@Class='CompProperties_AffectedByFacilities']/linkableFacilities/li[text()='TM_GiantMagicalThruster']</xpath>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName='TM_MagicalGravEngine']/comps/li[@Class='CompProperties_AffectedByFacilities']/linkableFacilities</xpath>
+        <value>
+          <li>TM_GiantMagicalThruster</li>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName='VGE_GravjumperEngine']/comps/li[@Class='CompProperties_AffectedByFacilities']/linkableFacilities/li[text()='TM_GiantMagicalThruster']</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName='VGE_GravjumperEngine']/comps/li[@Class='CompProperties_AffectedByFacilities']/linkableFacilities</xpath>
+      <value>
+        <li>TM_GiantMagicalThruster</li>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName='VGE_GravhulkEngine']/comps/li[@Class='CompProperties_AffectedByFacilities']/linkableFacilities/li[text()='TM_GiantMagicalThruster']</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName='VGE_GravhulkEngine']/comps/li[@Class='CompProperties_AffectedByFacilities']/linkableFacilities</xpath>
+      <value>
+        <li>TM_GiantMagicalThruster</li>
+      </value>
+    </nomatch>
+  </Operation>
 </Patch>

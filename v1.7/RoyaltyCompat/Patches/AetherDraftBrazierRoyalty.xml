@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+  <!-- Allow RWoM's Aether Draft Brazier to satisfy Royalty throne room brazier requirements (and lit checks) -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RoyalTitleDef/throneRoomRequirements/li[things/li='Brazier' and not(things/li='TM_AetherDraftBrazier')]/things</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/RoyalTitleDef/throneRoomRequirements/li[things/li='Brazier' and not(things/li='TM_AetherDraftBrazier')]/things</xpath>
+      <value>
+        <li>TM_AetherDraftBrazier</li>
+      </value>
+    </match>
+  </Operation>
+</Patch>
