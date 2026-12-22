@@ -44,38 +44,48 @@ namespace TorannMagic.Integrations
                     return;
                 }
 
-                Mod rwomMod = LoadedModManager.ModHandles.FirstOrDefault(m =>
-                    string.Equals(m?.Content?.PackageId, "Torann.ARimworldOfMagic", StringComparison.OrdinalIgnoreCase)
-                    || m?.GetType().FullName == "TorannMagic.TorannMagicMod");
-
-                if (rwomMod == null)
-                {
-                    Log.Warning("[RWoM Integrations] Could not locate RWoM Mod handle for In-game wiki registration.");
-                    return;
-                }
-
-                ParameterInfo[] parameters = createMethod.GetParameters();
-                object[] args = new object[parameters.Length];
-                args[0] = rwomMod;
-                for (int i = 1; i < parameters.Length; i++)
-                    args[i] = parameters[i].HasDefaultValue ? parameters[i].DefaultValue : null;
-
-                object wiki = createMethod.Invoke(null, args);
-                if (wiki == null) return;
-
-                PropertyInfo titleProp = wiki.GetType().GetProperty("WikiTitle", BindingFlags.Public | BindingFlags.Instance);
-                FieldInfo titleField = wiki.GetType().GetField("WikiTitle", BindingFlags.Public | BindingFlags.Instance);
-                if (titleProp != null && titleProp.CanWrite)
-                    titleProp.SetValue(wiki, "A RimWorld of Magic: Aetheric");
-                else if (titleField != null)
-                    titleField.SetValue(wiki, "A RimWorld of Magic: Aetheric");
-
-                Log.Message("[RWoM Integrations] Registered external wiki pages with In-game wiki.");
+                RegisterModWiki(createMethod, "Torann.ARimworldOfMagic", "TorannMagic.TorannMagicMod", "A RimWorld of Magic: Aetheric", warnIfMissing: true);
+                RegisterModWiki(createMethod, "huginn.rwom.aetherappliances", "TorannMagic.AetherAppliances.AetherAppliancesMod", "RWoM: Aether Appliances", warnIfMissing: false);
+                RegisterModWiki(createMethod, "huginn.rwom.aetherrealms", "TorannMagic.AetherRealms.AetherRealmsMod", "RWoM: Aether Realms", warnIfMissing: false);
             }
             catch (Exception ex)
             {
                 Log.Warning($"[RWoM Integrations] In-game wiki registration failed: {ex.Message}");
             }
+        }
+
+        private static void RegisterModWiki(MethodInfo createMethod, string packageId, string typeFullName, string wikiTitle, bool warnIfMissing)
+        {
+            if (!ModsConfig.IsActive(packageId)) return;
+
+            Mod modHandle = LoadedModManager.ModHandles.FirstOrDefault(m =>
+                string.Equals(m?.Content?.PackageId, packageId, StringComparison.OrdinalIgnoreCase)
+                || m?.GetType().FullName == typeFullName);
+
+            if (modHandle == null)
+            {
+                if (warnIfMissing)
+                    Log.Warning($"[RWoM Integrations] Could not locate {packageId} Mod handle for In-game wiki registration.");
+                return;
+            }
+
+            ParameterInfo[] parameters = createMethod.GetParameters();
+            object[] args = new object[parameters.Length];
+            args[0] = modHandle;
+            for (int i = 1; i < parameters.Length; i++)
+                args[i] = parameters[i].HasDefaultValue ? parameters[i].DefaultValue : null;
+
+            object wiki = createMethod.Invoke(null, args);
+            if (wiki == null) return;
+
+            PropertyInfo titleProp = wiki.GetType().GetProperty("WikiTitle", BindingFlags.Public | BindingFlags.Instance);
+            FieldInfo titleField = wiki.GetType().GetField("WikiTitle", BindingFlags.Public | BindingFlags.Instance);
+            if (titleProp != null && titleProp.CanWrite)
+                titleProp.SetValue(wiki, wikiTitle);
+            else if (titleField != null)
+                titleField.SetValue(wiki, wikiTitle);
+
+            Log.Message($"[RWoM Integrations] Registered external wiki pages for {wikiTitle} with In-game wiki.");
         }
     }
 }
