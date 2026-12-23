@@ -37,6 +37,7 @@
     <li>zetrith.multiplayer</li>
     <li>rwmt.multiplayer</li>
     <li>Poupun.IsekaiDungeonsAddon</li>
+    <li>JellyCreative.IsekaiLeveling</li>
     <li>RimWorks.RimLogging</li>
     <!-- Optional: only when present. The Ability AI compat assembly references
          AbilityAI's types, so its assembly has to load first. -->

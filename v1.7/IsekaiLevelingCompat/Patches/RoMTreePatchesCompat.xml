@@ -1,0 +1,2889 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Mirrors ISEKAI RPG LEVELING (JellyCreative.IsekaiLeveling) RoM constellation
+       tree bonuses because upstream RoMTreePatches.xml checks exact name
+       "A RimWorld of Magic" instead of "A RimWorld of Magic: Aetheric".
+       Loaded conditionally via IfModActive="JellyCreative.IsekaiLeveling".
+       Every bonus is individually guarded with not(li[bonusType=...]) so updating
+       Isekai will never duplicate bonuses. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AS_Omniscience"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AS_Omniscience"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AS_Omniscience"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AS_Omniscience"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_SW_Serenity"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_SW_Serenity"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_VT_ArcaneBarrier"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_VT_ArcaneBarrier"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_VT_ArcaneBarrier"]/bonuses[not(li[bonusType='RoM_MagicDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_VT_ArcaneBarrier"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MagicDamage</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_CJ_SpiritBond"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_CJ_SpiritBond"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_CJ_SpiritBond"]/bonuses[not(li[bonusType='RoM_ManaCost'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_CJ_SpiritBond"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaCost</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AM_ArchmageAscension"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AM_ArchmageAscension"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.06</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AM_ArchmageAscension"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AM_ArchmageAscension"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AM_ArchmageAscension"]/bonuses[not(li[bonusType='RoM_MagicCooldown'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AM_ArchmageAscension"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MagicCooldown</bonusType><value>0.06</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_JG_IronSkin"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_JG_IronSkin"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_JG_IronSkin"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_JG_IronSkin"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_BK_BloodFrenzy"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_BK_BloodFrenzy"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.05</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_GL_EvasiveFootwork"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_GL_EvasiveFootwork"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_GL_EvasiveFootwork"]/bonuses[not(li[bonusType='RoM_StaminaCost'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_GL_EvasiveFootwork"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaCost</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_CH_CommandingPresence"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_CH_CommandingPresence"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_WL_WarlordsDomain"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_WL_WarlordsDomain"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.06</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_WL_WarlordsDomain"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_WL_WarlordsDomain"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_WL_WarlordsDomain"]/bonuses[not(li[bonusType='RoM_MightCooldown'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_WL_WarlordsDomain"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightCooldown</bonusType><value>0.06</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_SC_DeepWisdom"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_SC_DeepWisdom"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_SC_DeepWisdom"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_SC_DeepWisdom"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_MK_IronMind"]/bonuses[not(li[bonusType='RoM_PsionicMax'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_MK_IronMind"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_PsionicMax</bonusType><value>0.06</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_EM_SoulReader"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_EM_SoulReader"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_EM_SoulReader"]/bonuses[not(li[bonusType='RoM_BuffDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_EM_SoulReader"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_BuffDuration</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_AC_PerfectStillness"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_AC_PerfectStillness"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.06</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_AC_PerfectStillness"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_AC_PerfectStillness"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_AC_PerfectStillness"]/bonuses[not(li[bonusType='RoM_PsionicMax'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_AC_PerfectStillness"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_PsionicMax</bonusType><value>0.06</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_BW_LivingFortress"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_BW_LivingFortress"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_BW_LivingFortress"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_BW_LivingFortress"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_IC_ScarTissue"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_IC_ScarTissue"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_IC_ScarTissue"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_IC_ScarTissue"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_JU_RetributorsEdge"]/bonuses[not(li[bonusType='RoM_ChiMax'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_JU_RetributorsEdge"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ChiMax</bonusType><value>0.05</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_SN_VowOfRetribution"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_SN_VowOfRetribution"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_SN_VowOfRetribution"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_SN_VowOfRetribution"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_SN_VowOfRetribution"]/bonuses[not(li[bonusType='RoM_ChiMax'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_SN_VowOfRetribution"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ChiMax</bonusType><value>0.06</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_CG_BoneCrusher"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_CG_BoneCrusher"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_CG_BoneCrusher"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_CG_BoneCrusher"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_RP_Blitz"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_RP_Blitz"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.05</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_BL_Vampiric"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_BL_Vampiric"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_BL_Vampiric"]/bonuses[not(li[bonusType='RoM_StaminaCost'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_BL_Vampiric"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaCost</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_FC_Key"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_FC_Key"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.06</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_FC_Key"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_FC_Key"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_FC_Key"]/bonuses[not(li[bonusType='RoM_MightCooldown'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_FC_Key"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightCooldown</bonusType><value>0.05</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_SK_SwiftShadow"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_SK_SwiftShadow"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_SK_SwiftShadow"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_SK_SwiftShadow"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_TR_Fieldcraft"]/bonuses[not(li[bonusType='RoM_StaminaCost'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_TR_Fieldcraft"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaCost</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_BM_PackLeader"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_BM_PackLeader"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_BM_PackLeader"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_BM_PackLeader"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_HE_ApexPredator"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_HE_ApexPredator"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.06</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_HE_ApexPredator"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_HE_ApexPredator"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_HE_ApexPredator"]/bonuses[not(li[bonusType='RoM_MightCooldown'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_HE_ApexPredator"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightCooldown</bonusType><value>0.05</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_FW_DancingBlade"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_FW_DancingBlade"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_FW_DancingBlade"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_FW_DancingBlade"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_EX_IronWill"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_EX_IronWill"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.05</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_RP_Deflect"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_RP_Deflect"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_RP_Deflect"]/bonuses[not(li[bonusType='RoM_StaminaCost'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_RP_Deflect"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaCost</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_CP_PerfectCounter"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_CP_PerfectCounter"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.06</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_CP_PerfectCounter"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_CP_PerfectCounter"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_CP_PerfectCounter"]/bonuses[not(li[bonusType='RoM_StaminaCost'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_CP_PerfectCounter"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaCost</bonusType><value>0.05</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_DP_MasterDiplomat"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_DP_MasterDiplomat"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_DP_MasterDiplomat"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_DP_MasterDiplomat"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_CM_MarketMastery"]/bonuses[not(li[bonusType='RoM_BuffDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_CM_MarketMastery"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_BuffDuration</bonusType><value>0.05</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_GV_StoicResolve"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_GV_StoicResolve"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_GV_StoicResolve"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_GV_StoicResolve"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_RL_SupremeCommander"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_RL_SupremeCommander"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.06</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_RL_SupremeCommander"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_RL_SupremeCommander"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_RL_SupremeCommander"]/bonuses[not(li[bonusType='RoM_BuffDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_RL_SupremeCommander"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_BuffDuration</bonusType><value>0.06</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_AP_MasterHealer"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_AP_MasterHealer"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_AP_MasterHealer"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_AP_MasterHealer"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_SY_Transmuter"]/bonuses[not(li[bonusType='RoM_MagicDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_SY_Transmuter"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MagicDamage</bonusType><value>0.05</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_HB_Purifier"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_HB_Purifier"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_HB_Purifier"]/bonuses[not(li[bonusType='RoM_ManaCost'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_HB_Purifier"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaCost</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_IF_Key"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_IF_Key"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.06</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_IF_Key"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_IF_Key"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_IF_Key"]/bonuses[not(li[bonusType='RoM_MagicCooldown'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_IF_Key"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MagicCooldown</bonusType><value>0.05</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_TM_Whisperer"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_TM_Whisperer"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_TM_Whisperer"]/bonuses[not(li[bonusType='RoM_SummonDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_TM_Whisperer"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_SummonDuration</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_WD_Stalker"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_WD_Stalker"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_WD_Stalker"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_WD_Stalker"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_TR_Taskmaster"]/bonuses[not(li[bonusType='RoM_BuffDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_TR_Taskmaster"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_BuffDuration</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_GR_Key"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_GR_Key"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_GR_Key"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_GR_Key"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_GR_Key"]/bonuses[not(li[bonusType='RoM_SummonDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_GR_Key"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_SummonDuration</bonusType><value>0.06</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_EN_Eureka"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_EN_Eureka"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_EN_Eureka"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_EN_Eureka"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_ED_BeastOfBurden"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_ED_BeastOfBurden"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_ED_BeastOfBurden"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_ED_BeastOfBurden"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_AR_MasterCraftsman"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_AR_MasterCraftsman"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_AR_MasterCraftsman"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_AR_MasterCraftsman"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_MC_GrandMaster"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_MC_GrandMaster"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.05</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_MC_GrandMaster"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_MC_GrandMaster"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.05</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_MC_GrandMaster"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_MC_GrandMaster"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_MC_GrandMaster"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_MC_GrandMaster"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_RS_StoneWall"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_RS_StoneWall"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_RS_StoneWall"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_RS_StoneWall"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_TN_QuickRecovery"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_TN_QuickRecovery"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.05</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_WD_StormRunner"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_WD_StormRunner"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_WD_StormRunner"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_WD_StormRunner"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_UY_IndomitableWill"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_UY_IndomitableWill"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.06</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_UY_IndomitableWill"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_UY_IndomitableWill"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_UY_IndomitableWill"]/bonuses[not(li[bonusType='RoM_MightCooldown'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_UY_IndomitableWill"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightCooldown</bonusType><value>0.05</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AS_MysticLore"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AS_MysticLore"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AS_MysticLore"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AS_MysticLore"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_SW_TranscendentMind"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_SW_TranscendentMind"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_SW_TranscendentMind"]/bonuses[not(li[bonusType='RoM_MagicDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_SW_TranscendentMind"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MagicDamage</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_VT_PsychicWard"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_VT_PsychicWard"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_VT_PsychicWard"]/bonuses[not(li[bonusType='RoM_MagicCooldown'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_VT_PsychicWard"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MagicCooldown</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_CJ_PhilosopherStone"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_CJ_PhilosopherStone"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_CJ_PhilosopherStone"]/bonuses[not(li[bonusType='RoM_ManaCost'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_CJ_PhilosopherStone"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaCost</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_JG_Endurance"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_JG_Endurance"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_JG_Endurance"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_JG_Endurance"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_BK_SavageStrikes"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_BK_SavageStrikes"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_GL_BladeStorm"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_GL_BladeStorm"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_GL_BladeStorm"]/bonuses[not(li[bonusType='RoM_StaminaCost'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_GL_BladeStorm"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaCost</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_CH_TrueChampion"]/bonuses[not(li[bonusType='RoM_BuffDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_CH_TrueChampion"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_BuffDuration</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_CH_TrueChampion"]/bonuses[not(li[bonusType='RoM_MightCooldown'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_CH_TrueChampion"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightCooldown</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_PH_HealingTouch"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_PH_HealingTouch"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_PH_HealingTouch"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_PH_HealingTouch"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_SC_LivingLore"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_SC_LivingLore"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_MK_MindOfSteel"]/bonuses[not(li[bonusType='RoM_PsionicMax'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_MK_MindOfSteel"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_PsionicMax</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_EM_SoulBond"]/bonuses[not(li[bonusType='RoM_BuffDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_EM_SoulBond"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_BuffDuration</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_EM_SoulBond"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_EM_SoulBond"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_SH_DivineTouch"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_SH_DivineTouch"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_SH_DivineTouch"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_SH_DivineTouch"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_BW_DiamondBody"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_BW_DiamondBody"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_IC_SacredAegis"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_IC_SacredAegis"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_JU_DivineJustice"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_JU_DivineJustice"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_JU_DivineJustice"]/bonuses[not(li[bonusType='RoM_ChiMax'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_JU_DivineJustice"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ChiMax</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_FC_Juggernaut"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_FC_Juggernaut"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_FC_Juggernaut"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_FC_Juggernaut"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_CG_Key"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_CG_Key"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_RP_Key"]/bonuses[not(li[bonusType='RoM_MightCooldown'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_RP_Key"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightCooldown</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_BL_Key"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_BL_Key"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_BL_Key"]/bonuses[not(li[bonusType='RoM_StaminaCost'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_BL_Key"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaCost</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_MS_EagleEye"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_MS_EagleEye"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_MS_EagleEye"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_MS_EagleEye"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_SK_Phantom"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_SK_Phantom"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_TR_LandMaster"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_TR_LandMaster"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_BM_AlphaHunter"]/bonuses[not(li[bonusType='RoM_SummonDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_BM_AlphaHunter"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_SummonDuration</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_BW_LethalGrace"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_BW_LethalGrace"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_FW_ShadowDance"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_FW_ShadowDance"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_EX_Reaper"]/bonuses[not(li[bonusType='RoM_MightCooldown'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_EX_Reaper"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightCooldown</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_RP_VenomStrike"]/bonuses[not(li[bonusType='RoM_StaminaCost'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_RP_VenomStrike"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaCost</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_RP_VenomStrike"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_RP_VenomStrike"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_CO_BeastLord"]/bonuses[not(li[bonusType='RoM_SummonDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_CO_BeastLord"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_SummonDuration</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_CO_BeastLord"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_CO_BeastLord"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_DP_PeerlessEnvoy"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_DP_PeerlessEnvoy"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_CM_TradeBaron"]/bonuses[not(li[bonusType='RoM_BuffDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_CM_TradeBaron"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_BuffDuration</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_GV_UnshakeableWill"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_GV_UnshakeableWill"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_GV_UnshakeableWill"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_GV_UnshakeableWill"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_AP_Key"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_AP_Key"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_AP_Key"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_AP_Key"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_SY_Key"]/bonuses[not(li[bonusType='RoM_MagicDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_SY_Key"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MagicDamage</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_HB_Key"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_HB_Key"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_HB_Key"]/bonuses[not(li[bonusType='RoM_ManaCost'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_HB_Key"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaCost</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_IF_Scholar"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_IF_Scholar"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_IF_Scholar"]/bonuses[not(li[bonusType='RoM_MagicCooldown'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_IF_Scholar"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MagicCooldown</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_TM_Key"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_TM_Key"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_TM_Key"]/bonuses[not(li[bonusType='RoM_SummonDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_TM_Key"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_SummonDuration</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_WD_Key"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_WD_Key"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_WD_Key"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_WD_Key"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_TR_Key"]/bonuses[not(li[bonusType='RoM_BuffDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_TR_Key"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_BuffDuration</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_GR_Provider"]/bonuses[not(li[bonusType='RoM_SummonDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_GR_Provider"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_SummonDuration</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_GR_Provider"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_GR_Provider"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_HV_NaturesBounty"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_HV_NaturesBounty"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_HV_NaturesBounty"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_HV_NaturesBounty"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_EN_GrandArchitect"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_EN_GrandArchitect"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_EN_GrandArchitect"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_EN_GrandArchitect"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_AR_ArtisanSupreme"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_AR_ArtisanSupreme"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_AR_ArtisanSupreme"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_AR_ArtisanSupreme"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_ED_PerpetualMotion"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_ED_PerpetualMotion"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_FT_PlagueDefier"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_FT_PlagueDefier"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_FT_PlagueDefier"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_FT_PlagueDefier"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_RS_Unbreakable"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_RS_Unbreakable"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_TN_SecondWind"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_TN_SecondWind"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_WD_ApexPredator"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_WD_ApexPredator"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.04</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_WD_ApexPredator"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_WD_ApexPredator"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.03</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AS2"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AS2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AS4"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AS4"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.01</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_SW2"]/bonuses[not(li[bonusType='RoM_MagicDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_SW2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MagicDamage</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_SW4"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_SW4"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_VT3"]/bonuses[not(li[bonusType='RoM_MagicCooldown'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_VT3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MagicCooldown</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_CJ2"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_CJ2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_CJ4"]/bonuses[not(li[bonusType='RoM_ManaCost'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_CJ4"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaCost</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AM2"]/bonuses[not(li[bonusType='RoM_MagicDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AM2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MagicDamage</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AM3"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AM3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_JG2"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_JG2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_JG4"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_JG4"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.01</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_BK2"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_BK2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_BK4"]/bonuses[not(li[bonusType='RoM_MightCooldown'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_BK4"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightCooldown</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_GL3"]/bonuses[not(li[bonusType='RoM_StaminaCost'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_GL3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaCost</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_CH3"]/bonuses[not(li[bonusType='RoM_BuffDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_CH3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_BuffDuration</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_WL2"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_WL2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_SC2"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_SC2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_SC4"]/bonuses[not(li[bonusType='RoM_MagicCooldown'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_SC4"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MagicCooldown</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_MK3"]/bonuses[not(li[bonusType='RoM_PsionicMax'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_MK3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_PsionicMax</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_EM2"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_EM2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_AC3"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_AC3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_PH3"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_PH3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_PH5"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_PH5"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_BW2"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_BW2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_BW4"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_BW4"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_IC3"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_IC3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_JU3"]/bonuses[not(li[bonusType='RoM_MightCooldown'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_JU3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightCooldown</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_SN2"]/bonuses[not(li[bonusType='RoM_MagicDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_SN2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MagicDamage</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_SH3"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_SH3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_CG2"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_CG2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_CG4"]/bonuses[not(li[bonusType='RoM_StaminaCost'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_CG4"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaCost</bonusType><value>0.01</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_RP3"]/bonuses[not(li[bonusType='RoM_MightCooldown'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_RP3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightCooldown</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_BL2"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_BL2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_FC3"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_FC3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_FR2"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_FR2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_SK2"]/bonuses[not(li[bonusType='RoM_StaminaCost'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_SK2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaCost</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_SK4"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_SK4"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_TR3"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_TR3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_BM3"]/bonuses[not(li[bonusType='RoM_SummonDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_BM3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_SummonDuration</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_HE2"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_HE2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_MS3"]/bonuses[not(li[bonusType='RoM_MightCooldown'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_MS3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightCooldown</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_FW2"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_FW2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_FW4"]/bonuses[not(li[bonusType='RoM_StaminaCost'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_FW4"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaCost</bonusType><value>0.01</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_EX3"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_EX3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_RP3"]/bonuses[not(li[bonusType='RoM_MightCooldown'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_RP3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightCooldown</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_CP2"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_CP2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_BW3"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_BW3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_DP3"]/bonuses[not(li[bonusType='RoM_BuffDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_DP3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_BuffDuration</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_CM3"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_CM3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_GV3"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_GV3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_RL2"]/bonuses[not(li[bonusType='RoM_BuffDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_RL2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_BuffDuration</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_CO3"]/bonuses[not(li[bonusType='RoM_SummonDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_CO3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_SummonDuration</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_AP3"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_AP3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_SY3"]/bonuses[not(li[bonusType='RoM_MagicDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_SY3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MagicDamage</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_HB3"]/bonuses[not(li[bonusType='RoM_ManaCost'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_HB3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaCost</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_IF3"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_IF3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_EU3"]/bonuses[not(li[bonusType='RoM_MagicCooldown'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_EU3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MagicCooldown</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_TM3"]/bonuses[not(li[bonusType='RoM_SummonDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_TM3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_SummonDuration</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_WD3"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_WD3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_TR3"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_TR3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_GR3"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_GR3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_PK3"]/bonuses[not(li[bonusType='RoM_SummonDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_PK3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_SummonDuration</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_EN3"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_EN3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_ED3"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_ED3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_AR3"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_AR3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.01</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_HV3"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_HV3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_MC2"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_MC2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_RS3"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_RS3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_TN3"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_TN3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_WD3"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_WD3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_UY2"]/bonuses[not(li[bonusType='RoM_MightCooldown'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_UY2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightCooldown</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_FT3"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_FT3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AS1"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AS1"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AS3"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AS3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AS5"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AS5"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.025</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AM1"]/bonuses[not(li[bonusType='RoM_MagicDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AM1"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MagicDamage</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AM4"]/bonuses[not(li[bonusType='RoM_MagicDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Mage"]/nodes/li[nodeId="MG_AM4"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MagicDamage</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_JG1"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_JG1"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_JG3"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_JG3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_JG5"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_JG5"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.025</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_BK1"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_BK1"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_BK3"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_BK3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_BK5"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Knight"]/nodes/li[nodeId="WR_BK5"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.025</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_MK1"]/bonuses[not(li[bonusType='RoM_ChiMax'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_MK1"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ChiMax</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_MK5"]/bonuses[not(li[bonusType='RoM_ChiMax'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_MK5"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ChiMax</bonusType><value>0.025</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_PH1"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_PH1"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_PH2"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_PH2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_PH4"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Sage"]/nodes/li[nodeId="SG_PH4"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_SH1"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_SH1"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_SH2"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_SH2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_SH4"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_SH4"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_SH5"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_SH5"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_JU1"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_JU1"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_JU2"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_JU2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_JU5"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Paladin"]/nodes/li[nodeId="ST_JU5"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.025</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_CG1"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_CG1"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_CG3"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_CG3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_CG5"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_CG5"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.025</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_FC1"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_FC1"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_FC2"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_FC2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_FC5"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Berserker"]/nodes/li[nodeId="BK_FC5"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.025</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_MS1"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_MS1"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_MS2"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_MS2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_MS5"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_MS5"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.025</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_BM1"]/bonuses[not(li[bonusType='RoM_SummonDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_BM1"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_SummonDuration</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_BM2"]/bonuses[not(li[bonusType='RoM_SummonDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_BM2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_SummonDuration</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_BM5"]/bonuses[not(li[bonusType='RoM_SummonDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Ranger"]/nodes/li[nodeId="RG_BM5"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_SummonDuration</bonusType><value>0.025</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_FW1"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_FW1"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_FW3"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_FW3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_FW5"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_FW5"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.025</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_EX1"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_EX1"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_EX2"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_EX2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_EX5"]/bonuses[not(li[bonusType='RoM_MightDamage'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Duelist"]/nodes/li[nodeId="DL_EX5"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MightDamage</bonusType><value>0.025</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_CO1"]/bonuses[not(li[bonusType='RoM_SummonDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_CO1"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_SummonDuration</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_CO2"]/bonuses[not(li[bonusType='RoM_SummonDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_CO2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_SummonDuration</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_CO5"]/bonuses[not(li[bonusType='RoM_SummonDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_CO5"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_SummonDuration</bonusType><value>0.025</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_DP1"]/bonuses[not(li[bonusType='RoM_BuffDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_DP1"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_BuffDuration</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_DP2"]/bonuses[not(li[bonusType='RoM_BuffDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_DP2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_BuffDuration</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_DP5"]/bonuses[not(li[bonusType='RoM_BuffDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Leader"]/nodes/li[nodeId="LD_DP5"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_BuffDuration</bonusType><value>0.025</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_AP1"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_AP1"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_AP2"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_AP2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_AP5"]/bonuses[not(li[bonusType='RoM_ManaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_AP5"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_ManaRegen</bonusType><value>0.025</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_IF1"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_IF1"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_IF2"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_IF2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_IF5"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Alchemist"]/nodes/li[nodeId="AL_IF5"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.025</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_TM1"]/bonuses[not(li[bonusType='RoM_SummonDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_TM1"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_SummonDuration</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_TM2"]/bonuses[not(li[bonusType='RoM_SummonDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_TM2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_SummonDuration</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_TM5"]/bonuses[not(li[bonusType='RoM_SummonDuration'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_TM5"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_SummonDuration</bonusType><value>0.025</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_WD1"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_WD1"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_WD2"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_WD2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_WD5"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Beastmaster"]/nodes/li[nodeId="BM_WD5"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.025</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_ED1"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_ED1"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_ED2"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_ED2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_ED5"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_ED5"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.025</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_EN1"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_EN1"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_EN2"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_EN2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_EN5"]/bonuses[not(li[bonusType='RoM_MaxMana'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Crafter"]/nodes/li[nodeId="CR_EN5"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxMana</bonusType><value>0.025</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_FT1"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_FT1"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_FT2"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_FT2"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_FT5"]/bonuses[not(li[bonusType='RoM_StaminaRegen'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_FT5"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_StaminaRegen</bonusType><value>0.025</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_UY1"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_UY1"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.015</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_UY3"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_UY3"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_UY4"]/bonuses[not(li[bonusType='RoM_MaxStamina'])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>/Defs/IsekaiLeveling.SkillTree.PassiveTreeDef[defName="PassiveTree_Survivor"]/nodes/li[nodeId="SV_UY4"]/bonuses</xpath>
+      <value>
+        <li><bonusType>RoM_MaxStamina</bonusType><value>0.02</value></li>
+      </value>
+    </match>
+  </Operation>
+</Patch>
