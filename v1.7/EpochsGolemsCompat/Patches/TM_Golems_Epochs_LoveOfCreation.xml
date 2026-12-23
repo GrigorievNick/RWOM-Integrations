@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- Love of creation (Content trait from the Exiled Golemancer scenario) also speeds up Epochs golem forming -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/StatDef[defName="DV_GolemFormingSpeed"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/TraitDef[defName="TM_LoveOfCreation"]/degreeDatas/li[statOffsets][not(statOffsets/DV_GolemFormingSpeed)]</xpath>
+      <match Class="PatchOperationSequence">
+        <operations>
+          <li Class="PatchOperationAdd">
+            <xpath>Defs/TraitDef[defName="TM_LoveOfCreation"]/degreeDatas/li/statOffsets</xpath>
+            <value>
+              <DV_GolemFormingSpeed>0.25</DV_GolemFormingSpeed>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <xpath>Defs/TraitDef[defName="TM_LoveOfCreation"]/degreeDatas/li/description</xpath>
+            <value>
+              <description>{PAWN_nameDef} has always cared more about how things are made than about what they are for. Long nights at the bench and on the scaffold have left {PAWN_objective} with sure hands: {PAWN_pronoun} crafts and builds faster, rarely botches a construction, and shapes golems with unusual speed.</description>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+
+</Patch>

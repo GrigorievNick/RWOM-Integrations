@@ -24,5 +24,6 @@
     <li IfModActive="Aliza.VanillaMeleeModes">v1.7/VanillaMeleeModesCompat</li>
     <li IfModActive="DankPyon.Medieval.Overhaul">v1.7/MedievalOverhaulCompat</li>
     <li IfModActive="Sierra.RF.HouseDoyle">v1.7/RimFantasyHouseDoyleCompat</li>
+    <li IfModActive="det.epochsgolems">v1.7/EpochsGolemsCompat</li>
   </v1.7>
 </loadFolders>

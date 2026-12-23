@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- The Exiled Golemancer (Content scenario TM_ExiledGolemancer) with Medieval Overhaul gear, food, research and start text.
+       Each swap checks its scenario part first, so the patch does nothing on a Content build without the scenario. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ScenarioDef[defName="TM_ExiledGolemancer"]/scenario/playerFaction/factionDef</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ScenarioDef[defName="TM_ExiledGolemancer"]/scenario/playerFaction/factionDef</xpath>
+      <value>
+        <factionDef>DankPyon_LoneWolf</factionDef>
+      </value>
+    </match>
+  </Operation>
+
+  <!-- Arcane Archaeologists (MO add-on): light caster plate armor instead of the maester's cloak -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Ogam_Caster_plate_armorA"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ScenarioDef[defName="TM_ExiledGolemancer"]/scenario/parts/li[thingDef="TM_MaestersCloak"]</xpath>
+      <match Class="PatchOperationSequence">
+        <operations>
+          <li Class="PatchOperationReplace">
+            <xpath>Defs/ScenarioDef[defName="TM_ExiledGolemancer"]/scenario/parts/li[thingDef="TM_MaestersCloak"]/stuff</xpath>
+            <value>
+              <stuff>Steel</stuff>
+            </value>
+          </li>
+          <li Class="PatchOperationReplace">
+            <xpath>Defs/ScenarioDef[defName="TM_ExiledGolemancer"]/scenario/parts/li[thingDef="TM_MaestersCloak"]/thingDef</xpath>
+            <value>
+              <thingDef>Ogam_Caster_plate_armorA</thingDef>
+            </value>
+          </li>
+        </operations>
+      </match>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ScenarioDef[defName="TM_ExiledGolemancer"]/scenario/parts/li[thingDef="MeleeWeapon_Mace"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ScenarioDef[defName="TM_ExiledGolemancer"]/scenario/parts/li[thingDef="MeleeWeapon_Mace"]/stuff</xpath>
+          <value>
+            <stuff>WoodLog</stuff>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ScenarioDef[defName="TM_ExiledGolemancer"]/scenario/parts/li[thingDef="MeleeWeapon_Mace"]/thingDef</xpath>
+          <value>
+            <thingDef>DankPyon_MeleeWeapon_TwoHandedMallet</thingDef>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ScenarioDef[defName="TM_ExiledGolemancer"]/scenario/parts/li[thingDef="Pemmican"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ScenarioDef[defName="TM_ExiledGolemancer"]/scenario/parts/li[thingDef="Pemmican"]/thingDef</xpath>
+      <value>
+        <thingDef>DankPyon_SmokedMeat</thingDef>
+      </value>
+    </match>
+  </Operation>
+
+  <!-- TM_Golems_MO_SphereGems.xml makes the sphere gem-stuffed; start it as emerald (earth) -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ScenarioDef[defName="TM_ExiledGolemancer"]/scenario/parts/li[thingDef="TM_MagicSphere_Workstation"][not(stuff)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ScenarioDef[defName="TM_ExiledGolemancer"]/scenario/parts/li[thingDef="TM_MagicSphere_Workstation"]</xpath>
+      <value>
+        <stuff>DankPyon_Emerald</stuff>
+      </value>
+    </match>
+  </Operation>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ScenarioDef[defName="TM_ExiledGolemancer"]/scenario/parts/li[def="GameStartDialog"]/text</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ScenarioDef[defName="TM_ExiledGolemancer"]/scenario/parts/li[def="GameStartDialog"]/text</xpath>
+      <value>
+        <text>They called it heresy. While your fellow mages starved for power, you wanted to understand creation itself, and for that the Academy cast you out.
+
+Five golems followed you into exile, dormant on your cart: a wooden one that cooks, builds and minds the animals, two straw ones for the fields, a maharal of clay and leather that digs and stands guard, and a great stone crab that carries everything else. They are crude, but they are yours. Wrapped in your pack is the one thing you stole on the way out: a dormant emerald sphere that remembers how to hurl stone.
+
+You chose this valley for its quiet, and for the clay.
+
+You are not alone. Other peoples hold land within a few days' walk. Close enough to trade with. Close enough to worry about.</text>
+      </value>
+    </match>
+  </Operation>
+
+  <!-- MO gates steel (golem material) behind Alchemy -> Steel; the golemancer knows both from day 1 -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ScenarioDef[defName="TM_ExiledGolemancer"]/scenario/parts[not(li[project="DankPyon_Steel"])]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ScenarioDef[defName="TM_ExiledGolemancer"]/scenario/parts</xpath>
+      <value>
+        <li Class="ScenPart_StartingResearch">
+          <def>StartingResearch</def>
+          <project>DankPyon_Alchemy</project>
+        </li>
+        <li Class="ScenPart_StartingResearch">
+          <def>StartingResearch</def>
+          <project>DankPyon_Steel</project>
+        </li>
+      </value>
+    </match>
+  </Operation>
+
+</Patch>
