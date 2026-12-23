@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Start text from Patches/TM_Golems_MO_ExiledGolemancer.xml (patches run before DefInjected, so it is repeated here) -->
+  <TM_ExiledGolemancer.scenario.parts.GameStartDialog.text>Lo llamaron herejía. Mientras tus compañeros magos ansiaban poder, tú querías comprender la creación misma, y por ello la Academia te expulsó.\n\nCinco gólems te siguieron al exilio, inactivos sobre tu carro: uno de madera que cocina, construye y cuida de los animales, dos de paja para los campos, un maharal de arcilla y cuero que cava y monta guardia, y un gran cangrejo de piedra que carga con todo lo demás. Son toscos, pero son tuyos. Envuelto en tu fardo va lo único que robaste al marcharte: una esfera de esmeralda inactiva que recuerda cómo lanzar piedras.\n\nElegiste este valle por su calma, y por la arcilla.\n\nNo estás solo. Otros pueblos tienen tierras a pocos días de camino. Lo bastante cerca para comerciar. Lo bastante cerca para preocuparse.</TM_ExiledGolemancer.scenario.parts.GameStartDialog.text>
+
+</LanguageData>

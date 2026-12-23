@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Description from Patches/TM_Golems_Epochs_LoveOfCreation.xml (patches run before DefInjected, so it is repeated here) -->
+  <TM_LoveOfCreation.degreeDatas.love_of_creation.description>{PAWN_nameDef} sempre se importou mais com como as coisas são feitas do que com para que servem. Longas noites na bancada e nos andaimes lhe deram mãos firmes: {PAWN_pronoun} fabrica e constrói mais rápido, raramente estraga uma construção e molda golens com uma rapidez incomum.</TM_LoveOfCreation.degreeDatas.love_of_creation.description>
+
+</LanguageData>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Description from Patches/TM_Golems_VMM_MeleeBrand.xml (patches run before DefInjected, so it is repeated here) -->
+  <TM_MeleeBrandHD.description>Um sigilo de golemante que concede ao portador a mestria corpo a corpo do próprio marcador: melhores probabilidades de acerto e de esquiva corpo a corpo. O bónus aumenta com a perícia Corpo a corpo do golemante e a intensidade de Marcação. Com o Vanilla Melee Modes, também aumenta as probabilidades de aparar e de contra-atacar corpo a corpo.</TM_MeleeBrandHD.description>
+
+</LanguageData>

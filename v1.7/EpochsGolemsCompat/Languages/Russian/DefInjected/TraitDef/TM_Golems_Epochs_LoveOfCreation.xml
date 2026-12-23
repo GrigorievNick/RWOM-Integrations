@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Description from Patches/TM_Golems_Epochs_LoveOfCreation.xml (patches run before DefInjected, so it is repeated here) -->
+  <TM_LoveOfCreation.degreeDatas.love_of_creation.description>{PAWN_nameDef} всегда больше интересовало, как вещи сделаны, чем для чего они нужны. После долгих ночей за верстаком и на строительных лесах у {PAWN_nameDef} уверенные руки: {PAWN_pronoun} быстрее мастерит и строит, редко портит постройки и необычайно быстро создаёт големов.</TM_LoveOfCreation.degreeDatas.love_of_creation.description>
+
+</LanguageData>

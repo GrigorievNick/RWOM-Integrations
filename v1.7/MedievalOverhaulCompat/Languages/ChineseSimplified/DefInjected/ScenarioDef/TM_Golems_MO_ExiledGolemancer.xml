@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Start text from Patches/TM_Golems_MO_ExiledGolemancer.xml (patches run before DefInjected, so it is repeated here) -->
+  <TM_ExiledGolemancer.scenario.parts.GameStartDialog.text>他们称之为异端。当你的同僚法师们渴求力量时，你却想理解创造本身，为此学院将你驱逐。\n\n五个魔像随你踏上流放之路，沉睡在你的板车上：一个会做饭、建造和照料动物的木魔像，两个下田干活的稻草魔像，一个由黏土和皮革制成、负责挖掘和站岗的马哈拉尔，还有一只搬运其余一切的巨大石蟹。它们很粗糙，但它们属于你。你的行囊里裹着离开时偷走的唯一一件东西：一颗沉睡的翡翠法球，仍记得如何掷出岩石。\n\n你选择这片山谷，是因为它的宁静，也因为这里的黏土。\n\n你并不孤单。其他族群的领地就在几天路程之外。近到可以贸易，也近到令人担忧。</TM_ExiledGolemancer.scenario.parts.GameStartDialog.text>
+
+</LanguageData>

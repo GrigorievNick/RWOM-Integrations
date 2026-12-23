@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Description from Patches/TM_Golems_VMM_MeleeBrand.xml (patches run before DefInjected, so it is repeated here) -->
+  <TM_MeleeBrand.description>近接刻印は他のポーン（ゴーレムを含む）に付与でき、ゴーレマンサー自身の近接戦闘の技量を分け与える。近接命中率と近接回避率がゴーレマンサーの格闘レベル1につき1%上昇し、刻印の強度に応じて x2～x5 倍され、最大 +70% となる。Vanilla Melee Modes 導入時は、近接でのパリィ率と反撃率も同様に上昇する。\n\n刻印は二体のポーンを結ぶ半永続的な魔法である。常にマナの供給を必要とし、術者が維持できなければ休眠状態となり、術者が死亡するか解除すると消滅する。</TM_MeleeBrand.description>
+
+</LanguageData>
