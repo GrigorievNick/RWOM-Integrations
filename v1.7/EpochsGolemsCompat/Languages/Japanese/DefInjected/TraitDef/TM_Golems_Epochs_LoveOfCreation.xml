@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Description from Patches/TM_Golems_Epochs_LoveOfCreation.xml (patches run before DefInjected, so it is repeated here) -->
+  <TM_LoveOfCreation.degreeDatas.love_of_creation.description>{PAWN_nameDef}は、物が何のためにあるかよりも、どう作られるかに昔から関心を寄せてきた。作業台や足場で過ごした長い夜が確かな手を与え、{PAWN_pronoun}は製作と建設が速く、建設をしくじることもめったになく、ゴーレムを驚くほど速く形作る。</TM_LoveOfCreation.degreeDatas.love_of_creation.description>
+
+</LanguageData>

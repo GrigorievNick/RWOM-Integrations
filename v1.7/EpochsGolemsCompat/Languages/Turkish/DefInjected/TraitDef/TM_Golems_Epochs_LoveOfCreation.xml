@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Description from Patches/TM_Golems_Epochs_LoveOfCreation.xml (patches run before DefInjected, so it is repeated here) -->
+  <TM_LoveOfCreation.degreeDatas.love_of_creation.description>{PAWN_nameDef} şeylerin ne işe yaradığından çok nasıl yapıldığıyla ilgilenmiştir. Tezgâhta ve iskelede geçen uzun geceler ona emin eller kazandırdı: {PAWN_pronoun} daha hızlı üretir ve inşa eder, bir yapıyı nadiren berbat eder ve golemleri alışılmadık bir hızla biçimlendirir.</TM_LoveOfCreation.degreeDatas.love_of_creation.description>
+
+</LanguageData>

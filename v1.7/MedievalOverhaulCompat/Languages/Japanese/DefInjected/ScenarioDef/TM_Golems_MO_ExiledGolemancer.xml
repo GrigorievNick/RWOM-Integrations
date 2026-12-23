@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Start text from Patches/TM_Golems_MO_ExiledGolemancer.xml (patches run before DefInjected, so it is repeated here) -->
+  <TM_ExiledGolemancer.scenario.parts.GameStartDialog.text>彼らはそれを異端と呼んだ。仲間の魔術師たちが力に飢える中、あなたは創造そのものを理解したかった。そのためにアカデミーはあなたを追放した。\n\n五体のゴーレムが、荷車の上で眠ったまま追放の旅に付き従った。料理をし、建物を建て、動物の世話をする木のゴーレム。畑仕事のための藁のゴーレムが二体。穴を掘り見張りに立つ、粘土と革のマハラル。そして残りすべてを運ぶ巨大な石の蟹。粗末だが、あなたのものだ。荷物に包まれているのは、去り際に盗んだ唯一の品。石を投げ放つ術をいまも覚えている、眠れるエメラルドの球体だ。\n\nこの谷を選んだのは、静けさと粘土のためだ。\n\nあなたは一人ではない。数日歩けば他の民の土地がある。交易できるほど近く、気がかりになるほど近い。</TM_ExiledGolemancer.scenario.parts.GameStartDialog.text>
+
+</LanguageData>

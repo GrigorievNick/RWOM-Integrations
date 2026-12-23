@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Start text from Patches/TM_Golems_MO_ExiledGolemancer.xml (patches run before DefInjected, so it is repeated here) -->
+  <TM_ExiledGolemancer.scenario.parts.GameStartDialog.text>Buna sapkınlık dediler. Diğer büyücüler güce açken sen yaratılışın kendisini anlamak istedin ve bu yüzden Akademi seni sürdü.\n\nBeş golem seni sürgüne kadar izledi, arabanın üstünde uyku hâlinde: yemek pişiren, inşa eden ve hayvanlara bakan ahşap bir golem, tarlalar için iki saman golem, kazan ve nöbet tutan kil ve deriden bir maharal, ve geri kalan her şeyi taşıyan dev bir taş yengeç. Kabalar, ama senin. Bohçana sarılı duran şey, giderken çaldığın tek şey: taş fırlatmayı hâlâ hatırlayan, uyku hâlindeki bir zümrüt küre.\n\nBu vadiyi sessizliği ve kili için seçtin.\n\nYalnız değilsin. Başka halklar birkaç günlük yürüme mesafesinde topraklara sahip. Ticaret yapacak kadar yakın. Endişelenecek kadar yakın.</TM_ExiledGolemancer.scenario.parts.GameStartDialog.text>
+
+</LanguageData>
