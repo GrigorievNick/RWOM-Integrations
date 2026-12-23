@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Description from Patches/TM_Golems_CE_MeleeBrand.xml (patches run before DefInjected, so it is repeated here) -->
+  <TM_MeleeBrandHD.description>ゴーレマンサーの印。刻印者自身の近接戦闘の技量を付与し、近接命中率と近接回避率を高める。ボーナスはゴーレマンサーの格闘スキルと刻印の強度に応じて増加する。Combat Extended 導入時は、近接でのパリィ率とクリティカル率も上昇する。</TM_MeleeBrandHD.description>
+
+</LanguageData>

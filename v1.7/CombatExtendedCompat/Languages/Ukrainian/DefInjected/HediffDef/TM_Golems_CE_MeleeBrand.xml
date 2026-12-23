@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Description from Patches/TM_Golems_CE_MeleeBrand.xml (patches run before DefInjected, so it is repeated here) -->
+  <TM_MeleeBrandHD.description>Знак големанта, що передає носієві майстерність ближнього бою того, хто його наклав: підвищує шанси влучання та ухилення в ближньому бою. Бонус зростає з навичкою Ближнього бою големанта та рівнем Таврування. З Combat Extended мітка також підвищує шанси парирування та критичного удару в ближньому бою.</TM_MeleeBrandHD.description>
+
+</LanguageData>

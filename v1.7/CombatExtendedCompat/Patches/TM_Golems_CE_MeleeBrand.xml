@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <!-- Brand: Melee (Content part 21) also raises Combat Extended's parry and crit chances (CE resolves melee with them; dodge already works).
+       The cap is the default; Content's "other Melee Brand stats" setting replaces it. With Vanilla Melee Modes as well, VMM's own CE patch
+       turns its melee modes into factors on these stats; v1.7/VanillaMeleeModesCompat (VMM brand stats and texts) loads only without CE. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/HediffDef[defName="TM_MeleeBrandHD"]/modExtensions/li[@Class="TorannMagic.Golems.Extended.MeleeBrandExtension"]/stats[not(li/stat="MeleeParryChance")]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAdd">
+          <xpath>Defs/HediffDef[defName="TM_MeleeBrandHD"]/modExtensions/li[@Class="TorannMagic.Golems.Extended.MeleeBrandExtension"]/stats</xpath>
+          <value>
+            <li><stat>MeleeParryChance</stat><cap>0.7</cap></li>
+            <li><stat>MeleeCritChance</stat><cap>0.7</cap></li>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/HediffDef[defName="TM_MeleeBrandHD"]/description</xpath>
+          <value>
+            <description>A golemancer's sigil that lends the bearer the brander's own melee mastery: better melee hit and dodge chances. The bonus grows with the golemancer's Melee skill and Branding intensity. With Combat Extended it also raises melee parry and critical chances.</description>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/TorannMagic.TMAbilityDef[defName="TM_MeleeBrand"]/description</xpath>
+          <value>
+            <description>The melee brand may be placed on another pawn, golems included, to share the golemancer's own melee mastery: melee hit and dodge chances rise by 1% per Melee level of the golemancer, multiplied by x2 to x5 with Branding intensity, up to +70%. With Combat Extended, melee parry and critical chances rise the same way.
+
+Brands are a semi-permanent form of magic that link two pawns. They need a constant flow of mana; the brand becomes dormant if the caster cannot sustain it and is removed if the caster dies or dispels it.</description>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+
+</Patch>

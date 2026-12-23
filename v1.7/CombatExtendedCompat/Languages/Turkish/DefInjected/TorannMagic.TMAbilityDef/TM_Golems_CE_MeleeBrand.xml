@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Description from Patches/TM_Golems_CE_MeleeBrand.xml (patches run before DefInjected, so it is repeated here) -->
+  <TM_MeleeBrand.description>Yakın dövüş damgası, golemantın kendi yakın dövüş ustalığını paylaşmak için golemler dahil başka bir piyona yerleştirilebilir: yakın dövüş isabet ve kaçınma şansı golemantın her Yakın Dövüş seviyesi başına %1 artar, Damgalama yoğunluğuna göre x2 ile x5 arasında çarpılır ve en fazla +%70'e ulaşır. Combat Extended ile yakın dövüşte savuşturma ve kritik vuruş şansı da aynı şekilde artar.\n\nDamgalar, iki piyonu birbirine bağlayan yarı kalıcı bir büyü biçimidir. Sürekli bir mana akışı gerektirirler; büyücü damgayı sürdüremezse damga uykuya geçer, büyücü ölürse ya da damgayı dağıtırsa kaldırılır.</TM_MeleeBrand.description>
+
+</LanguageData>

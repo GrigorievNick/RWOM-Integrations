@@ -183,4 +183,306 @@
       </operations>
     </match>
   </Operation>
+  <!--RoM golems series: bone golem, ghost, crab hauler, magic, ward and mana spheres. They are TM_Golem_Base children, so the ops above
+      already turn their tools into ToolCE and drop their vanilla armor. Their CE armor uses the same curve as above: sharp 5x below 0.2,
+      else 19/1.8 x - 1.11; blunt 10x below 0.2, else 38/1.8 x - 2.22. Ops on a single def check it exists first.-->
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/BodyDef[defName="TM_CrabBody" or defName="TM_GhostOrb" or defName="TM_SphereOrb"]/corePart/descendant-or-self::*[def and not(depth="Inside")][not(groups)]</xpath>
+    <value>
+      <groups />
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/BodyDef[defName="TM_CrabBody" or defName="TM_GhostOrb" or defName="TM_SphereOrb"]/corePart/descendant-or-self::*[def and not(depth="Inside")]/groups[not(li="CoveredByNaturalArmor")]</xpath>
+    <value>
+      <li>CoveredByNaturalArmor</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="TM_BoneGolem"]/statBases</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="TM_BoneGolem"]/statBases</xpath>
+      <value>
+        <ArmorRating_Sharp>1.53</ArmorRating_Sharp>
+        <ArmorRating_Blunt>1</ArmorRating_Blunt>
+        <MeleeCritChance>0.63</MeleeCritChance>
+        <MeleeParryChance>0.5</MeleeParryChance>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="TM_CrabHaulerGolem"]/statBases</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="TM_CrabHaulerGolem"]/statBases</xpath>
+      <value>
+        <ArmorRating_Sharp>3.64</ArmorRating_Sharp>
+        <ArmorRating_Blunt>4.11</ArmorRating_Blunt>
+        <MeleeCritChance>1.88</MeleeCritChance>
+        <MeleeParryChance>1</MeleeParryChance>
+        <CarryBulk>60</CarryBulk>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="TM_GhostGolem"]/statBases</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="TM_GhostGolem"]/statBases</xpath>
+      <value>
+        <ArmorRating_Sharp>3.11</ArmorRating_Sharp>
+        <ArmorRating_Blunt>7.28</ArmorRating_Blunt>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="TM_MagicSphereGolem"]/statBases</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="TM_MagicSphereGolem"]/statBases</xpath>
+      <value>
+        <ArmorRating_Sharp>3.11</ArmorRating_Sharp>
+        <ArmorRating_Blunt>7.28</ArmorRating_Blunt>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="TM_WardSphereGolem"]/statBases</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="TM_WardSphereGolem"]/statBases</xpath>
+      <value>
+        <ArmorRating_Sharp>4.17</ArmorRating_Sharp>
+        <ArmorRating_Blunt>8.33</ArmorRating_Blunt>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="TM_ManaSphereGolem"]/statBases</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="TM_ManaSphereGolem"]/statBases</xpath>
+      <value>
+        <ArmorRating_Sharp>4.17</ArmorRating_Sharp>
+        <ArmorRating_Blunt>8.33</ArmorRating_Blunt>
+      </value>
+    </match>
+  </Operation>
+  <!--CE melee stats and hit boxes for every RoM golem. Golems have a skill tracker with Melee 0, so CE multiplies these bases by its
+      level-0 skill factor (crit 0.08, parry 0.10): the final chances are 1/12.5 and 1/10 of the values below (crit 1.25 = 10%).-->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="TM_StoneGolem"]/statBases[not(MeleeCritChance) and not(MeleeParryChance)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="TM_StoneGolem"]/statBases</xpath>
+      <value>
+        <MeleeCritChance>1.25</MeleeCritChance>
+        <MeleeParryChance>3.5</MeleeParryChance>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="TM_SandstoneGolem"]/statBases[not(MeleeCritChance) and not(MeleeParryChance)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="TM_SandstoneGolem"]/statBases</xpath>
+      <value>
+        <MeleeCritChance>1.25</MeleeCritChance>
+        <MeleeParryChance>1</MeleeParryChance>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="TM_LimestoneGolem"]/statBases[not(MeleeCritChance) and not(MeleeParryChance)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="TM_LimestoneGolem"]/statBases</xpath>
+      <value>
+        <MeleeCritChance>1.25</MeleeCritChance>
+        <MeleeParryChance>1</MeleeParryChance>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="TM_GraniteGolem"]/statBases[not(MeleeCritChance) and not(MeleeParryChance)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="TM_GraniteGolem"]/statBases</xpath>
+      <value>
+        <MeleeCritChance>1.25</MeleeCritChance>
+        <MeleeParryChance>1</MeleeParryChance>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="TM_SlateGolem"]/statBases[not(MeleeCritChance) and not(MeleeParryChance)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="TM_SlateGolem"]/statBases</xpath>
+      <value>
+        <MeleeCritChance>1.25</MeleeCritChance>
+        <MeleeParryChance>1</MeleeParryChance>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="TM_MarbleGolem"]/statBases[not(MeleeCritChance) and not(MeleeParryChance)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="TM_MarbleGolem"]/statBases</xpath>
+      <value>
+        <MeleeCritChance>1.25</MeleeCritChance>
+        <MeleeParryChance>1</MeleeParryChance>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="TM_MechaGolem"]/statBases[not(MeleeCritChance) and not(MeleeParryChance)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="TM_MechaGolem"]/statBases</xpath>
+      <value>
+        <MeleeCritChance>1.88</MeleeCritChance>
+        <MeleeParryChance>2</MeleeParryChance>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="TM_FleshGolem"]/statBases[not(MeleeCritChance) and not(MeleeParryChance)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="TM_FleshGolem"]/statBases</xpath>
+      <value>
+        <MeleeCritChance>2.5</MeleeCritChance>
+        <MeleeParryChance>1</MeleeParryChance>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="TM_HollowGolem"]/statBases[not(MeleeCritChance) and not(MeleeParryChance)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="TM_HollowGolem"]/statBases</xpath>
+      <value>
+        <MeleeCritChance>1.88</MeleeCritChance>
+        <MeleeParryChance>1.5</MeleeParryChance>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="TM_MaharalGolem"]/statBases[not(MeleeCritChance) and not(MeleeParryChance)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="TM_MaharalGolem"]/statBases</xpath>
+      <value>
+        <MeleeCritChance>1.5</MeleeCritChance>
+        <MeleeParryChance>1.2</MeleeParryChance>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="TM_StrawGolem"]/statBases[not(MeleeCritChance) and not(MeleeParryChance)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="TM_StrawGolem"]/statBases</xpath>
+      <value>
+        <MeleeCritChance>0.5</MeleeCritChance>
+        <MeleeParryChance>0.5</MeleeParryChance>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="TM_WoodGolem"]/statBases[not(MeleeCritChance) and not(MeleeParryChance)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="TM_WoodGolem"]/statBases</xpath>
+      <value>
+        <MeleeCritChance>1</MeleeCritChance>
+        <MeleeParryChance>0.8</MeleeParryChance>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="TM_SilkGolem"]/statBases[not(MeleeCritChance) and not(MeleeParryChance)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="TM_SilkGolem"]/statBases</xpath>
+      <value>
+        <MeleeCritChance>0.5</MeleeCritChance>
+        <MeleeParryChance>0.5</MeleeParryChance>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/ThingDef[defName="TM_SandstoneGolem" or defName="TM_LimestoneGolem" or defName="TM_GraniteGolem" or defName="TM_SlateGolem" or defName="TM_MarbleGolem" or defName="TM_MechaGolem" or defName="TM_HollowGolem" or defName="TM_MaharalGolem" or defName="TM_StrawGolem" or defName="TM_WoodGolem" or defName="TM_BoneGolem"][not(modExtensions/li[@Class="CombatExtended.RacePropertiesExtensionCE"])]</xpath>
+    <value>
+      <li Class="CombatExtended.RacePropertiesExtensionCE">
+        <bodyShape>Humanoid</bodyShape>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/ThingDef[defName="TM_FleshGolem"][not(modExtensions/li[@Class="CombatExtended.RacePropertiesExtensionCE"])]</xpath>
+    <value>
+      <li Class="CombatExtended.RacePropertiesExtensionCE">
+        <bodyShape>HumanoidWide</bodyShape>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/ThingDef[defName="TM_SilkGolem" or defName="TM_CrabHaulerGolem"][not(modExtensions/li[@Class="CombatExtended.RacePropertiesExtensionCE"])]</xpath>
+    <value>
+      <li Class="CombatExtended.RacePropertiesExtensionCE">
+        <bodyShape>QuadrupedLow</bodyShape>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/ThingDef[defName="TM_GhostGolem" or defName="TM_MagicSphereGolem" or defName="TM_WardSphereGolem" or defName="TM_ManaSphereGolem"][not(modExtensions/li[@Class="CombatExtended.RacePropertiesExtensionCE"])]</xpath>
+    <value>
+      <li Class="CombatExtended.RacePropertiesExtensionCE">
+        <bodyShape>Birdlike</bodyShape>
+      </li>
+    </value>
+  </Operation>
+  <!--Stone golem parry: under CE the stone golem uses CE's own parry (and riposte), and Integrations turns RoM's parry off through
+      GolemHooks.Parry (Golems/CombatExtended/CeGolems.cs), so a blow is never parried twice. Parry 3.5 x 0.10 = 35%, RoM's default chance.-->
+  <Operation Class="PatchOperationAddModExtension">
+    <xpath>Defs/ThingDef[defName="TM_StoneGolem"][not(modExtensions/li[@Class="CombatExtended.RacePropertiesExtensionCE"])]</xpath>
+    <value>
+      <li Class="CombatExtended.RacePropertiesExtensionCE">
+        <bodyShape>Humanoid</bodyShape>
+        <canParry>true</canParry>
+        <maxParry>2</maxParry>
+      </li>
+    </value>
+  </Operation>
+  <!--Stone golem smash: CE's melee verb resolves the blow (dodge, parry, crit, the smash tool's ToolCE penetration), as CE does for
+      vanilla maneuvers. Integrations (Golems/CombatExtended/CeGolemSmash.cs) adds back the ground strike around the target.-->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ManeuverDef[defName="TM_GolemSmashMD"]/verb[verbClass="TorannMagic.Golems.Verb_GolemSmash"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationAttributeSet">
+          <xpath>Defs/ManeuverDef[defName="TM_GolemSmashMD"]/verb</xpath>
+          <attribute>Class</attribute>
+          <value>CombatExtended.VerbPropertiesCE</value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ManeuverDef[defName="TM_GolemSmashMD"]/verb/verbClass</xpath>
+          <value>
+            <verbClass>CombatExtended.Verb_MeleeAttackCE</verbClass>
+          </value>
+        </li>
+        <li Class="PatchOperationReplace">
+          <xpath>Defs/ManeuverDef[defName="TM_GolemSmashMD"]/verb/meleeDamageDef</xpath>
+          <value>
+            <meleeDamageDef>Blunt</meleeDamageDef>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <!--Magic sphere bolts are vanilla bullets, so CE reads armorPenetrationBase as mm. Scale the sharp (ice) and blunt (earth) bolts
+      like the golem tools above (x10 sharp, x30 blunt). Fire, lightning, arcane and death bolts use armor categories CE does not rescale.-->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="TM_SphereBolt_Ice"]/projectile/armorPenetrationBase</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="TM_SphereBolt_Ice"]/projectile/armorPenetrationBase</xpath>
+      <value>
+        <armorPenetrationBase>2</armorPenetrationBase>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="TM_SphereBolt_Earth"]/projectile/armorPenetrationBase</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="TM_SphereBolt_Earth"]/projectile/armorPenetrationBase</xpath>
+      <value>
+        <armorPenetrationBase>7.5</armorPenetrationBase>
+      </value>
+    </match>
+  </Operation>
 </Patch>

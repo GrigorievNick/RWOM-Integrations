@@ -22,7 +22,7 @@
     <li IfModActive="LazyFridayStudio.UIRethemed.ColonistCard">v1.7/UIRethemedColonistCardCompat</li>
     <li IfModActive="Jaxe.RimHUD">v1.7/RimHUDCompat</li>
     <li IfModActive="asunib.RulesOfEngagement">v1.7/RoECompat</li>
-    <li IfModActive="Aliza.VanillaMeleeModes">v1.7/VanillaMeleeModesCompat</li>
+    <li IfModActive="Aliza.VanillaMeleeModes" IfModNotActive="CETeam.CombatExtended">v1.7/VanillaMeleeModesCompat</li>
     <li IfModActive="DankPyon.Medieval.Overhaul">v1.7/MedievalOverhaulCompat</li>
     <li IfModActive="Sierra.RF.HouseDoyle">v1.7/RimFantasyHouseDoyleCompat</li>
     <li IfModActive="det.epochsgolems">v1.7/EpochsGolemsCompat</li>
