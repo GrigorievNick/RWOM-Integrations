@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Start text from Patches/TM_Golems_MO_ExiledGolemancer.xml (patches run before DefInjected, so it is repeated here) -->
+  <TM_ExiledGolemancer.scenario.parts.GameStartDialog.text>Chamaram-lhe heresia. Enquanto os teus colegas magos ansiavam por poder, tu querias compreender a própria criação, e por isso a Academia expulsou-te.\n\nCinco golens seguiram-te para o exílio, adormecidos na tua carroça: um de madeira que cozinha, constrói e trata dos animais, dois de palha para os campos, um maharal de barro e couro que escava e monta guarda, e um grande caranguejo de pedra que carrega tudo o resto. São rudes, mas são teus. Embrulhada na tua trouxa vai a única coisa que roubaste ao sair: uma esfera de esmeralda adormecida que se lembra de como arremessar pedras.\n\nEscolheste este vale pelo sossego e pelo barro.\n\nNão estás sozinho. Outros povos têm terras a poucos dias de caminho. Perto o suficiente para negociar. Perto o suficiente para preocupar.</TM_ExiledGolemancer.scenario.parts.GameStartDialog.text>
+
+</LanguageData>

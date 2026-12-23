@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Description from Patches/TM_Golems_VMM_MeleeBrand.xml (patches run before DefInjected, so it is repeated here) -->
+  <TM_MeleeBrand.description>近战烙印可施加于其他角色（包括魔像），与之分享魔像师自身的近战造诣：魔像师每级近战技能使近战命中和闪避几率提升 1%，再随烙印强度乘以 x2 至 x5，最高 +70%。配合 Vanilla Melee Modes 时，近战格挡和反击几率也会以同样方式提升。\n\n烙印是一种连接两个角色的半永久性魔法。它需要持续的法力供给；若施法者无法维持，烙印会进入休眠；若施法者死亡或主动驱散，烙印将被移除。</TM_MeleeBrand.description>
+
+</LanguageData>

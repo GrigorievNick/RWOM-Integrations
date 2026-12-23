@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Description from Patches/TM_Golems_VMM_MeleeBrand.xml (patches run before DefInjected, so it is repeated here) -->
+  <TM_MeleeBrand.description>A marca corpo a corpo pode ser colocada noutro peão, incluindo golens, para partilhar a mestria corpo a corpo do próprio golemante: as probabilidades de acerto e de esquiva corpo a corpo aumentam 1% por nível de Corpo a corpo do golemante, multiplicadas por x2 a x5 com a intensidade de Marcação, até +70%. Com o Vanilla Melee Modes, as probabilidades de aparar e de contra-atacar corpo a corpo aumentam da mesma forma.\n\nAs marcas são uma forma semipermanente de magia que liga dois peões. Precisam de um fluxo constante de mana; a marca fica adormecida se o conjurador não a conseguir sustentar e é removida se o conjurador morrer ou a dissipar.</TM_MeleeBrand.description>
+
+</LanguageData>
