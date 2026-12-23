@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Description from Patches/TM_Golems_CE_MeleeBrand.xml (patches run before DefInjected, so it is repeated here) -->
+  <TM_MeleeBrandHD.description>Taşıyıcıya damgalayanın kendi yakın dövüş ustalığını veren bir golemant mührü: daha yüksek yakın dövüş isabet ve kaçınma şansı. Bonus, golemantın Yakın Dövüş becerisi ve Damgalama yoğunluğuyla artar. Combat Extended ile yakın dövüşte savuşturma ve kritik vuruş şansını da artırır.</TM_MeleeBrandHD.description>
+
+</LanguageData>

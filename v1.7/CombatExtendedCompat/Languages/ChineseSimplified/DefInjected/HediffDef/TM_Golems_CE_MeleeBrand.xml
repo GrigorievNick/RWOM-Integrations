@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Description from Patches/TM_Golems_CE_MeleeBrand.xml (patches run before DefInjected, so it is repeated here) -->
+  <TM_MeleeBrandHD.description>魔像师的印记，将施印者自身的近战造诣赋予承印者：提升近战命中几率和闪避几率。加成随魔像师的近战技能和烙印强度增长。配合 Combat Extended 时，还会提升近战格挡和暴击几率。</TM_MeleeBrandHD.description>
+
+</LanguageData>

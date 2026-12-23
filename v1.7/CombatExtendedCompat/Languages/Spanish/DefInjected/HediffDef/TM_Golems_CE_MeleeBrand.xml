@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Description from Patches/TM_Golems_CE_MeleeBrand.xml (patches run before DefInjected, so it is repeated here) -->
+  <TM_MeleeBrandHD.description>Un sigilo de golemante que otorga al portador la maestría cuerpo a cuerpo del propio marcador: mejores probabilidades de impacto y de esquiva cuerpo a cuerpo. La bonificación crece con la habilidad Cuerpo a cuerpo del golemante y la intensidad de Marcado. Con Combat Extended también aumenta las probabilidades de parada y de golpe crítico cuerpo a cuerpo.</TM_MeleeBrandHD.description>
+
+</LanguageData>

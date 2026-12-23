@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- Description from Patches/TM_Golems_CE_MeleeBrand.xml (patches run before DefInjected, so it is repeated here) -->
+  <TM_MeleeBrand.description>La marca cuerpo a cuerpo puede colocarse sobre otro peón, gólems incluidos, para compartir la maestría cuerpo a cuerpo del propio golemante: las probabilidades de impacto y de esquiva cuerpo a cuerpo aumentan un 1% por nivel de Cuerpo a cuerpo del golemante, multiplicado por x2 a x5 según la intensidad de Marcado, hasta +70%. Con Combat Extended, las probabilidades de parada y de golpe crítico cuerpo a cuerpo aumentan de la misma forma.\n\nLas marcas son una forma semipermanente de magia que vincula a dos peones. Necesitan un flujo constante de maná; la marca queda inactiva si el lanzador no puede sostenerla y se elimina si el lanzador muere o la disipa.</TM_MeleeBrand.description>
+
+</LanguageData>

@@ -2,6 +2,7 @@ using System;
 using System.Collections.Generic;
 using RimWorld;
 using TorannMagic.Golems.Extended;
+using TorannMagic.Integrations.Golems.CombatExtended;
 using Verse;
 
 namespace TorannMagic.Integrations.Golems.VanillaMeleeModes
@@ -50,10 +51,11 @@ namespace TorannMagic.Integrations.Golems.VanillaMeleeModes
     [StaticConstructorOnStartup]
     public static class VmmGolemParryStartup
     {
-        // Registered only with VMM active; otherwise RoM's own parry chances and texts apply
+        // Registered only with VMM active; otherwise RoM's own parry chances and texts apply.
+        // With Combat Extended, CE parries for the stone golem and CeGolemsStartup registers its own adapter instead.
         static VmmGolemParryStartup()
         {
-            if (!ModsConfig.IsActive(VmmGolemParryAdapter.PackageId)) return;
+            if (!ModsConfig.IsActive(VmmGolemParryAdapter.PackageId) || ModsConfig.IsActive(CeGolemsStartup.PackageId)) return;
             try
             {
                 GolemHooks.Parry = new VmmGolemParryAdapter();
