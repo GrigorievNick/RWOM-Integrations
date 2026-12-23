@@ -3,7 +3,7 @@
 
   <!-- Brand: Melee (Content part 21) also raises Combat Extended's parry and crit chances (CE resolves melee with them; dodge already works).
        The cap is the default; Content's "other Melee Brand stats" setting replaces it. With Vanilla Melee Modes as well, VMM's own CE patch
-       turns its melee modes into factors on these stats, and the VMM brand patch steps aside (it checks for this stat). -->
+       turns its melee modes into factors on these stats; v1.7/VanillaMeleeModesCompat (VMM brand stats and texts) loads only without CE. -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/HediffDef[defName="TM_MeleeBrandHD"]/modExtensions/li[@Class="TorannMagic.Golems.Extended.MeleeBrandExtension"]/stats[not(li/stat="MeleeParryChance")]</xpath>
     <match Class="PatchOperationSequence">
