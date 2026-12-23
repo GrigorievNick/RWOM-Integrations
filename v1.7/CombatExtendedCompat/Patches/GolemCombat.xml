@@ -206,7 +206,7 @@
         <ArmorRating_Sharp>1.53</ArmorRating_Sharp>
         <ArmorRating_Blunt>1</ArmorRating_Blunt>
         <MeleeCritChance>0.63</MeleeCritChance>
-        <MeleeParryChance>0.5</MeleeParryChance>
+        <MeleeParryChance>0.25</MeleeParryChance>
       </value>
     </match>
   </Operation>
@@ -264,14 +264,16 @@
     </match>
   </Operation>
   <!--CE melee stats and hit boxes for every RoM golem. Golems have a skill tracker with Melee 0, so CE multiplies these bases by its
-      level-0 skill factor (crit 0.08, parry 0.10): the final chances are 1/12.5 and 1/10 of the values below (crit 1.25 = 10%).-->
+      level-0 skill factor (crit 0.08, parry 0.10). For non-humanoid melee parry, CE's StatPart_NonHumanParry also multiplies by
+      (1 + intact parts matching tool linkedBodyPartsGroups), and values above 0.3 pass through MeleeParryChance's postProcessCurve
+      (e.g. 0.40 -> 35%). Bases below are pre-scaled for that multiplier so final chances match the intended values.-->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="TM_StoneGolem"]/statBases[not(MeleeCritChance) and not(MeleeParryChance)]</xpath>
     <match Class="PatchOperationAdd">
       <xpath>Defs/ThingDef[defName="TM_StoneGolem"]/statBases</xpath>
       <value>
         <MeleeCritChance>1.25</MeleeCritChance>
-        <MeleeParryChance>3.5</MeleeParryChance>
+        <MeleeParryChance>1.33</MeleeParryChance>
       </value>
     </match>
   </Operation>
@@ -281,7 +283,7 @@
       <xpath>Defs/ThingDef[defName="TM_SandstoneGolem"]/statBases</xpath>
       <value>
         <MeleeCritChance>1.25</MeleeCritChance>
-        <MeleeParryChance>1</MeleeParryChance>
+        <MeleeParryChance>0.33</MeleeParryChance>
       </value>
     </match>
   </Operation>
@@ -291,7 +293,7 @@
       <xpath>Defs/ThingDef[defName="TM_LimestoneGolem"]/statBases</xpath>
       <value>
         <MeleeCritChance>1.25</MeleeCritChance>
-        <MeleeParryChance>1</MeleeParryChance>
+        <MeleeParryChance>0.33</MeleeParryChance>
       </value>
     </match>
   </Operation>
@@ -301,7 +303,7 @@
       <xpath>Defs/ThingDef[defName="TM_GraniteGolem"]/statBases</xpath>
       <value>
         <MeleeCritChance>1.25</MeleeCritChance>
-        <MeleeParryChance>1</MeleeParryChance>
+        <MeleeParryChance>0.33</MeleeParryChance>
       </value>
     </match>
   </Operation>
@@ -311,7 +313,7 @@
       <xpath>Defs/ThingDef[defName="TM_SlateGolem"]/statBases</xpath>
       <value>
         <MeleeCritChance>1.25</MeleeCritChance>
-        <MeleeParryChance>1</MeleeParryChance>
+        <MeleeParryChance>0.33</MeleeParryChance>
       </value>
     </match>
   </Operation>
@@ -321,7 +323,7 @@
       <xpath>Defs/ThingDef[defName="TM_MarbleGolem"]/statBases</xpath>
       <value>
         <MeleeCritChance>1.25</MeleeCritChance>
-        <MeleeParryChance>1</MeleeParryChance>
+        <MeleeParryChance>0.33</MeleeParryChance>
       </value>
     </match>
   </Operation>
@@ -331,7 +333,7 @@
       <xpath>Defs/ThingDef[defName="TM_MechaGolem"]/statBases</xpath>
       <value>
         <MeleeCritChance>1.88</MeleeCritChance>
-        <MeleeParryChance>2</MeleeParryChance>
+        <MeleeParryChance>0.29</MeleeParryChance>
       </value>
     </match>
   </Operation>
@@ -341,7 +343,7 @@
       <xpath>Defs/ThingDef[defName="TM_FleshGolem"]/statBases</xpath>
       <value>
         <MeleeCritChance>2.5</MeleeCritChance>
-        <MeleeParryChance>1</MeleeParryChance>
+        <MeleeParryChance>0.13</MeleeParryChance>
       </value>
     </match>
   </Operation>
@@ -351,7 +353,7 @@
       <xpath>Defs/ThingDef[defName="TM_HollowGolem"]/statBases</xpath>
       <value>
         <MeleeCritChance>1.88</MeleeCritChance>
-        <MeleeParryChance>1.5</MeleeParryChance>
+        <MeleeParryChance>0.25</MeleeParryChance>
       </value>
     </match>
   </Operation>
@@ -361,7 +363,7 @@
       <xpath>Defs/ThingDef[defName="TM_MaharalGolem"]/statBases</xpath>
       <value>
         <MeleeCritChance>1.5</MeleeCritChance>
-        <MeleeParryChance>1.2</MeleeParryChance>
+        <MeleeParryChance>0.4</MeleeParryChance>
       </value>
     </match>
   </Operation>
@@ -371,7 +373,7 @@
       <xpath>Defs/ThingDef[defName="TM_StrawGolem"]/statBases</xpath>
       <value>
         <MeleeCritChance>0.5</MeleeCritChance>
-        <MeleeParryChance>0.5</MeleeParryChance>
+        <MeleeParryChance>0.17</MeleeParryChance>
       </value>
     </match>
   </Operation>
@@ -381,7 +383,7 @@
       <xpath>Defs/ThingDef[defName="TM_WoodGolem"]/statBases</xpath>
       <value>
         <MeleeCritChance>1</MeleeCritChance>
-        <MeleeParryChance>0.8</MeleeParryChance>
+        <MeleeParryChance>0.27</MeleeParryChance>
       </value>
     </match>
   </Operation>
@@ -391,7 +393,7 @@
       <xpath>Defs/ThingDef[defName="TM_SilkGolem"]/statBases</xpath>
       <value>
         <MeleeCritChance>0.5</MeleeCritChance>
-        <MeleeParryChance>0.5</MeleeParryChance>
+        <MeleeParryChance>0.17</MeleeParryChance>
       </value>
     </match>
   </Operation>
