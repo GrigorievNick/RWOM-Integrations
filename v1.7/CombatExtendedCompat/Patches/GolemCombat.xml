@@ -283,7 +283,7 @@
       <xpath>Defs/ThingDef[defName="TM_SandstoneGolem"]/statBases</xpath>
       <value>
         <MeleeCritChance>1.25</MeleeCritChance>
-        <MeleeParryChance>0.33</MeleeParryChance>
+        <MeleeParryChance>1.33</MeleeParryChance>
       </value>
     </match>
   </Operation>
@@ -293,7 +293,7 @@
       <xpath>Defs/ThingDef[defName="TM_LimestoneGolem"]/statBases</xpath>
       <value>
         <MeleeCritChance>1.25</MeleeCritChance>
-        <MeleeParryChance>0.33</MeleeParryChance>
+        <MeleeParryChance>1.33</MeleeParryChance>
       </value>
     </match>
   </Operation>
@@ -303,7 +303,7 @@
       <xpath>Defs/ThingDef[defName="TM_GraniteGolem"]/statBases</xpath>
       <value>
         <MeleeCritChance>1.25</MeleeCritChance>
-        <MeleeParryChance>0.33</MeleeParryChance>
+        <MeleeParryChance>1.33</MeleeParryChance>
       </value>
     </match>
   </Operation>
@@ -313,7 +313,7 @@
       <xpath>Defs/ThingDef[defName="TM_SlateGolem"]/statBases</xpath>
       <value>
         <MeleeCritChance>1.25</MeleeCritChance>
-        <MeleeParryChance>0.33</MeleeParryChance>
+        <MeleeParryChance>1.33</MeleeParryChance>
       </value>
     </match>
   </Operation>
@@ -323,7 +323,7 @@
       <xpath>Defs/ThingDef[defName="TM_MarbleGolem"]/statBases</xpath>
       <value>
         <MeleeCritChance>1.25</MeleeCritChance>
-        <MeleeParryChance>0.33</MeleeParryChance>
+        <MeleeParryChance>1.33</MeleeParryChance>
       </value>
     </match>
   </Operation>
@@ -398,10 +398,11 @@
     </match>
   </Operation>
   <Operation Class="PatchOperationAddModExtension">
-    <xpath>Defs/ThingDef[defName="TM_SandstoneGolem" or defName="TM_LimestoneGolem" or defName="TM_GraniteGolem" or defName="TM_SlateGolem" or defName="TM_MarbleGolem" or defName="TM_MechaGolem" or defName="TM_HollowGolem" or defName="TM_MaharalGolem" or defName="TM_StrawGolem" or defName="TM_WoodGolem" or defName="TM_BoneGolem"][not(modExtensions/li[@Class="CombatExtended.RacePropertiesExtensionCE"])]</xpath>
+    <xpath>Defs/ThingDef[defName="TM_MechaGolem" or defName="TM_HollowGolem" or defName="TM_MaharalGolem" or defName="TM_StrawGolem" or defName="TM_WoodGolem" or defName="TM_BoneGolem"][not(modExtensions/li[@Class="CombatExtended.RacePropertiesExtensionCE"])]</xpath>
     <value>
       <li Class="CombatExtended.RacePropertiesExtensionCE">
         <bodyShape>Humanoid</bodyShape>
+        <canParry>true</canParry>
       </li>
     </value>
   </Operation>
@@ -410,6 +411,7 @@
     <value>
       <li Class="CombatExtended.RacePropertiesExtensionCE">
         <bodyShape>HumanoidWide</bodyShape>
+        <canParry>true</canParry>
       </li>
     </value>
   </Operation>
@@ -418,6 +420,7 @@
     <value>
       <li Class="CombatExtended.RacePropertiesExtensionCE">
         <bodyShape>QuadrupedLow</bodyShape>
+        <canParry>true</canParry>
       </li>
     </value>
   </Operation>
@@ -429,10 +432,11 @@
       </li>
     </value>
   </Operation>
-  <!--Stone golem parry: under CE the stone golem uses CE's own parry (and riposte), and Integrations turns RoM's parry off through
-      GolemHooks.Parry (Golems/CombatExtended/CeGolems.cs), so a blow is never parried twice. Parry 3.5 x 0.10 = 35%, RoM's default chance.-->
+  <!--Golem parry: under CE every golem that can melee has canParry and uses CE's own parry (and riposte), and Integrations turns RoM's
+      parry off through GolemHooks.Parry, so a blow is never parried twice (Golems/CombatExtended/CeGolems.cs, CeGolemParry.cs).
+      Stone golems: parry 1.33 x 0.10 x 3 (two arms) = 0.40, 35% after CE's curve: RoM's default chance.-->
   <Operation Class="PatchOperationAddModExtension">
-    <xpath>Defs/ThingDef[defName="TM_StoneGolem"][not(modExtensions/li[@Class="CombatExtended.RacePropertiesExtensionCE"])]</xpath>
+    <xpath>Defs/ThingDef[defName="TM_StoneGolem" or defName="TM_SandstoneGolem" or defName="TM_LimestoneGolem" or defName="TM_GraniteGolem" or defName="TM_SlateGolem" or defName="TM_MarbleGolem"][not(modExtensions/li[@Class="CombatExtended.RacePropertiesExtensionCE"])]</xpath>
     <value>
       <li Class="CombatExtended.RacePropertiesExtensionCE">
         <bodyShape>Humanoid</bodyShape>

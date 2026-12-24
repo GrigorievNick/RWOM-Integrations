@@ -11,7 +11,7 @@ using Verse;
 namespace TorannMagic.Integrations.Golems.CombatExtended
 {
     // Combat Extended for the RoM golems series, by reflection only (no CE assembly reference).
-    // Def values (armor, tools, body shapes, stone golem canParry, bolt penetration) are in CombatExtendedCompat/Patches/GolemCombat.xml.
+    // Def values (armor, tools, body shapes, canParry, bolt penetration) are in CombatExtendedCompat/Patches/GolemCombat.xml.
     [StaticConstructorOnStartup]
     public static class CeGolemsStartup
     {
@@ -20,11 +20,11 @@ namespace TorannMagic.Integrations.Golems.CombatExtended
         static CeGolemsStartup()
         {
             if (!ModsConfig.IsActive(PackageId)) return;
-            Run("ce-parry", "stone golem parry", () => GolemHooks.Parry = new CeGolemParryAdapter());
+            Run("ce-parry", "golem parry", () => GolemHooks.Parry = new CeGolemParryAdapter());
             Run("ce-crab", "crab hauler carry weight", StatPart_CrabCarryWeight.Install);
             Run("ce-ward", "ward sphere against CE rounds", CeWardSphere.Install);
             if (ModsConfig.IsActive(VmmGolemParryAdapter.PackageId))
-                Log.Message("[RWoM] Golems: Combat Extended and Vanilla Melee Modes are both active. The stone golem and Brand: Melee use CE's parry and crit; " +
+                Log.Message("[RWoM] Golems: Combat Extended and Vanilla Melee Modes are both active. Golems and Brand: Melee use CE's parry and crit; " +
                     "VMM's melee modes reach them through VMM's own CE patch.");
         }
 
@@ -41,7 +41,7 @@ namespace TorannMagic.Integrations.Golems.CombatExtended
         }
     }
 
-    // RoM's stone golem parry steps aside: under CE the stone golem parries with CE's own parry (canParry in GolemCombat.xml),
+    // RoM's golem parry steps aside: under CE golems parry with CE's own parry (canParry in GolemCombat.xml, CeGolemParry.cs),
     // which already halves or deflects the blow and ripostes, so a blow is never parried twice.
     // -1 keeps RoM's roll at or below 0 for any setting (the sliders stop at 75%).
     public sealed class CeGolemParryAdapter : IGolemParryAdapter

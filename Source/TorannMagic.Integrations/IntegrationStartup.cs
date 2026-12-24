@@ -30,6 +30,7 @@ namespace TorannMagic.Integrations
             TryInstall(nameof(CombatExtendedMagicWeapons), () => CombatExtendedMagicWeapons.Install(harmony));
             TryInstall(nameof(CombatExtendedGolemArmor), CombatExtendedGolemArmor.Install);
             TryInstall(nameof(CombatExtendedReflection), () => CombatExtendedReflection.Install(harmony));
+            TryInstall(nameof(Golems.CombatExtended.CeGolemParry), () => Golems.CombatExtended.CeGolemParry.Install(harmony));
             TryInstall(nameof(Golems.CombatExtended.CeGolemSmash), () => Golems.CombatExtended.CeGolemSmash.Install(harmony));
             TryInstall(nameof(EcosystemIntegrations), () => EcosystemIntegrations.Install(harmony));
             TryInstall(nameof(ColonyAtlasClusters), ColonyAtlasClusters.Install);
