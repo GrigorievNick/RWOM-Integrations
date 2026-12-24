@@ -1,0 +1,4 @@
+.vs/
+*.user
+Source/*/obj/
+Source/*/bin/
