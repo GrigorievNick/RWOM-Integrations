@@ -150,6 +150,7 @@ namespace TorannMagic.Integrations.Golems.Numbers
         private static string ColumnName(PawnColumnDef column)
         {
             if (column.workType != null) return column.workType.labelShort.CapitalizeFirst();
+            if (column.defName == "TM_GolemGrimoire") return "TM_GolemGrimoire_Title".Translate();
             // these have an icon and a long tooltip, but no name; the words are those on their sliders
             if (column.defName == "TM_GolemThreatRange") return "TM_GolemThreatRange".Translate();
             if (column.defName == "TM_GolemRestPercent") return "TM_GolemAwakenMinimum".Translate();
