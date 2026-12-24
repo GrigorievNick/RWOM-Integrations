@@ -29,7 +29,7 @@ Optional third-party compatibility adapters for **A RimWorld of Magic: Aetheric*
 
 Every adapter activates only when its optional target mod is installed (no target assets or assemblies are bundled):
 
-- **Combat Extended** — CE ammo/magazines for Engineer Weapon copies, Super Soldier/Sniper/Ranger techniques, projectile reflection, Odyssey shields, golem armor/tools/body shapes, ward sphere projectile interception, CE-scale sphere bolt penetration, melee golem parry (`CeGolemParry` with cached zero-alloc `DynamicMethod` delegates & hollow golem riposte), and `Brand: Melee` CE parry/crit bonuses.
+- **Combat Extended** — CE ammo/magazines for Engineer Weapon copies, Super Soldier/Sniper/Ranger techniques, projectile reflection, Odyssey shields, golem armor/tools/body shapes, ward sphere projectile interception, CE-scale sphere bolt penetration, melee golem parry (`CeGolemParry` with cached zero-alloc `DynamicMethod` delegates & hollow golem riposte), the runeplate helm's parry bonus, and `Brand: Melee` CE parry/crit bonuses.
 - **Super Soldier Weapon Compatibility** — searchable ranged-weapon catalog (`Auto / Disabled / Pistol / Rifle / Shotgun`) with live Power 0–15 preview and persistent overrides.
 - **Character Editor** — live class-trait sync (before and after landing) preserving beta XP/credits and standalone scroll spells.
 - **Ability AI (`saintwacko.AbilityAI`)** — conditional `TorannMagic.AbilityAI` bridge handing autocast ownership for 250 spells to Ability AI via Core `CastOwnership`.

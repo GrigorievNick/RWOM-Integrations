@@ -22,6 +22,7 @@ namespace TorannMagic.Integrations.Golems.CombatExtended
             if (!ModsConfig.IsActive(PackageId)) return;
             Run("ce-parry", "golem parry", () => GolemHooks.Parry = new CeGolemParryAdapter());
             Run("ce-crab", "crab hauler carry weight", StatPart_CrabCarryWeight.Install);
+            Run("ce-runeplate", "runeplate helm parry", StatPart_RuneplateParry.Install);
             Run("ce-ward", "ward sphere against CE rounds", CeWardSphere.Install);
             if (ModsConfig.IsActive(VmmGolemParryAdapter.PackageId))
                 Log.Message("[RWoM] Golems: Combat Extended and Vanilla Melee Modes are both active. Golems and Brand: Melee use CE's parry and crit; " +
