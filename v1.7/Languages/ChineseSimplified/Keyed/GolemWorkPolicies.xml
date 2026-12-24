@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RWOMI_BpcBrokenLabel>魔像不再遵循工作方案</RWOMI_BpcBrokenLabel>
+  <RWOMI_BpcBrokenText>此版本的 Better Pawn Control 与 RWoM Integrations 不兼容。切换方案时，你的魔像会保持当前的工作设置。\n\n请在魔像窗口中设置它们的工作。</RWOMI_BpcBrokenText>
+  <RWOMI_BpcBrokenNote>魔像不遵循 Better Pawn Control 的工作方案：不支持此版本。</RWOMI_BpcBrokenNote>
+</LanguageData>

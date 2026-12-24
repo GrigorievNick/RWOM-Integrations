@@ -37,6 +37,7 @@ Every adapter activates only when its optional target mod is installed (no targe
 - **Vanilla Achievements Expanded** — six RWoM milestones (EN/RU).
 - **Vanilla Melee Modes** — golem parry/counter stat offsets, texts, battle logs, and `Brand: Melee` bonuses (when CE is not active).
 - **Rules of Engagement** — golems following their golemancer mirror combat stances.
+- **Better Pawn Control (Forked)** — golems keep their own work priorities for each work policy and switch together with the colonists.
 - **Medieval Overhaul / Epochs - Golems / RimFantasy - House Doyle** — wild golem energy core drops, MO golem workstations, gem-element magic spheres, Exiled Golemancer MO scenario, and forming-speed trait synergy.
 - **Smart Colony Groups (`[STO]`) / `[LTO]` / Gizmo Finder / UI Rethemed / Distinct Need Bars (+ Animated) / Discord Presence** — UI, HUD, search aliases, custom resource bar styles, and class icon integration.
 - **Colony Manager Redux / Smithing Framework / No Job Authors / Jewelry** — magicyte mining estimates, weapon/apparel refinement, shared Arcane Forge work, and gem-for-jade recipe substitution (56 recipes).

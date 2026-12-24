@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RWOMI_BpcBrokenLabel>Големы больше не следуют политикам работы</RWOMI_BpcBrokenLabel>
+  <RWOMI_BpcBrokenText>Эта версия Better Pawn Control не работает с RWoM Integrations. При смене политики ваши големы сохраняют текущую работу.\n\nНастройте их работу в окне големов.</RWOMI_BpcBrokenText>
+  <RWOMI_BpcBrokenNote>Големы не следуют политикам работы Better Pawn Control: эта версия не поддерживается.</RWOMI_BpcBrokenNote>
+</LanguageData>
