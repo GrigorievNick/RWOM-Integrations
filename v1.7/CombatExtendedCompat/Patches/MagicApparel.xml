@@ -124,6 +124,40 @@
       <ArmorRating_Blunt>0.3</ArmorRating_Blunt>
     </value>
   </Operation>
+  <!-- Runeplate set, not in every RWoM version. Armor between CE's Royal Armor and Dragon Slayer Plate, helm below CE's Paragon's Helm.
+       The gilded pieces inherit from these two, so they get the same values. -->
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="TM_RuneplateArmor" or defName="TM_RuneplateHelm"]/statBases/*[self::StuffEffectMultiplierArmor or self::ArmorRating_Sharp or self::ArmorRating_Blunt or self::Bulk or self::WornBulk]</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/ThingDef[defName="TM_RuneplateArmor" or defName="TM_RuneplateHelm"]/statBases/*[self::StuffEffectMultiplierArmor or self::ArmorRating_Sharp or self::ArmorRating_Blunt or self::Bulk or self::WornBulk]</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="TM_RuneplateArmor"]/statBases</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="TM_RuneplateArmor"]/statBases</xpath>
+      <value>
+        <Bulk>100</Bulk>
+        <WornBulk>11</WornBulk>
+        <StuffEffectMultiplierArmor>3.2</StuffEffectMultiplierArmor>
+        <ArmorRating_Sharp>0.3</ArmorRating_Sharp>
+        <ArmorRating_Blunt>0.4</ArmorRating_Blunt>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="TM_RuneplateHelm"]/statBases</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="TM_RuneplateHelm"]/statBases</xpath>
+      <value>
+        <Bulk>5</Bulk>
+        <WornBulk>1</WornBulk>
+        <StuffEffectMultiplierArmor>4.5</StuffEffectMultiplierArmor>
+        <ArmorRating_Sharp>0.2</ArmorRating_Sharp>
+        <ArmorRating_Blunt>0.15</ArmorRating_Blunt>
+      </value>
+    </match>
+  </Operation>
   <!-- CE's bundled patch supplies Demonhide's armor. Use the same per-unit bulk as its other hides. -->
   <Operation Class="PatchOperationAdd">
     <xpath>Defs/ThingDef[defName="TM_Demonhide"]/statBases</xpath>
