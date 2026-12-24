@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RWOMI_BpcBrokenLabel>Golemler artık iş politikalarını izlemiyor</RWOMI_BpcBrokenLabel>
+  <RWOMI_BpcBrokenText>Better Pawn Control'ün bu sürümü RWoM Integrations ile çalışmıyor. Politikayı değiştirdiğinizde golemleriniz mevcut işlerini korur.\n\nİşlerini Golemler penceresinde ayarlayın.</RWOMI_BpcBrokenText>
+  <RWOMI_BpcBrokenNote>Golemler Better Pawn Control'ün iş politikalarını izlemiyor: bu sürüm desteklenmiyor.</RWOMI_BpcBrokenNote>
+</LanguageData>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RWOMI_BpcBrokenLabel>Os golems não seguem mais as políticas de trabalho</RWOMI_BpcBrokenLabel>
+  <RWOMI_BpcBrokenText>Esta versão do Better Pawn Control não funciona com o RWoM Integrations. Seus golems mantêm o trabalho atual quando você muda de política.\n\nDefina o trabalho deles na janela Golems.</RWOMI_BpcBrokenText>
+  <RWOMI_BpcBrokenNote>Os golems não seguem as políticas de trabalho do Better Pawn Control: esta versão não é compatível.</RWOMI_BpcBrokenNote>
+</LanguageData>
