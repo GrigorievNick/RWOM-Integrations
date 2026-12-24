@@ -124,7 +124,8 @@
       <ArmorRating_Blunt>0.3</ArmorRating_Blunt>
     </value>
   </Operation>
-  <!-- Runeplate set, not in every RWoM version. Armor between CE's Royal Armor and Dragon Slayer Plate, helm below CE's Paragon's Helm. -->
+  <!-- Runeplate set, not in every RWoM version. Armor between CE's Royal Armor and Dragon Slayer Plate, helm below CE's Paragon's Helm.
+       The gilded pieces inherit from these two, so they get the same values. -->
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="TM_RuneplateArmor" or defName="TM_RuneplateHelm"]/statBases/*[self::StuffEffectMultiplierArmor or self::ArmorRating_Sharp or self::ArmorRating_Blunt or self::Bulk or self::WornBulk]</xpath>
     <match Class="PatchOperationRemove">
