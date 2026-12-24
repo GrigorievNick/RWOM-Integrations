@@ -12,6 +12,7 @@ namespace TorannMagic.Integrations
     // to third-party colonist bar mods:
     // - CM Color Coded Mood Bar (1.7)
     // - LTO Colony Groups
+    // - Smart Colony Groups (gurkasalladkrafta.wonderfulgroups)
     // - [LFS] UI Rethemed / Vanilla UI+ (if any module overrides DrawColonist)
     public static class ColonistBarClassIconsCompat
     {
@@ -35,7 +36,10 @@ namespace TorannMagic.Integrations
             hooked += TryHookDrawColonist(harmony, "LTOColonyGroups.CGColonistBarColonistDrawer", "DrawColonist");
             hooked += TryHookDrawColonist(harmony, "ColonyGroups.CGColonistBarColonistDrawer", "DrawColonist");
 
-            // 3. Fallback scan for any active UI mod defining CGColonistBarColonistDrawer.DrawColonist
+            // 3. Smart Colony Groups (replaces ColonistBarOnGUI with Ribbon.Portrait/DrawCaption)
+            hooked += TryHookSmartColonyGroups(harmony);
+
+            // 4. Fallback scan for any active UI mod defining CGColonistBarColonistDrawer.DrawColonist
             if (hooked == 0)
             {
                 foreach (var asm in AppDomain.CurrentDomain.GetAssemblies())
@@ -152,6 +156,74 @@ namespace TorannMagic.Integrations
             float iconY = labelRect.y + (labelRect.height - iconSize) * 0.5f;
 
             var bgRect = new UnityEngine.Rect(iconX - 2f, labelRect.y, iconSize + 4f, labelRect.height);
+            var prev = UnityEngine.GUI.color;
+            UnityEngine.GUI.color = new UnityEngine.Color(0.08f, 0.08f, 0.08f, 0.72f * alpha);
+            UnityEngine.GUI.DrawTexture(bgRect, BaseContent.WhiteTex);
+
+            var iconRect = new UnityEngine.Rect(iconX, iconY, iconSize, iconSize);
+            UnityEngine.GUI.color = new UnityEngine.Color(1f, 1f, 1f, alpha);
+            UnityEngine.GUI.DrawTexture(iconRect, resolved.Texture);
+            UnityEngine.GUI.color = prev;
+
+            if (!string.IsNullOrEmpty(resolved.Tooltip))
+                TooltipHandler.TipRegion(iconRect, resolved.Tooltip);
+        }
+
+        private static FieldInfo scgSlotCardField;
+        private static PropertyInfo scgSlotCardProp;
+        private static FieldInfo scgSlotEntryField;
+        private static PropertyInfo scgSlotEntryProp;
+
+        private static int TryHookSmartColonyGroups(Harmony harmony)
+        {
+            try
+            {
+                Type ribbonType = AccessTools.TypeByName("GurkaSalladKrafta.WonderfulGroups.Ribbon");
+                if (ribbonType == null) return 0;
+                MethodInfo drawCaption = ribbonType.GetMethod("DrawCaption", BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Static);
+                if (drawCaption == null) return 0;
+                var ps = drawCaption.GetParameters();
+                if (ps.Length != 2 || ps[1].ParameterType != typeof(Pawn)) return 0;
+
+                Type slotType = ps[0].ParameterType;
+                const BindingFlags flags = BindingFlags.Public | BindingFlags.NonPublic | BindingFlags.Instance;
+                scgSlotCardProp = slotType.GetProperty("card", flags);
+                scgSlotCardField = scgSlotCardProp == null ? (slotType.GetField("card", flags) ?? slotType.GetField("<card>k__BackingField", flags)) : null;
+                if (scgSlotCardProp == null && scgSlotCardField == null) return 0;
+
+                scgSlotEntryProp = slotType.GetProperty("entry", flags);
+                scgSlotEntryField = scgSlotEntryProp == null ? (slotType.GetField("entry", flags) ?? slotType.GetField("<entry>k__BackingField", flags)) : null;
+
+                var postfix = AccessTools.Method(typeof(ColonistBarClassIconsCompat), nameof(ScgDrawCaptionPostfix));
+                harmony.Patch(drawCaption, postfix: new HarmonyMethod(postfix));
+                return 1;
+            }
+            catch (Exception ex)
+            {
+                Log.Warning($"[RWoM Integrations] Failed hooking Smart Colony Groups Ribbon.DrawCaption: {ex.Message}");
+                return 0;
+            }
+        }
+
+        private static void ScgDrawCaptionPostfix(object __0, Pawn __1)
+        {
+            if (__0 == null || __1 == null || __1.Dead) return;
+            var resolved = ColonistBarClassIcons.Resolve(__1);
+            if (resolved?.Texture == null) return;
+
+            object cardObj = scgSlotCardProp != null ? scgSlotCardProp.GetValue(__0) : scgSlotCardField?.GetValue(__0);
+            if (cardObj is not UnityEngine.Rect cardRect || cardRect.width < 18f || cardRect.height < 18f) return;
+
+            object entryObj = scgSlotEntryProp != null ? scgSlotEntryProp.GetValue(__0) : scgSlotEntryField?.GetValue(__0);
+            bool isAway = entryObj is int idx && idx < 0;
+            float alpha = isAway ? 0.56f : 1f;
+
+            float sizeSetting = UnityEngine.Mathf.Clamp(TorannMagic.ModOptions.Settings.Instance?.classIconSize ?? 1f, 0.5f, 2.0f);
+            float iconSize = UnityEngine.Mathf.Clamp(14f * sizeSetting, 10f, UnityEngine.Mathf.Min(20f, cardRect.width * 0.42f));
+            float iconX = cardRect.xMax - iconSize - 2f;
+            float iconY = cardRect.yMax - iconSize - 2f;
+
+            var bgRect = new UnityEngine.Rect(iconX - 1f, iconY - 1f, iconSize + 2f, iconSize + 2f);
             var prev = UnityEngine.GUI.color;
             UnityEngine.GUI.color = new UnityEngine.Color(0.08f, 0.08f, 0.08f, 0.72f * alpha);
             UnityEngine.GUI.DrawTexture(bgRect, BaseContent.WhiteTex);
