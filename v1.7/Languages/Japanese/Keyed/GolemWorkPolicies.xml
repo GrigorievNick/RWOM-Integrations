@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RWOMI_BpcBrokenLabel>ゴーレムが作業方針に従わなくなりました</RWOMI_BpcBrokenLabel>
+  <RWOMI_BpcBrokenText>このバージョンの Better Pawn Control は RWoM Integrations に対応していません。方針を変更しても、ゴーレムは現在の作業設定を維持します。\n\nゴーレムの作業はゴーレムウィンドウで設定してください。</RWOMI_BpcBrokenText>
+  <RWOMI_BpcBrokenNote>ゴーレムは Better Pawn Control の作業方針に従いません：このバージョンには対応していません。</RWOMI_BpcBrokenNote>
+</LanguageData>
