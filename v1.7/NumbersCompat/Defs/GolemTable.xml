@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+  <!-- The name must start with "Numbers", as in Numbers' own tables -->
+  <PawnTableDef>
+    <defName>Numbers_TM_Golems</defName>
+    <label>Golems</label>
+    <workerClass>Numbers.PawnTable_NumbersMain</workerClass>
+    <columns>
+      <li>Label</li>
+      <li>GapTiny</li>
+      <li>TM_GolemActive</li>
+      <li>GapTiny</li>
+      <li>TM_GolemNeeds</li>
+      <li>GapTiny</li>
+      <li>TM_GolemMaster</li>
+    </columns>
+    <modExtensions>
+      <li Class="Numbers.DefModExtension_PawnTableDefs">
+        <Humanlike>true</Humanlike>
+      </li>
+    </modExtensions>
+  </PawnTableDef>
+
+</Defs>

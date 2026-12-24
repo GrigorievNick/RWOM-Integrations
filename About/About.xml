@@ -60,6 +60,8 @@
     <li>DankPyon.Medieval.Overhaul</li>
     <li>Sierra.RF.HouseDoyle</li>
     <li>det.epochsgolems</li>
+    <li>Mehni.Numbers</li>
+    <li>Zerolamo.Numbers</li>
   </loadAfter>
   <loadBefore>
     <li>kazenokizu.rimthreaded</li>
