@@ -26,5 +26,6 @@
     <li IfModActive="DankPyon.Medieval.Overhaul">v1.7/MedievalOverhaulCompat</li>
     <li IfModActive="Sierra.RF.HouseDoyle">v1.7/RimFantasyHouseDoyleCompat</li>
     <li IfModActive="det.epochsgolems">v1.7/EpochsGolemsCompat</li>
+    <li IfModActive="Mehni.Numbers,Zerolamo.Numbers">v1.7/NumbersCompat</li>
   </v1.7>
 </loadFolders>

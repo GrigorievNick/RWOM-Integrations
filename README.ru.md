@@ -38,6 +38,7 @@
 - **Vanilla Melee Modes** — оффсеты, тексты и логи парирования/контратаки големов, бонусы `Brand: Melee` (когда CE не активен).
 - **Rules of Engagement** — големы копируют боевую стойку своего големанта.
 - **Better Pawn Control (Forked)** — у големов свои приоритеты работ для каждой рабочей политики; они переключаются вместе с колонистами.
+- **Numbers** — таблица големов с их энергией, настройками и приоритетами работ, включая големов, отдыхающих в мастерских.
 - **Medieval Overhaul / Epochs - Golems / RimFantasy - House Doyle** — выпадение энергоядер с диких големов, средневековые станции големов, стихии сфер от самоцветов, сценарий `Exiled Golemancer` и синергия трейта скорости формирования.
 - **Smart Colony Groups (`[STO]`) / `[LTO]` / Gizmo Finder / UI Rethemed / Distinct Need Bars (+ Animated) / Discord Presence** — UI, HUD, алиасы поиска, стили баров ресурсов и иконки классов.
 - **Colony Manager Redux / Smithing Framework / No Job Authors / Jewelry** — расчёт добычи магицита, улучшение экипировки, общая работа на Arcane Forge и замена нефрита самоцветами в 56 рецептах.
