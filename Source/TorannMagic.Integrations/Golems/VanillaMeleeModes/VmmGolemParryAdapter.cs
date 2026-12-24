@@ -7,7 +7,7 @@ using Verse;
 
 namespace TorannMagic.Integrations.Golems.VanillaMeleeModes
 {
-    // Vanilla Melee Modes for the RoM stone golem parry: VMM parry/counter stat offsets from hediffs, VMM texts and battle log entries.
+    // Vanilla Melee Modes for the RoM golem parry: VMM parry/counter stat offsets from hediffs, VMM texts and battle log entries.
     // Uses VMM def names and keys only, no VMM assembly reference.
     public sealed class VmmGolemParryAdapter : IGolemParryAdapter
     {
@@ -52,7 +52,7 @@ namespace TorannMagic.Integrations.Golems.VanillaMeleeModes
     public static class VmmGolemParryStartup
     {
         // Registered only with VMM active; otherwise RoM's own parry chances and texts apply.
-        // With Combat Extended, CE parries for the stone golem and CeGolemsStartup registers its own adapter instead.
+        // With Combat Extended, CE parries for golems and CeGolemsStartup registers its own adapter instead.
         static VmmGolemParryStartup()
         {
             if (!ModsConfig.IsActive(VmmGolemParryAdapter.PackageId) || ModsConfig.IsActive(CeGolemsStartup.PackageId)) return;
