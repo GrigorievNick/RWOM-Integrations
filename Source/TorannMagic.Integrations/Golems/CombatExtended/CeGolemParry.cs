@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Reflection;
+using System.Reflection.Emit;
 using HarmonyLib;
 using RimWorld;
 using TorannMagic.Golems;
@@ -18,16 +19,22 @@ namespace TorannMagic.Integrations.Golems.CombatExtended
     {
         private static Type raceExtension, meleeVerb;
         private static FieldInfo maxParry;
-        private static MethodInfo usedParries, strike;
+        private static Func<object, Pawn, int> getUsedParries;
+        private static Action<Verb_MeleeAttack, LocalTargetInfo> applyStrike;
+        private static readonly Dictionary<ThingDef, int> MaxParryByDef = new Dictionary<ThingDef, int>();
 
         internal static void Install(Harmony harmony)
         {
             if (!ModsConfig.IsActive(CeGolemsStartup.PackageId)) return;
+            MaxParryByDef.Clear();
+            getUsedParries = null;
+            applyStrike = null;
+
             Type tracker = AccessTools.TypeByName("CombatExtended.ParryTracker");
             raceExtension = AccessTools.TypeByName("CombatExtended.RacePropertiesExtensionCE");
             meleeVerb = AccessTools.TypeByName("CombatExtended.Verb_MeleeAttackCE");
             MethodInfo canParry = tracker == null ? null : AccessTools.Method(tracker, "CheckCanParry", new[] { typeof(Pawn) });
-            usedParries = tracker == null ? null : AccessTools.Method(tracker, "GetUsedParriesFor", new[] { typeof(Pawn) });
+            MethodInfo usedParries = tracker == null ? null : AccessTools.Method(tracker, "GetUsedParriesFor", new[] { typeof(Pawn) });
             maxParry = raceExtension == null ? null : AccessTools.Field(raceExtension, "maxParry");
             if (canParry?.ReturnType != typeof(bool) || usedParries?.ReturnType != typeof(int) || maxParry?.FieldType != typeof(int))
             {
@@ -35,35 +42,87 @@ namespace TorannMagic.Integrations.Golems.CombatExtended
             }
             else
             {
+                getUsedParries = BuildUsedParriesDelegate(tracker, usedParries);
                 harmony.Patch(canParry, postfix: new HarmonyMethod(typeof(CeGolemParry), nameof(CheckCanParry_Postfix)));
             }
 
             MethodInfo doParry = meleeVerb == null ? null :
                 AccessTools.DeclaredMethod(meleeVerb, "DoParry", new[] { typeof(Pawn), typeof(Thing), typeof(bool), typeof(bool) });
-            strike = AccessTools.Method(typeof(Verb_MeleeAttack), "ApplyMeleeDamageToTarget", new[] { typeof(LocalTargetInfo) });
+            MethodInfo strike = AccessTools.Method(typeof(Verb_MeleeAttack), "ApplyMeleeDamageToTarget", new[] { typeof(LocalTargetInfo) });
             if (doParry == null || strike == null)
             {
                 GolemLog.WarnOnce("ce-riposte-api", "Combat Extended riposte not found; the hollow golem may not strike back after a parry.");
                 return;
             }
+            applyStrike = BuildStrikeDelegate(strike);
             harmony.Patch(doParry, prefix: new HarmonyMethod(typeof(CeGolemParry), nameof(DoParry_Prefix)),
                 postfix: new HarmonyMethod(typeof(CeGolemParry), nameof(DoParry_Postfix)));
+        }
+
+        private static Func<object, Pawn, int> BuildUsedParriesDelegate(Type trackerType, MethodInfo method)
+        {
+            var dm = new DynamicMethod(
+                "CeGolemParry_GetUsedParries",
+                typeof(int),
+                new[] { typeof(object), typeof(Pawn) },
+                typeof(CeGolemParry),
+                skipVisibility: true);
+            ILGenerator il = dm.GetILGenerator();
+            il.Emit(OpCodes.Ldarg_0);
+            il.Emit(OpCodes.Castclass, trackerType);
+            il.Emit(OpCodes.Ldarg_1);
+            il.Emit(method.IsVirtual ? OpCodes.Callvirt : OpCodes.Call, method);
+            il.Emit(OpCodes.Ret);
+            return (Func<object, Pawn, int>)dm.CreateDelegate(typeof(Func<object, Pawn, int>));
+        }
+
+        private static Action<Verb_MeleeAttack, LocalTargetInfo> BuildStrikeDelegate(MethodInfo method)
+        {
+            var dm = new DynamicMethod(
+                "CeGolemParry_ApplyStrike",
+                typeof(void),
+                new[] { typeof(Verb_MeleeAttack), typeof(LocalTargetInfo) },
+                typeof(CeGolemParry),
+                skipVisibility: true);
+            ILGenerator il = dm.GetILGenerator();
+            il.Emit(OpCodes.Ldarg_0);
+            il.Emit(OpCodes.Ldarg_1);
+            il.Emit(method.IsVirtual ? OpCodes.Callvirt : OpCodes.Call, method);
+            if (method.ReturnType != typeof(void))
+                il.Emit(OpCodes.Pop);
+            il.Emit(OpCodes.Ret);
+            return (Action<Verb_MeleeAttack, LocalTargetInfo>)dm.CreateDelegate(typeof(Action<Verb_MeleeAttack, LocalTargetInfo>));
+        }
+
+        private static int GetMaxParry(ThingDef def)
+        {
+            if (MaxParryByDef.TryGetValue(def, out int cached)) return cached;
+            int value = -1;
+            List<DefModExtension> extensions = def.modExtensions;
+            if (extensions != null)
+            {
+                for (int i = 0; i < extensions.Count; i++)
+                {
+                    if (raceExtension.IsInstanceOfType(extensions[i]))
+                    {
+                        value = (int)maxParry.GetValue(extensions[i]);
+                        break;
+                    }
+                }
+            }
+            MaxParryByDef[def] = value;
+            return value;
         }
 
         // CE checks canParry before it asks the tracker, so this only runs for races that may parry
         private static void CheckCanParry_Postfix(object __instance, Pawn pawn, ref bool __result)
         {
-            if (__result || !(pawn is TMPawnGolem)) return;
+            if (__result || !(pawn is TMPawnGolem) || pawn.def == null || getUsedParries == null) return;
             try
             {
-                List<DefModExtension> extensions = pawn.def.modExtensions;
-                if (extensions == null) return;
-                for (int i = 0; i < extensions.Count; i++)
-                {
-                    if (!raceExtension.IsInstanceOfType(extensions[i])) continue;
-                    __result = (int)usedParries.Invoke(__instance, new object[] { pawn }) < (int)maxParry.GetValue(extensions[i]);
-                    return;
-                }
+                int limit = GetMaxParry(pawn.def);
+                if (limit < 0) return;
+                __result = getUsedParries(__instance, pawn) < limit;
             }
             catch (Exception e)
             {
@@ -75,7 +134,7 @@ namespace TorannMagic.Integrations.Golems.CombatExtended
         private static void DoParry_Prefix(Verb __instance, Pawn defender, ref bool isRiposte, out Verb __state)
         {
             __state = null;
-            if (!isRiposte || !(defender is TMPawnGolem)) return;
+            if (!isRiposte || __instance?.caster == null || !(defender is TMPawnGolem)) return;
             Verb verb = defender.meleeVerbs?.TryGetMeleeVerb(__instance.caster);
             if (!(verb is Verb_MeleeAttack) || verb is Verb_MeleeApplyHediff || meleeVerb.IsInstanceOfType(verb)) return;
             isRiposte = false;
@@ -84,12 +143,12 @@ namespace TorannMagic.Integrations.Golems.CombatExtended
 
         private static void DoParry_Postfix(Verb __instance, Pawn defender, Verb __state)
         {
-            if (__state == null) return;
+            if (__state == null || applyStrike == null) return;
             try
             {
-                Thing attacker = __instance.caster;
-                if (attacker == null || !attacker.Spawned || !defender.Spawned || defender.Dead) return;
-                strike.Invoke(__state, new object[] { new LocalTargetInfo(attacker) });
+                Thing attacker = __instance?.caster;
+                if (attacker == null || !attacker.Spawned || defender == null || !defender.Spawned || defender.Dead) return;
+                applyStrike((Verb_MeleeAttack)__state, new LocalTargetInfo(attacker));
             }
             catch (Exception e)
             {
