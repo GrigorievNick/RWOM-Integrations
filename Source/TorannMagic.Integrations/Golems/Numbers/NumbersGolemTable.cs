@@ -144,12 +144,21 @@ namespace TorannMagic.Integrations.Golems.Numbers
 
         private static bool IsOffered(PawnColumnDef column)
         {
+            // Numbers has its own age column; a saved golem one still loads
+            if (column.defName == "TM_GolemAge" && DefDatabase<PawnColumnDef>.GetNamedSilentFail("Numbers_Age") != null) return false;
             return !(column.Worker is PawnColumnWorker_Gap) && !(column.Worker is PawnColumnWorker_Label) && !(column.Worker is PawnColumnWorker_RemainingSpace);
         }
 
         private static string ColumnName(PawnColumnDef column)
         {
+            string name = FullName(column)?.TrimEnd(' ', ':', '\uff1a');
+            return name.NullOrEmpty() ? column.defName : name;
+        }
+
+        private static string FullName(PawnColumnDef column)
+        {
             if (column.workType != null) return column.workType.labelShort.CapitalizeFirst();
+            if (column.defName == "TM_GolemGrimoire") return "TM_GolemGrimoire_Title".Translate();
             // these have an icon and a long tooltip, but no name; the words are those on their sliders
             if (column.defName == "TM_GolemThreatRange") return "TM_GolemThreatRange".Translate();
             if (column.defName == "TM_GolemRestPercent") return "TM_GolemAwakenMinimum".Translate();
